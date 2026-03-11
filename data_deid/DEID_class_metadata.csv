@@ -1,0 +1,887 @@
+student_id,enrollment_id,class_label,consented,instructor_id,instructor_experience_level,instructor_years_teaching,day_of_week,time_of_day,class_length,class_type
+STU_0854,CENR_1477,Adult Tap,1,INST_E,Advanced,10,Thursday,Evening,30,2024-25 Tap
+STU_0853,CENR_1476,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0851,CENR_1465,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Hip Hop
+STU_0850,CENR_0909,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0850,CENR_1459,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0850,CENR_1460,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0850,CENR_1461,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0850,CENR_1462,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0850,CENR_1463,Ballet 4,1,INST_C,Expert,30,Thursday,Evening,90,2024-25 Ballet
+STU_0850,CENR_1464,Contemporary Duo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0850,CENR_1466,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0850,CENR_1467,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0850,CENR_1468,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0850,CENR_1469,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0850,CENR_1470,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0850,CENR_1471,Lyrical Duo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0850,CENR_1472,Contemporary Solo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0850,CENR_1473,Dance Solo,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0850,CENR_1474,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0850,CENR_2832,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Afternoon,60,2025-26 Performing Company Rehearsal
+STU_0830,CENR_1389,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0834,CENR_1393,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0832,CENR_1391,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Thursday,Evening,30,2024-25 Hip Hop
+STU_0823,CENR_1376,Twinkle Babies® | Ages 2-3,1,INST_K,Intermediate,5,Sunday,Morning,30,2024-25 Twinkle Babies
+STU_0823,CENR_1377,Twinkle Babies® | Ages 2-3,1,INST_K,Intermediate,5,Thursday,Afternoon,30,2024-25 Twinkle Babies
+STU_0819,CENR_1369,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0809,CENR_1343,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Twinkle Stars
+STU_0804,CENR_1337,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Twinkle Stars
+STU_0801,CENR_1334,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Twinkle Stars
+STU_0776,CENR_1306,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Twinkle Stars
+STU_0796,CENR_1329,Twinkle Stars® | Ages 4-5,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Twinkle Stars
+STU_0771,CENR_1300,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Twinkle Stars
+STU_0771,CENR_1307,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Twinkle Stars
+STU_0771,CENR_1478,Twinkle Stars® | Ages 4-5,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Twinkle Stars
+STU_0795,CENR_1328,Twinkle Stars® | Ages 4-5,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Twinkle Stars
+STU_0793,CENR_1324,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Twinkle Stars
+STU_0761,CENR_1288,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Sunday,Morning,45,2024-25 Twinkle Stars
+STU_0786,CENR_1317,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Twinkle Stars
+STU_0752,CENR_1278,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0752,CENR_1344,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Twinkle Stars
+STU_0750,CENR_1276,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0724,CENR_1249,Twinkle Stars® | Ages 4-5,1,INST_K,Intermediate,5,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0745,CENR_1271,Twinkle Stars® | Ages 4-5,1,INST_L,Beginner,3,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0745,CENR_1281,Twinkle Stars® | Ages 4-5,1,INST_F,Advanced,10,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0742,CENR_1267,Twinkle Stars® | Ages 4-5,1,INST_L,Beginner,3,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0712,CENR_1237,Twinkle Stars® | Ages 4-5,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Twinkle Stars
+STU_0735,CENR_1260,Twinkle Stars® | Ages 4-5,1,INST_L,Beginner,3,Saturday,Morning,45,2024-25 Twinkle Stars
+STU_0684,CENR_1202,Twinkle Stars® | Ages 3-4,1,INST_K,Intermediate,5,Sunday,Morning,30,2024-25 Twinkle Stars
+STU_0649,CENR_1164,Twinkle Stars® | Ages 3-4,1,INST_I,Advanced,9,Saturday,Morning,30,2024-25 Twinkle Stars
+STU_0608,CENR_1123,Twinkle Stars® | Ages 4-5,1,INST_M,Advanced,14,Tuesday,Evening,45,2024-25 Twinkle Stars
+STU_0608,CENR_1388,Twinkle Stars® | Ages 4-5,1,INST_M,Advanced,14,Thursday,Evening,45,2024-25 Twinkle Stars
+STU_0618,CENR_1133,Twinkle Stars® | Ages 3-4,1,INST_K,Intermediate,5,Monday,Afternoon,30,2024-25 Twinkle Stars
+STU_0588,CENR_1103,Twinkle Stars® | Ages 4-5,1,INST_J,Beginner,2,Monday,Evening,45,2024-25 Twinkle Stars
+STU_0578,CENR_1093,Twinkle Stars® | Ages 3-4,1,INST_M,Advanced,14,Thursday,Evening,30,2024-25 Twinkle Stars
+STU_0569,CENR_1084,Twinkle Stars® | Ages 3-4,1,INST_J,Beginner,2,Monday,Evening,30,2024-25 Twinkle Stars
+STU_0561,CENR_1076,Twinkle Stars | Ages 3-4,1,INST_K,Intermediate,5,Sunday,Morning,30,2024-25 Twinkle Stars
+STU_0561,CENR_1170,Twinkle Stars® | Ages 3-4,1,INST_K,Intermediate,5,Saturday,Morning,30,2024-25 Twinkle Stars
+STU_0561,CENR_1204,Twinkle Stars® | Ages 3-4,1,INST_K,Intermediate,5,Thursday,Evening,30,2024-25 Twinkle Stars
+STU_0561,CENR_1347,Twinkle Star® | Ages 3-4,1,INST_K,Intermediate,5,Saturday,Afternoon,30,2024-25 Twinkle Stars
+STU_0532,CENR_1044,Twinkle Babies® | Ages 2-3,1,INST_K,Intermediate,5,Sunday,Morning,30,2024-25 Twinkle Babies
+STU_0499,CENR_1009,Twinkle Babies® | Ages 2-3,1,INST_K,Intermediate,5,Saturday,Morning,30,2024-25 Twinkle Babies
+STU_0525,CENR_1035,Twinkle Babies® | Ages 2-3,1,INST_I,Advanced,9,Saturday,Morning,30,2024-25 Twinkle Babies
+STU_0499,CENR_1042,Twinkle Babies® | Ages 2-3,1,INST_K,Intermediate,5,Sunday,Morning,30,2024-25 Twinkle Babies
+STU_0499,CENR_1054,Twinkle Babies® | Ages 2-3,1,INST_K,Intermediate,5,Thursday,Afternoon,30,2024-25 Twinkle Babies
+STU_0513,CENR_1023,Twinkle Babies® | Ages 2-3,1,INST_F,Advanced,10,Saturday,Morning,30,2024-25 Twinkle Babies
+STU_0489,CENR_0836,Mini Tap | Ages 5-8,1,INST_E,Advanced,10,Monday,Evening,30,2024-25 Tap
+STU_0488,CENR_0834,Mini Tap | Ages 5-8,1,INST_E,Advanced,10,Monday,Evening,30,2024-25 Tap
+STU_0487,CENR_0831,Mini Tap | Ages 5-8,1,INST_E,Advanced,10,Monday,Evening,30,2024-25 Tap
+STU_0485,CENR_0799,Mini Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Thursday,Afternoon,30,2024-25 Hip Hop
+STU_0485,CENR_1384,Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Wednesday,Evening,30,2024-25 Hip Hop
+STU_0485,CENR_1482,Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Hip Hop
+STU_0484,CENR_0797,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0465,CENR_0763,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0483,CENR_0794,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0464,CENR_0762,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0482,CENR_0793,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0463,CENR_0484,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0463,CENR_0761,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0480,CENR_0241,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0462,CENR_0760,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0479,CENR_0240,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0461,CENR_0759,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0460,CENR_0758,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0460,CENR_0776,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Combo
+STU_0458,CENR_0755,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0457,CENR_0754,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0456,CENR_0753,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0476,CENR_0780,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0476,CENR_1354,Jazz Solo,1,INST_B,Advanced,8,Sunday,Morning,10,Other
+STU_0476,CENR_1438,Jazz Solo,1,INST_B,Advanced,8,Sunday,Morning,10,Other
+STU_0455,CENR_0752,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0454,CENR_0751,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0453,CENR_0750,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0453,CENR_0765,Mini Ballet/Jazz | Ages 6-8,1,INST_L,Beginner,3,Saturday,Afternoon,45,2024-25 Combo
+STU_0452,CENR_0749,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0451,CENR_0748,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Combo
+STU_0472,CENR_0774,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Combo
+STU_0451,CENR_0837,Mini Tap | Ages 5-8,1,INST_E,Advanced,10,Monday,Evening,30,2024-25 Tap
+STU_0472,CENR_1380,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0449,CENR_0746,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Combo
+STU_0449,CENR_0876,Premiere L-O-V-E Rehearsal,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0471,CENR_0773,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0447,CENR_0744,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Combo
+STU_0470,CENR_0772,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0469,CENR_0771,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0469,CENR_0881,Premiere New York New York Rehearsal,1,INST_B,Advanced,8,Tuesday,Afternoon,30,2024-25 Performing Company Rehearsal
+STU_0444,CENR_0741,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Combo
+STU_0439,CENR_0736,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Combo
+STU_0437,CENR_0734,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Tuesday,Evening,45,2024-25 Combo
+STU_0436,CENR_0733,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0435,CENR_0732,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0434,CENR_0731,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0433,CENR_0730,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0432,CENR_0729,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0404,CENR_0700,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0430,CENR_0727,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0404,CENR_0796,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0404,CENR_1495,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0403,CENR_0699,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0429,CENR_0726,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0403,CENR_1494,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0402,CENR_0698,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0428,CENR_0725,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0428,CENR_0835,Mini Tap | Ages 5-8,1,INST_E,Advanced,10,Monday,Evening,30,2024-25 Tap
+STU_0402,CENR_1493,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0427,CENR_0724,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0400,CENR_0696,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0400,CENR_1492,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0425,CENR_0722,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0398,CENR_0694,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0424,CENR_0721,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Combo
+STU_0398,CENR_1491,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0397,CENR_0693,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0397,CENR_1490,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0395,CENR_0691,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0421,CENR_0718,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Combo
+STU_0395,CENR_1489,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0394,CENR_0690,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0420,CENR_0717,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Combo
+STU_0420,CENR_0829,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0394,CENR_1488,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0419,CENR_0715,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Combo
+STU_0419,CENR_0823,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0392,CENR_0688,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Evening,45,2024-25 Combo
+STU_0418,CENR_0714,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Combo
+STU_0392,CENR_1487,Mini Ballet/Jazz | Ages 5-8,1,INST_B,Advanced,8,Friday,Afternoon,45,2024-25 Combo
+STU_0391,CENR_0687,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0390,CENR_0686,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0387,CENR_0683,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0386,CENR_0681,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0385,CENR_0680,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0384,CENR_0679,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0384,CENR_0825,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0383,CENR_0677,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0382,CENR_0676,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0408,CENR_0704,Mini Ballet/Jazz | Ages 5-8,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Combo
+STU_0408,CENR_0786,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0372,CENR_0666,Mini Ballet/Jazz | Ages 5-7,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Combo
+STU_0372,CENR_0880,Premiere New York New York Rehearsal,1,INST_B,Advanced,8,Tuesday,Afternoon,30,2024-25 Performing Company Rehearsal
+STU_0370,CENR_0664,Mini Ballet/Jazz | Ages 5-7,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Combo
+STU_0370,CENR_0678,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0370,CENR_1379,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Combo
+STU_0343,CENR_0635,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0369,CENR_0663,Mini Ballet/Jazz | Ages 5-7,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Combo
+STU_0369,CENR_0878,Premiere New York New York Rehearsal,1,INST_B,Advanced,8,Tuesday,Afternoon,30,2024-25 Performing Company Rehearsal
+STU_0367,CENR_0353,Mini Tap | Ages 6-9,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Ta
+STU_0367,CENR_0661,Mini Ballet/Jazz | Ages 5-7,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Combo
+STU_0367,CENR_0877,Premiere New York New York Rehearsal,1,INST_B,Advanced,8,Tuesday,Afternoon,30,2024-25 Performing Company Rehearsal
+STU_0342,CENR_0634,Mini Ballet/Jazz | Ages 5-7,1,INST_F,Advanced,10,Saturday,Afternoon,45,2024-25 Combo
+STU_0365,CENR_0659,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Combo
+STU_0342,CENR_0756,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo
+STU_0342,CENR_1364,Mini Ballet/Jazz | Ages 6-8,1,INST_L,Beginner,3,Saturday,Afternoon,45,2024-25 Combo
+STU_0340,CENR_0632,Mini Ballet/Jazz Combo | Ages 6-8,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0363,CENR_0657,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Combo
+STU_0363,CENR_0824,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0339,CENR_0631,Mini Ballet/Jazz Combo | Ages 6-8,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0362,CENR_0656,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Combo
+STU_0362,CENR_0788,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0361,CENR_0655,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Combo
+STU_0360,CENR_0654,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0359,CENR_0653,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0335,CENR_0627,Mini Ballet/Jazz Combo | Ages 6-8,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0358,CENR_0652,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0335,CENR_0887,Premiere Rock Around the Clock Rehearsal,1,INST_K,Intermediate,5,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0334,CENR_0626,Mini Ballet/Jazz Combo | Ages 6-8,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0357,CENR_0651,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0357,CENR_0827,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0334,CENR_0886,Premiere Rock Around the Clock Rehearsal,1,INST_K,Intermediate,5,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0356,CENR_0650,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0332,CENR_0624,Mini Ballet/Jazz Combo | Ages 6-8,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0355,CENR_0649,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0354,CENR_0648,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0353,CENR_0647,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0352,CENR_0646,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0352,CENR_0821,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0328,CENR_0620,Mini Ballet/Jazz Combo | Ages 5-8,1,INST_D,Beginner,1,Sunday,Morning,45,2024-25 Combo
+STU_0348,CENR_0641,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0347,CENR_0639,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0346,CENR_0638,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0322,CENR_0614,Mini Ballet/Jazz Combo | Ages 5-8,1,INST_D,Beginner,1,Sunday,Morning,45,2024-25 Combo
+STU_0316,CENR_0607,Mini Ballet/Jazz Combo | Ages 5-8,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Combo
+STU_0314,CENR_0605,Mini Ballet/Jazz Combo | Ages 5-8,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Combo
+STU_0313,CENR_0604,Mini Ballet/Jazz Combo | Ages 5-7,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0312,CENR_0603,Mini Ballet/Jazz Combo | Ages 5-7,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0311,CENR_0602,Mini Ballet/Jazz Combo | Ages 5-7,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0288,CENR_0563,Junior Get Up Hip Hop Crew,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0309,CENR_0600,Mini Ballet/Jazz Combo | Ages 5-7,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0309,CENR_0612,Mini Ballet/Jazz Combo | Ages 5-8,1,INST_D,Beginner,1,Sunday,Morning,45,2024-25 Combo
+STU_0287,CENR_0562,Junior Get Up Hip Hop Crew,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0307,CENR_0597,Mini Ballet/Jazz | Ages 5-8,1,INST_M,Advanced,14,Thursday,Evening,45,2024-25 Combo
+STU_0285,CENR_0553,Jr Tap | Ages 7-10,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Tap
+STU_0284,CENR_0550,Jr Tap | Ages 7-10,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Tap
+STU_0281,CENR_0525,Jr Jazz | Ages 7-9,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Jazz
+STU_0281,CENR_0555,Jr Tap | Ages 7-10,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Tap
+STU_0280,CENR_0524,Jr Jazz | Ages 7-9,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Jazz
+STU_0276,CENR_0476,Jr Ballet/Jazz | Ages 7-10,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Combo
+STU_0292,CENR_0580,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0291,CENR_0579,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0291,CENR_0875,Premiere L-O-V-E Rehearsal,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0291,CENR_2878,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0274,CENR_0473,Jr Ballet/Jazz | Ages 7-10,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Combo
+STU_0290,CENR_0576,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0290,CENR_0833,Mini Tap | Ages 5-8,1,INST_E,Advanced,10,Monday,Evening,30,2024-25 Tap
+STU_0273,CENR_0471,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0272,CENR_0470,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0272,CENR_0795,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0270,CENR_0468,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0269,CENR_0467,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0268,CENR_0466,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0268,CENR_0791,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0265,CENR_0463,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0264,CENR_0239,Mini Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0264,CENR_0462,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0234,CENR_0427,Jr Ballet | Ages 7-9,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0260,CENR_0458,Jr Ballet/Jazz | Ages 7-10,1,INST_J,Beginner,2,Monday,Evening,45,2024-25 Combo
+STU_0233,CENR_0426,Jr Ballet | Ages 7-9,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0232,CENR_0425,Jr Ballet | Ages 7-9,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0232,CENR_0828,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0231,CENR_0424,Jr Ballet | Ages 7-9,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0230,CENR_0423,Jr Ballet | Ages 7-9,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0255,CENR_0452,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0255,CENR_0781,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0254,CENR_0355,Mini Tap | Ages 6-9,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Ta
+STU_0254,CENR_0451,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0254,CENR_0807,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0253,CENR_0449,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0226,CENR_0418,Jr Ballet | Ages 7-10,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0226,CENR_0885,Premiere Rock Around the Clock Rehearsal,1,INST_K,Intermediate,5,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0251,CENR_0446,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0250,CENR_0444,Jr Ballet | Ages 8-10,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Ballet
+STU_0247,CENR_0441,Jr Ballet | Ages 8-10,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Ballet
+STU_0247,CENR_0552,Jr Tap | Ages 7-10,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Tap
+STU_0223,CENR_0414,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0246,CENR_0440,Jr Ballet | Ages 8-10,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Ballet
+STU_0246,CENR_0523,Jr Jazz | Ages 7-9,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Jazz
+STU_0223,CENR_0547,Jr Tap Stuck In The Middle With You Rehearsal,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0246,CENR_0551,Jr Tap | Ages 7-10,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Tap
+STU_0223,CENR_0561,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0246,CENR_2852,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0222,CENR_0408,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0221,CENR_0385,Hip Hop | Ages 6-9,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0244,CENR_0438,Jr Ballet | Ages 8-10,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Ballet
+STU_0221,CENR_0582,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0243,CENR_0437,Jr Ballet | Ages 8-10,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Ballet
+STU_0242,CENR_0436,Jr Ballet | Ages 8-10,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Ballet
+STU_0241,CENR_0434,Jr Ballet | Ages 8-10,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Ballet
+STU_0217,CENR_0381,Hip Hop | Ages 6-9,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0216,CENR_0380,Hip Hop | Ages 6-9,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0216,CENR_0578,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0216,CENR_0874,Premiere L-O-V-E Rehearsal,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0216,CENR_2877,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0238,CENR_0431,Jr Ballet | Ages 8-10,1,INST_N,Intermediate,3,Monday,Evening,45,2024-25 Ballet
+STU_0212,CENR_0376,Hip Hop | Ages 6-9,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0212,CENR_0577,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0212,CENR_0873,Premiere L-O-V-E Rehearsal,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0212,CENR_1458,Jr Jazz | Ages 7-9,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Jazz
+STU_0210,CENR_0374,Hip Hop | Ages 6-9,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0210,CENR_0575,Mini Ballet | Ages 6-8,1,INST_J,Beginner,2,Tuesday,Afternoon,45,2024-25 Ballet
+STU_0210,CENR_0872,Premiere L-O-V-E Rehearsal,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0210,CENR_2867,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0209,CENR_0373,Hip Hop | Ages 6-9,1,INST_J,Beginner,2,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0205,CENR_0369,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Thursday,Evening,30,2024-25 Hip Hop
+STU_0204,CENR_0367,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Thursday,Evening,30,2024-25 Hip Hop
+STU_0203,CENR_0366,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Hip Hop
+STU_0175,CENR_0333,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0174,CENR_0332,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0173,CENR_0331,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0197,CENR_0360,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Hip Hop
+STU_0197,CENR_0421,Jr Ballet | Ages 7-9,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0172,CENR_0330,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0171,CENR_0329,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0195,CENR_0358,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Hip Hop
+STU_0171,CENR_0472,Jr Ballet/Jazz Combo | Ages 7-9,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Combo
+STU_0195,CENR_0820,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0194,CENR_0357,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Hip Hop
+STU_0194,CENR_0645,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Combo
+STU_0194,CENR_0819,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0169,CENR_0327,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0166,CENR_0323,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0165,CENR_0322,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0164,CENR_0321,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0188,CENR_0349,Hip Hop | Ages 10+,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0186,CENR_0347,Hip Hop | Ages 10+,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0159,CENR_0316,Hip Hop Walking Dead Crew,1,INST_B,Advanced,8,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0159,CENR_0389,Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Wednesday,Evening,30,2024-25 Hip Hop
+STU_0159,CENR_1484,Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Hip Hop
+STU_0159,CENR_1497,Hip Hop Walking Dead Crew,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0157,CENR_0314,Hip Hop Walking Dead Crew,1,INST_B,Advanced,8,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0183,CENR_0344,Hip Hop | Ages 10+,1,INST_B,Advanced,8,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0157,CENR_0387,Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Wednesday,Evening,30,2024-25 Hip Hop
+STU_0157,CENR_1483,Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Hip Hop
+STU_0157,CENR_1496,Hip Hop Walking Dead Crew,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0180,CENR_0339,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0179,CENR_0337,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0152,CENR_0309,Hip Hop | Ages 5-8,1,INST_M,Advanced,14,Tuesday,Evening,30,2024-25 Hip Hop
+STU_0152,CENR_0588,Mini Ballet/Jazz | Ages 5-8,1,INST_J,Beginner,2,Monday,Evening,45,2024-25 Combo
+STU_0149,CENR_0306,Contemporary Solo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0149,CENR_0906,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0149,CENR_1422,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0149,CENR_1449,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0149,CENR_1454,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0127,CENR_0256,Elite Contemporary | Ages 9+,1,INST_B,Advanced,8,Wednesday,Evening,60,2024-25 Lyrical
+STU_0127,CENR_0265,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0145,CENR_0302,Elite Stars Tap | Ages 9+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Tap
+STU_0127,CENR_1486,Elite Contemporary | Ages 9+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Lyrical
+STU_0144,CENR_0301,Elite Stars Tap | Ages 9+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Tap
+STU_0143,CENR_0300,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0143,CENR_0453,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0142,CENR_0297,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0142,CENR_0787,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0126,CENR_0254,Disneyland Rehearsal | Age 7+,1,INST_K,Intermediate,5,Saturday,Afternoon,30,Other
+STU_0141,CENR_0293,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0126,CENR_0354,Mini Tap | Ages 6-9,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Ta
+STU_0141,CENR_0445,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0126,CENR_0640,Mini Ballet/Jazz | Ages 5-7,1,INST_K,Intermediate,5,Saturday,Afternoon,45,2024-25 Combo
+STU_0141,CENR_0784,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0126,CENR_0879,Premiere New York New York Rehearsal,1,INST_B,Advanced,8,Tuesday,Afternoon,30,2024-25 Performing Company Rehearsal
+STU_0140,CENR_0292,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0118,CENR_0245,Jazz Trio,1,INST_K,Intermediate,5,Sunday,Morning,10,Other
+STU_0118,CENR_0298,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0118,CENR_0450,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0118,CENR_0805,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0117,CENR_0227,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0117,CENR_0491,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0117,CENR_0503,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0117,CENR_0537,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0117,CENR_1406,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0117,CENR_2856,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0115,CENR_0221,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0115,CENR_0497,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0115,CENR_0531,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0115,CENR_2846,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0131,CENR_0268,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0112,CENR_0215,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0111,CENR_0214,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0110,CENR_0212,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0109,CENR_0211,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0108,CENR_0210,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0107,CENR_0209,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0105,CENR_0207,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0105,CENR_0246,Jazz Trio,1,INST_K,Intermediate,5,Sunday,Morning,10,Other
+STU_0105,CENR_0299,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0105,CENR_0806,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0105,CENR_0826,Mini Lyrical | Ages 6-8,1,INST_K,Intermediate,5,Sunday,Afternoon,45,2024-25 Lyrical
+STU_0104,CENR_0206,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0104,CENR_0295,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0103,CENR_0205,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0103,CENR_0242,Jazz Solo,1,INST_B,Advanced,8,Sunday,Morning,10,Other
+STU_0103,CENR_0294,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0103,CENR_0803,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0101,CENR_0202,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0101,CENR_0290,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0101,CENR_0368,Hip Hop | Ages 6-9,1,INST_K,Intermediate,5,Thursday,Evening,30,2024-25 Hip Hop
+STU_0100,CENR_0201,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0097,CENR_0198,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0097,CENR_0282,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0097,CENR_0338,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Tuesday,Evening,45,2024-25 Hip Hop
+STU_0097,CENR_0818,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0096,CENR_0197,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0096,CENR_0281,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0096,CENR_0817,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0095,CENR_0196,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0095,CENR_0280,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0095,CENR_0816,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0094,CENR_0195,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0094,CENR_0277,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0094,CENR_0815,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0075,CENR_0130,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0075,CENR_0142,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0075,CENR_0163,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0093,CENR_0194,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0093,CENR_0250,Disneyland Rehearsal | Age 7+,1,INST_I,Advanced,9,Saturday,Morning,30,Other
+STU_0093,CENR_0276,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0075,CENR_0396,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0093,CENR_0814,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0075,CENR_0980,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0074,CENR_0125,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0074,CENR_0136,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0074,CENR_0149,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0074,CENR_0159,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0074,CENR_0170,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0074,CENR_0176,Ballet 4,1,INST_C,Expert,30,Thursday,Evening,90,2024-25 Ballet
+STU_0092,CENR_0193,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0092,CENR_0275,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0074,CENR_0402,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0074,CENR_0407,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0092,CENR_0479,Jr Contemporary Only the Winds Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0092,CENR_0813,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0074,CENR_0895,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0074,CENR_0903,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0074,CENR_0912,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0074,CENR_0920,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0074,CENR_0927,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0074,CENR_0930,Jazz Trio,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0074,CENR_0986,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0074,CENR_1355,Ballet Solo,1,INST_C,Expert,30,Sunday,Morning,10,Other
+STU_0074,CENR_1423,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0074,CENR_1439,Ballet Trio,1,INST_C,Expert,30,Sunday,Morning,10,Other
+STU_0074,CENR_2834,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Afternoon,60,2025-26 Performing Company Rehearsal
+STU_0073,CENR_0124,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0073,CENR_0138,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0073,CENR_0148,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0073,CENR_0158,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0073,CENR_0169,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0073,CENR_0175,Ballet 4,1,INST_C,Expert,30,Thursday,Evening,90,2024-25 Ballet
+STU_0091,CENR_0192,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0073,CENR_0401,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0073,CENR_0406,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0073,CENR_0894,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0073,CENR_0902,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0073,CENR_0911,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0073,CENR_0919,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0073,CENR_0926,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0073,CENR_0929,Jazz Trio,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0073,CENR_0985,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0073,CENR_1353,Contemporary Solo,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0073,CENR_1420,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0072,CENR_0123,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0072,CENR_0135,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0072,CENR_0147,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0072,CENR_0157,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0072,CENR_0168,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0090,CENR_0191,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0090,CENR_0274,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0072,CENR_0400,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0072,CENR_0405,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0072,CENR_0893,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0072,CENR_0901,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0072,CENR_0910,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0072,CENR_0918,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0072,CENR_0925,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0072,CENR_0932,Lyrical Duo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0072,CENR_0984,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0072,CENR_1350,Lyrical Solo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0072,CENR_1419,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0072,CENR_2833,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Afternoon,60,2025-26 Performing Company Rehearsal
+STU_0089,CENR_0190,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0089,CENR_0417,Jr Ballet | Ages 7-10,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0089,CENR_0800,Mini Hip Hop | Ages 6-9,1,INST_B,Advanced,8,Thursday,Afternoon,30,2024-25 Hip Hop
+STU_0070,CENR_0121,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0070,CENR_0133,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0070,CENR_0145,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0070,CENR_0156,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0070,CENR_0166,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0070,CENR_0173,Ballet 4,1,INST_C,Expert,30,Thursday,Evening,90,2024-25 Ballet
+STU_0070,CENR_0398,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0070,CENR_0404,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0070,CENR_0899,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0070,CENR_0908,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0070,CENR_0916,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0070,CENR_0924,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0070,CENR_0928,Jazz Trio,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0070,CENR_0982,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0070,CENR_1417,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0070,CENR_2831,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Afternoon,60,2025-26 Performing Company Rehearsal
+STU_0069,CENR_0012,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0069,CENR_0120,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0069,CENR_0131,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0069,CENR_0143,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0069,CENR_0155,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0069,CENR_0164,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0087,CENR_0188,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0069,CENR_0397,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0069,CENR_0567,Lyrical Solo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0069,CENR_0891,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0069,CENR_0898,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0069,CENR_0907,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0069,CENR_0915,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0069,CENR_0923,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0069,CENR_0981,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0069,CENR_1416,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0068,CENR_0011,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0068,CENR_0119,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0068,CENR_0129,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0068,CENR_0141,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0068,CENR_0154,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0068,CENR_0162,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0086,CENR_0187,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0086,CENR_0273,Elite Jazz | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Jazz
+STU_0068,CENR_0395,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0086,CENR_0812,Mini Jazz Jump Shout Boogie Rehearsal,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0068,CENR_0890,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0068,CENR_0905,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0068,CENR_0914,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0068,CENR_0922,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0068,CENR_0979,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0068,CENR_1421,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0068,CENR_2830,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Afternoon,60,2025-26 Performing Company Rehearsal
+STU_0067,CENR_0010,Intermediate Pointe,1,INST_C,Expert,30,Tuesday,Evening,45,2024-25 Pointe
+STU_0067,CENR_0118,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0067,CENR_0128,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0067,CENR_0140,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0067,CENR_0153,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0067,CENR_0161,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0067,CENR_0172,Ballet 4,1,INST_C,Expert,30,Thursday,Evening,90,2024-25 Ballet
+STU_0067,CENR_0237,Contemporary Duo,1,INST_H,Intermediate,4,Sunday,Morning,10,Other
+STU_0067,CENR_0394,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0067,CENR_0574,Jazz Solo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0067,CENR_0889,Professional Division Rep Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0067,CENR_0897,Senior Family Affair Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0067,CENR_0904,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0067,CENR_0913,Senior Jazz Summertime Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0067,CENR_0921,Senior Jazz Technique,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0067,CENR_0978,Teen Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0067,CENR_1398,Contemporary Duo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0067,CENR_1415,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0067,CENR_2829,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Afternoon,60,2025-26 Performing Company Rehearsal
+STU_0066,CENR_0117,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0066,CENR_0127,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0066,CENR_0139,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0066,CENR_0151,Ballet 3/4,1,INST_C,Expert,30,Tuesday,Evening,90,2024-25 Ballet
+STU_0066,CENR_0177,Lyrical Solo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0084,CENR_0185,Basic Ballet | Ages 8+,1,INST_B,Advanced,8,Thursday,Evening,45,2024-25 Ballet
+STU_0066,CENR_0393,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0066,CENR_0768,Senior Contemporary Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0066,CENR_1414,Senior Contemporary Rococo Rehearsal,1,INST_C,Expert,30,Monday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0083,CENR_0184,Basic Ballet | Ages 8+,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Ballet
+STU_0065,CENR_0769,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0064,CENR_0483,Mini Ballet/Jazz | Ages 6-8,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Combo
+STU_0080,CENR_0181,Basic Ballet | Ages 8+,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Ballet
+STU_0061,CENR_0112,Ballet 2/3 with PrePointe,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0079,CENR_0180,Basic Ballet | Ages 8+,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Ballet
+STU_0079,CENR_0244,Jazz Trio,1,INST_K,Intermediate,5,Sunday,Morning,10,Other
+STU_0061,CENR_0269,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0079,CENR_0296,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0061,CENR_0324,Hip Hop | Ages 10+,1,INST_K,Intermediate,5,Monday,Evening,45,2024-25 Hip Hop
+STU_0079,CENR_0448,Jr Ballet | Ages 8-10,1,INST_K,Intermediate,5,Wednesday,Evening,45,2024-25 Ballet
+STU_0061,CENR_0480,Jr Contemporary Only the Winds Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0061,CENR_0510,Jr Jazz September Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0079,CENR_0540,Jr Lyrical/Contemporary Home Rehearsal,1,INST_I,Advanced,9,Friday,Afternoon,45,2024-25 Performing Company Rehearsal
+STU_0079,CENR_0804,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0077,CENR_0178,Basic Ballet | Ages 8+,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Ballet
+STU_0077,CENR_0801,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0060,CENR_0104,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0060,CENR_0285,Elite Jazz | Ages 9+,1,INST_J,Beginner,2,Tuesday,Evening,60,2024-25 Jazz
+STU_0060,CENR_3014,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0058,CENR_0076,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0058,CENR_0088,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0058,CENR_0103,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0058,CENR_0233,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0058,CENR_0568,Tap Solo,1,INST_E,Advanced,10,Sunday,Morning,10,Other
+STU_0058,CENR_0848,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0058,CENR_0863,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0058,CENR_0937,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0058,CENR_0947,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0058,CENR_0958,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0058,CENR_0971,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0058,CENR_0989,Teen Tap Sing Sing Sing Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0058,CENR_0994,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0058,CENR_1428,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0058,CENR_2811,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0057,CENR_0075,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0057,CENR_0087,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0057,CENR_0102,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0057,CENR_0232,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0057,CENR_0243,Tap Solo,1,INST_E,Advanced,10,Sunday,Morning,10,Other
+STU_0057,CENR_0847,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0057,CENR_0862,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0057,CENR_0936,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0057,CENR_0946,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0057,CENR_0957,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0057,CENR_0970,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0057,CENR_0988,Teen Tap Sing Sing Sing Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0057,CENR_0993,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0057,CENR_1427,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0057,CENR_2810,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0056,CENR_0072,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0056,CENR_0099,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0056,CENR_0111,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0056,CENR_0859,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0056,CENR_0871,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0056,CENR_0954,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0056,CENR_0967,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0056,CENR_1000,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0056,CENR_1435,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0056,CENR_2823,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0055,CENR_0071,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0055,CENR_0084,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0055,CENR_0098,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0055,CENR_0110,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0055,CENR_0126,Ballet 2/3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0055,CENR_0137,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0055,CENR_0150,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0055,CENR_0171,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0055,CENR_0403,Intermediate Pointe,1,INST_C,Expert,30,Saturday,Afternoon,30,2024-25 Pointe
+STU_0055,CENR_0870,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0055,CENR_0953,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0055,CENR_0966,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0055,CENR_0977,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0055,CENR_1356,Lyrical Solo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0055,CENR_1357,Ballet Solo,1,INST_C,Expert,30,Sunday,Morning,10,Other
+STU_0055,CENR_1358,Contemporary Solo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0055,CENR_1434,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0055,CENR_1498,Contemporary Solo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0055,CENR_1499,Ballet Solo,1,INST_C,Expert,30,Sunday,Morning,10,Other
+STU_0055,CENR_2822,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0054,CENR_0070,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0054,CENR_0083,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0054,CENR_0097,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0054,CENR_0858,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0054,CENR_0952,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0054,CENR_0965,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0054,CENR_0991,Teen Tap Sing Sing Sing Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0054,CENR_1352,Tap Solo,1,INST_E,Advanced,10,Sunday,Morning,10,Other
+STU_0054,CENR_1433,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0054,CENR_2821,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0052,CENR_0068,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0052,CENR_0081,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0052,CENR_0096,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0052,CENR_0109,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0052,CENR_0132,Ballet 3/4,1,INST_C,Expert,30,Monday,Evening,90,2024-25 Ballet
+STU_0052,CENR_0144,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0052,CENR_0165,Ballet 3/4,1,INST_C,Expert,30,Wednesday,Evening,75,2024-25 Ballet
+STU_0052,CENR_0857,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0052,CENR_0869,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0052,CENR_0896,Contemporary Solo,1,INST_H,Intermediate,4,Sunday,Morning,10,Other
+STU_0052,CENR_0951,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0052,CENR_0964,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0052,CENR_0976,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0052,CENR_1413,Contemporary Solo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0052,CENR_1432,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0052,CENR_2818,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0051,CENR_0066,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0051,CENR_0080,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0051,CENR_0095,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0051,CENR_0108,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0051,CENR_0842,Contemporary Duo,1,INST_H,Intermediate,4,Sunday,Morning,10,Other
+STU_0051,CENR_0855,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0051,CENR_0868,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0051,CENR_0941,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0051,CENR_0950,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0051,CENR_0963,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0051,CENR_0975,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0051,CENR_0999,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0051,CENR_1410,Contemporary Duo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0051,CENR_1431,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0051,CENR_2817,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0050,CENR_0065,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0050,CENR_0079,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0050,CENR_0094,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0050,CENR_0107,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0050,CENR_0841,Contemporary Duo,1,INST_H,Intermediate,4,Sunday,Morning,10,Other
+STU_0050,CENR_0854,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0050,CENR_0867,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0050,CENR_0940,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0050,CENR_0949,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0050,CENR_0962,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0050,CENR_0974,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0050,CENR_0998,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0050,CENR_1409,Contemporary Duo,1,INST_H,Intermediate,3,Sunday,Morning,10,Other
+STU_0050,CENR_1430,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0050,CENR_1480,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0050,CENR_2816,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0049,CENR_0064,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0049,CENR_0078,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0049,CENR_0093,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0049,CENR_0106,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0049,CENR_0235,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0049,CENR_0853,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0049,CENR_0866,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0049,CENR_0939,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0049,CENR_0948,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0049,CENR_0961,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0049,CENR_0973,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0049,CENR_0997,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0049,CENR_1429,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0049,CENR_2815,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0022,CENR_0026,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0022,CENR_0035,Ballet 1,1,INST_C,Expert,30,Saturday,Morning,60,2024-25 Ballet
+STU_0048,CENR_0063,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0048,CENR_0092,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0048,CENR_0105,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0022,CENR_0230,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0048,CENR_0234,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0409,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0493,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0505,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0520,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0538,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0022,CENR_0548,Jr Tap Stuck In The Middle With You Rehearsal,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0559,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0022,CENR_0570,Lyrical Duo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0048,CENR_0852,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0048,CENR_0865,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0048,CENR_0938,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0048,CENR_0960,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0048,CENR_0972,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0048,CENR_0996,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0022,CENR_1359,Tap Solo,1,INST_E,Advanced,10,Sunday,Morning,10,Other
+STU_0022,CENR_1408,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0048,CENR_2814,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0022,CENR_2860,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0021,CENR_0025,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0047,CENR_0062,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0047,CENR_0091,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0021,CENR_0228,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0047,CENR_0851,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0047,CENR_0864,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0047,CENR_0959,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0047,CENR_0995,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0047,CENR_2813,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0020,CENR_0024,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0020,CENR_0519,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0020,CENR_1351,Jazz Solo,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0020,CENR_1500,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0020,CENR_2858,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0018,CENR_0022,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0044,CENR_0059,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0044,CENR_0074,Ballet 2,1,INST_C,Expert,30,Thursday,Evening,60,2024-25 Ballet
+STU_0044,CENR_0086,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0044,CENR_0101,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0018,CENR_0225,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0044,CENR_0231,Jazz Solo,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0018,CENR_0490,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0018,CENR_0501,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0018,CENR_0515,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0018,CENR_0535,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0018,CENR_0546,Jr Tap Stuck In The Middle With You Rehearsal,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0018,CENR_0557,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0018,CENR_0844,Jazz Duo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0044,CENR_0846,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0044,CENR_0861,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0044,CENR_0935,Teen Without Me Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0044,CENR_0945,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0044,CENR_0956,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0044,CENR_0969,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0044,CENR_0992,Teen Turns and Jumps,1,INST_N,Intermediate,3,Wednesday,Evening,60,2024-25 Performing Company Technique
+STU_0018,CENR_1405,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0018,CENR_1412,Jazz Duo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0044,CENR_1426,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0044,CENR_2809,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0018,CENR_2853,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0017,CENR_0021,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0043,CENR_0052,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0017,CENR_0224,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0043,CENR_0270,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0017,CENR_0413,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0043,CENR_0482,Jr Contemporary Only the Winds Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0017,CENR_0489,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0017,CENR_0500,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0043,CENR_0511,Jr Jazz September Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0017,CENR_0518,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0017,CENR_0534,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0017,CENR_0545,Jr Tap Stuck In The Middle With You Rehearsal,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0017,CENR_0839,Jazz Solo,1,INST_A,Advanced,5,Sunday,Morning,10,Other
+STU_0017,CENR_1404,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0017,CENR_2851,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0016,CENR_0020,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0042,CENR_0051,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0016,CENR_0223,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0042,CENR_0267,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0016,CENR_0412,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0016,CENR_0488,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0016,CENR_0499,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0042,CENR_0509,Jr Jazz September Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0016,CENR_0517,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0016,CENR_0533,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0016,CENR_0544,Jr Tap Stuck In The Middle With You Rehearsal,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0016,CENR_0556,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0016,CENR_0569,Lyrical Duo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0016,CENR_1403,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0016,CENR_2850,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0015,CENR_0019,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0015,CENR_0030,Ballet 1,1,INST_C,Expert,30,Saturday,Morning,60,2024-25 Ballet
+STU_0041,CENR_0050,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0015,CENR_0222,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0041,CENR_0266,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0041,CENR_0478,Jr Contemporary Only the Winds Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0015,CENR_0487,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0015,CENR_0498,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0041,CENR_0508,Jr Jazz September Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0015,CENR_0516,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0015,CENR_0532,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0015,CENR_0566,Lyrical Solo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0015,CENR_1402,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0015,CENR_2847,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0014,CENR_0018,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0040,CENR_0049,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0040,CENR_0116,Jr Contemporary Only the Winds Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0014,CENR_0219,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0040,CENR_0263,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0014,CENR_0496,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0040,CENR_0507,Jr Jazz September Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0014,CENR_0530,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0014,CENR_2845,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0039,CENR_0048,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0039,CENR_0262,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0038,CENR_0047,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0038,CENR_0261,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0011,CENR_0015,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0037,CENR_0046,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0011,CENR_0217,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0037,CENR_0260,Elite Jazz | Ages 10+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Jazz
+STU_0011,CENR_0411,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0011,CENR_0486,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0011,CENR_0495,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0037,CENR_0506,Jr Jazz September Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0011,CENR_0514,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0011,CENR_0529,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0011,CENR_0843,Jazz Duo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0011,CENR_1401,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0011,CENR_1411,Jazz Duo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0011,CENR_2841,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0010,CENR_0014,Ballet 1 | Ages 9+,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0010,CENR_0028,Ballet 1,1,INST_C,Expert,30,Saturday,Morning,60,2024-25 Ballet
+STU_0010,CENR_0216,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0010,CENR_0236,Lyrical Solo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0010,CENR_0410,Jr Ride Hip Hop Crew,1,INST_I,Advanced,9,Thursday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0010,CENR_0485,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0010,CENR_0494,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0010,CENR_0513,Jr Jazz Steam Heat Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0010,CENR_0528,Jr Jumps and Turns,1,INST_I,Advanced,9,Thursday,Evening,45,2024-25 Performing Company Technique
+STU_0010,CENR_1400,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0010,CENR_2840,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0035,CENR_0044,Ballet 1/2,1,INST_B,Advanced,8,Thursday,Evening,60,2024-25 Ballet
+STU_0035,CENR_0115,Jr Contemporary Only the Winds Rehearsal,1,INST_B,Advanced,8,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0035,CENR_0255,Elite Contemporary | Ages 9+,1,INST_B,Advanced,8,Wednesday,Evening,60,2024-25 Lyrical
+STU_0035,CENR_1485,Elite Contemporary | Ages 9+,1,INST_B,Advanced,8,Friday,Evening,60,2024-25 Lyrical
+STU_0034,CENR_0043,Ballet 1/2,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Ballet
+STU_0034,CENR_0056,Ballet 2,1,INST_I,Advanced,9,Monday,Evening,60,2024-25 Ballet
+STU_0034,CENR_0543,Jr Lyrical/Contemporary Home Rehearsal,1,INST_I,Advanced,9,Friday,Afternoon,45,2024-25 Performing Company Rehearsal
+STU_0034,CENR_0811,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0032,CENR_0041,Ballet 1/2,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Ballet
+STU_0032,CENR_0055,Ballet 2,1,INST_I,Advanced,9,Monday,Evening,60,2024-25 Ballet
+STU_0032,CENR_0542,Jr Lyrical/Contemporary Home Rehearsal,1,INST_I,Advanced,9,Friday,Afternoon,45,2024-25 Performing Company Rehearsal
+STU_0032,CENR_0564,Junior Get Up Hip Hop Crew,1,INST_I,Advanced,9,Friday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0032,CENR_0810,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0032,CENR_0840,Jazz Solo,1,INST_B,Advanced,8,Sunday,Morning,10,Other
+STU_0009,CENR_0013,Lyrical Solo,1,INST_G,Intermediate,4,Sunday,Morning,10,Other
+STU_0009,CENR_0058,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0009,CENR_0085,Ballet 2,1,INST_C,Expert,30,Tuesday,Evening,60,2024-25 Ballet
+STU_0009,CENR_0100,Ballet 2,1,INST_C,Expert,30,Wednesday,Evening,60,2024-25 Ballet
+STU_0009,CENR_0845,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0009,CENR_0860,Pre-Pointe Variations,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Pointe
+STU_0009,CENR_0944,Teen Contemporary Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0009,CENR_0955,Teen Jazz Mack The Knife Technique/Rehearsal,1,INST_O,Expert,30,Tuesday,Evening,60,2024-25 Performing Company Rehearsal
+STU_0009,CENR_0968,Teen Lyrical Love Wins Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0009,CENR_0987,Teen Tap Sing Sing Sing Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0009,CENR_1425,Teen Contemporary La Tragenda Rehearsal,1,INST_C,Expert,30,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0009,CENR_1479,Ballet 3/4,1,INST_C,Expert,30,Saturday,Afternoon,60,2024-25 Ballet
+STU_0009,CENR_2808,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0030,CENR_0038,Ballet 1/2,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Ballet
+STU_0030,CENR_0204,Basic Ballet | Ages 8+,1,INST_K,Intermediate,5,Thursday,Evening,45,2024-25 Ballet
+STU_0030,CENR_0291,Elite Stars Jazz | Ages 8+,1,INST_K,Intermediate,5,Wednesday,Evening,60,2024-25 Jazz
+STU_0029,CENR_0036,Ballet 1,1,INST_C,Expert,30,Saturday,Morning,60,2024-25 Ballet
+STU_0029,CENR_0073,Ballet 2,1,INST_C,Expert,30,Saturday,Morning,90,2024-25 Ballet
+STU_0029,CENR_0549,Jr Tap Stuck In The Middle With You Rehearsal,1,INST_E,Advanced,10,Thursday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0029,CENR_0560,Jr/Teen Tap I'm So Excited Rehearsal,1,INST_E,Advanced,10,Monday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0029,CENR_1457,Pointe Preparation,1,INST_C,Expert,30,Saturday,Morning,30,2024-25 Pointe
+STU_0029,CENR_2824,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0028,CENR_0034,Ballet 1,1,INST_C,Expert,30,Saturday,Morning,60,2024-25 Ballet
+STU_0028,CENR_0229,Basic Ballet/Ballet 1,1,INST_N,Intermediate,3,Wednesday,Afternoon,60,2024-25 Ballet
+STU_0028,CENR_0492,Jr Contemporary Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0028,CENR_0504,Jr Jazz Bandstand Boogie Technique/Rehearsal,1,INST_O,Expert,30,Wednesday,Evening,45,2024-25 Performing Company Rehearsal
+STU_0028,CENR_1407,Jr Contemporary Fortuna Imperatrix Rehearsal,1,INST_C,Expert,30,Wednesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0028,CENR_2859,Production Rehearsal,1,INST_H,Intermediate,3,Saturday,Morning,60,2025-26 Performing Company Rehearsal
+STU_0007,CENR_0007,Jazz Solo,1,INST_J,Beginner,2,Sunday,Morning,10,Other
+STU_0007,CENR_0040,Ballet 1/2,1,INST_I,Advanced,9,Monday,Evening,45,2024-25 Ballet
+STU_0007,CENR_0054,Ballet 2,1,INST_I,Advanced,9,Monday,Evening,60,2024-25 Ballet
+STU_0007,CENR_0541,Jr Lyrical/Contemporary Home Rehearsal,1,INST_I,Advanced,9,Friday,Afternoon,45,2024-25 Performing Company Rehearsal
+STU_0007,CENR_0779,Mini Hip Hop Presto Crew,1,INST_I,Advanced,9,Friday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0007,CENR_0809,Mini Jazz Hot Hot Hot Rehearsal,1,INST_B,Advanced,8,Tuesday,Evening,30,2024-25 Performing Company Rehearsal
+STU_0004,CENR_0004,Adult Tap,1,INST_E,Advanced,10,Thursday,Evening,30,2024-25 Tap
+STU_0001,CENR_0001,Adult Tap,1,INST_E,Advanced,10,Thursday,Evening,30,2024-25 Tap
+STU_1056,CENR_3016,Test Class,1,INST_O,Expert,30,Saturday,Morning,60,2025-26 Tap Solo
+STU_0855,CENR_1481,Mini Ballet/Jazz | Ages 5-8,1,INST_N,Intermediate,3,Wednesday,Evening,45,2024-25 Combo

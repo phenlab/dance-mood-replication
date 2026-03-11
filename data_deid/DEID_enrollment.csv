@@ -1,0 +1,3024 @@
+student_id,consented,enrollment_id,day_of_week,time_of_day,class_type
+STU_0001,1,CENR_0001,Thursday,Evening,2024-25 Tap
+STU_0002,0,CENR_0002,Thursday,Evening,2024-25 Tap
+STU_0003,0,CENR_0003,Thursday,Evening,2024-25 Tap
+STU_0004,1,CENR_0004,Thursday,Evening,2024-25 Tap
+STU_0005,0,CENR_0005,Thursday,Evening,2024-25 Tap
+STU_0006,0,CENR_0006,Thursday,Evening,2024-25 Tap
+STU_0007,1,CENR_0007,Sunday,Morning,Other
+STU_0008,0,CENR_0008,Sunday,Morning,Other
+STU_0076,0,CENR_0009,Tuesday,Evening,2024-25 Pointe
+STU_0067,1,CENR_0010,Tuesday,Evening,2024-25 Pointe
+STU_0068,1,CENR_0011,Tuesday,Evening,2024-25 Pointe
+STU_0069,1,CENR_0012,Tuesday,Evening,2024-25 Pointe
+STU_0009,1,CENR_0013,Sunday,Morning,Other
+STU_0010,1,CENR_0014,Tuesday,Evening,2024-25 Ballet
+STU_0011,1,CENR_0015,Tuesday,Evening,2024-25 Ballet
+STU_0012,0,CENR_0016,Tuesday,Evening,2024-25 Ballet
+STU_0013,0,CENR_0017,Tuesday,Evening,2024-25 Ballet
+STU_0014,1,CENR_0018,Tuesday,Evening,2024-25 Ballet
+STU_0015,1,CENR_0019,Tuesday,Evening,2024-25 Ballet
+STU_0016,1,CENR_0020,Tuesday,Evening,2024-25 Ballet
+STU_0017,1,CENR_0021,Tuesday,Evening,2024-25 Ballet
+STU_0018,1,CENR_0022,Tuesday,Evening,2024-25 Ballet
+STU_0019,0,CENR_0023,Tuesday,Evening,2024-25 Ballet
+STU_0020,1,CENR_0024,Tuesday,Evening,2024-25 Ballet
+STU_0021,1,CENR_0025,Tuesday,Evening,2024-25 Ballet
+STU_0022,1,CENR_0026,Tuesday,Evening,2024-25 Ballet
+STU_0023,0,CENR_0027,Saturday,Morning,2024-25 Ballet
+STU_0010,1,CENR_0028,Saturday,Morning,2024-25 Ballet
+STU_0024,0,CENR_0029,Saturday,Morning,2024-25 Ballet
+STU_0015,1,CENR_0030,Saturday,Morning,2024-25 Ballet
+STU_0025,0,CENR_0031,Saturday,Morning,2024-25 Ballet
+STU_0026,0,CENR_0032,Saturday,Morning,2024-25 Ballet
+STU_0027,0,CENR_0033,Saturday,Morning,2024-25 Ballet
+STU_0028,1,CENR_0034,Saturday,Morning,2024-25 Ballet
+STU_0022,1,CENR_0035,Saturday,Morning,2024-25 Ballet
+STU_0029,1,CENR_0036,Saturday,Morning,2024-25 Ballet
+STU_0008,0,CENR_0037,Monday,Evening,2024-25 Ballet
+STU_0030,1,CENR_0038,Monday,Evening,2024-25 Ballet
+STU_0031,0,CENR_0039,Monday,Evening,2024-25 Ballet
+STU_0007,1,CENR_0040,Monday,Evening,2024-25 Ballet
+STU_0032,1,CENR_0041,Monday,Evening,2024-25 Ballet
+STU_0033,0,CENR_0042,Monday,Evening,2024-25 Ballet
+STU_0034,1,CENR_0043,Monday,Evening,2024-25 Ballet
+STU_0035,1,CENR_0044,Thursday,Evening,2024-25 Ballet
+STU_0036,0,CENR_0045,Thursday,Evening,2024-25 Ballet
+STU_0037,1,CENR_0046,Thursday,Evening,2024-25 Ballet
+STU_0038,1,CENR_0047,Thursday,Evening,2024-25 Ballet
+STU_0039,1,CENR_0048,Thursday,Evening,2024-25 Ballet
+STU_0040,1,CENR_0049,Thursday,Evening,2024-25 Ballet
+STU_0041,1,CENR_0050,Thursday,Evening,2024-25 Ballet
+STU_0042,1,CENR_0051,Thursday,Evening,2024-25 Ballet
+STU_0043,1,CENR_0052,Thursday,Evening,2024-25 Ballet
+STU_0008,0,CENR_0053,Monday,Evening,2024-25 Ballet
+STU_0007,1,CENR_0054,Monday,Evening,2024-25 Ballet
+STU_0032,1,CENR_0055,Monday,Evening,2024-25 Ballet
+STU_0034,1,CENR_0056,Monday,Evening,2024-25 Ballet
+STU_0211,0,CENR_0057,Monday,Evening,2024-25 Ballet
+STU_0009,1,CENR_0058,Saturday,Morning,2024-25 Ballet
+STU_0044,1,CENR_0059,Saturday,Morning,2024-25 Ballet
+STU_0045,0,CENR_0060,Saturday,Morning,2024-25 Ballet
+STU_0046,0,CENR_0061,Saturday,Morning,2024-25 Ballet
+STU_0047,1,CENR_0062,Saturday,Morning,2024-25 Ballet
+STU_0048,1,CENR_0063,Saturday,Morning,2024-25 Ballet
+STU_0049,1,CENR_0064,Saturday,Morning,2024-25 Ballet
+STU_0050,1,CENR_0065,Saturday,Morning,2024-25 Ballet
+STU_0051,1,CENR_0066,Saturday,Morning,2024-25 Ballet
+STU_0027,0,CENR_0067,Saturday,Morning,2024-25 Ballet
+STU_0052,1,CENR_0068,Saturday,Morning,2024-25 Ballet
+STU_0053,0,CENR_0069,Saturday,Morning,2024-25 Ballet
+STU_0054,1,CENR_0070,Saturday,Morning,2024-25 Ballet
+STU_0055,1,CENR_0071,Saturday,Morning,2024-25 Ballet
+STU_0056,1,CENR_0072,Saturday,Morning,2024-25 Ballet
+STU_0029,1,CENR_0073,Saturday,Morning,2024-25 Ballet
+STU_0044,1,CENR_0074,Thursday,Evening,2024-25 Ballet
+STU_0057,1,CENR_0075,Thursday,Evening,2024-25 Ballet
+STU_0058,1,CENR_0076,Thursday,Evening,2024-25 Ballet
+STU_0045,0,CENR_0077,Thursday,Evening,2024-25 Ballet
+STU_0049,1,CENR_0078,Thursday,Evening,2024-25 Ballet
+STU_0050,1,CENR_0079,Thursday,Evening,2024-25 Ballet
+STU_0051,1,CENR_0080,Thursday,Evening,2024-25 Ballet
+STU_0052,1,CENR_0081,Thursday,Evening,2024-25 Ballet
+STU_0059,0,CENR_0082,Thursday,Evening,2024-25 Ballet
+STU_0054,1,CENR_0083,Thursday,Evening,2024-25 Ballet
+STU_0055,1,CENR_0084,Thursday,Evening,2024-25 Ballet
+STU_0009,1,CENR_0085,Tuesday,Evening,2024-25 Ballet
+STU_0044,1,CENR_0086,Tuesday,Evening,2024-25 Ballet
+STU_0057,1,CENR_0087,Tuesday,Evening,2024-25 Ballet
+STU_0058,1,CENR_0088,Tuesday,Evening,2024-25 Ballet
+STU_0045,0,CENR_0089,Tuesday,Evening,2024-25 Ballet
+STU_0046,0,CENR_0090,Tuesday,Evening,2024-25 Ballet
+STU_0047,1,CENR_0091,Tuesday,Evening,2024-25 Ballet
+STU_0048,1,CENR_0092,Tuesday,Evening,2024-25 Ballet
+STU_0049,1,CENR_0093,Tuesday,Evening,2024-25 Ballet
+STU_0050,1,CENR_0094,Tuesday,Evening,2024-25 Ballet
+STU_0051,1,CENR_0095,Tuesday,Evening,2024-25 Ballet
+STU_0052,1,CENR_0096,Tuesday,Evening,2024-25 Ballet
+STU_0054,1,CENR_0097,Tuesday,Evening,2024-25 Ballet
+STU_0055,1,CENR_0098,Tuesday,Evening,2024-25 Ballet
+STU_0056,1,CENR_0099,Tuesday,Evening,2024-25 Ballet
+STU_0009,1,CENR_0100,Wednesday,Evening,2024-25 Ballet
+STU_0044,1,CENR_0101,Wednesday,Evening,2024-25 Ballet
+STU_0057,1,CENR_0102,Wednesday,Evening,2024-25 Ballet
+STU_0058,1,CENR_0103,Wednesday,Evening,2024-25 Ballet
+STU_0060,1,CENR_0104,Wednesday,Evening,2024-25 Ballet
+STU_0048,1,CENR_0105,Wednesday,Evening,2024-25 Ballet
+STU_0049,1,CENR_0106,Wednesday,Evening,2024-25 Ballet
+STU_0050,1,CENR_0107,Wednesday,Evening,2024-25 Ballet
+STU_0051,1,CENR_0108,Wednesday,Evening,2024-25 Ballet
+STU_0052,1,CENR_0109,Wednesday,Evening,2024-25 Ballet
+STU_0055,1,CENR_0110,Wednesday,Evening,2024-25 Ballet
+STU_0056,1,CENR_0111,Wednesday,Evening,2024-25 Ballet
+STU_0061,1,CENR_0112,Thursday,Evening,2024-25 Ballet
+STU_0062,0,CENR_0113,Thursday,Evening,2024-25 Ballet
+STU_0063,0,CENR_0114,Thursday,Evening,2024-25 Ballet
+STU_0035,1,CENR_0115,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0040,1,CENR_0116,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0066,1,CENR_0117,Saturday,Afternoon,2024-25 Ballet
+STU_0067,1,CENR_0118,Saturday,Afternoon,2024-25 Ballet
+STU_0068,1,CENR_0119,Saturday,Afternoon,2024-25 Ballet
+STU_0069,1,CENR_0120,Saturday,Afternoon,2024-25 Ballet
+STU_0070,1,CENR_0121,Saturday,Afternoon,2024-25 Ballet
+STU_0071,0,CENR_0122,Saturday,Afternoon,2024-25 Ballet
+STU_0072,1,CENR_0123,Saturday,Afternoon,2024-25 Ballet
+STU_0073,1,CENR_0124,Saturday,Afternoon,2024-25 Ballet
+STU_0074,1,CENR_0125,Saturday,Afternoon,2024-25 Ballet
+STU_0055,1,CENR_0126,Saturday,Afternoon,2024-25 Ballet
+STU_0066,1,CENR_0127,Monday,Evening,2024-25 Ballet
+STU_0067,1,CENR_0128,Monday,Evening,2024-25 Ballet
+STU_0068,1,CENR_0129,Monday,Evening,2024-25 Ballet
+STU_0075,1,CENR_0130,Monday,Evening,2024-25 Ballet
+STU_0069,1,CENR_0131,Monday,Evening,2024-25 Ballet
+STU_0052,1,CENR_0132,Monday,Evening,2024-25 Ballet
+STU_0070,1,CENR_0133,Monday,Evening,2024-25 Ballet
+STU_0071,0,CENR_0134,Monday,Evening,2024-25 Ballet
+STU_0072,1,CENR_0135,Monday,Evening,2024-25 Ballet
+STU_0074,1,CENR_0136,Monday,Evening,2024-25 Ballet
+STU_0055,1,CENR_0137,Monday,Evening,2024-25 Ballet
+STU_0073,1,CENR_0138,Monday,Evening,2024-25 Ballet
+STU_0066,1,CENR_0139,Saturday,Afternoon,2024-25 Ballet
+STU_0067,1,CENR_0140,Saturday,Afternoon,2024-25 Ballet
+STU_0068,1,CENR_0141,Saturday,Afternoon,2024-25 Ballet
+STU_0075,1,CENR_0142,Saturday,Afternoon,2024-25 Ballet
+STU_0069,1,CENR_0143,Saturday,Afternoon,2024-25 Ballet
+STU_0052,1,CENR_0144,Saturday,Afternoon,2024-25 Ballet
+STU_0070,1,CENR_0145,Saturday,Afternoon,2024-25 Ballet
+STU_0071,0,CENR_0146,Saturday,Afternoon,2024-25 Ballet
+STU_0072,1,CENR_0147,Saturday,Afternoon,2024-25 Ballet
+STU_0073,1,CENR_0148,Saturday,Afternoon,2024-25 Ballet
+STU_0074,1,CENR_0149,Saturday,Afternoon,2024-25 Ballet
+STU_0055,1,CENR_0150,Saturday,Afternoon,2024-25 Ballet
+STU_0066,1,CENR_0151,Tuesday,Evening,2024-25 Ballet
+STU_0076,0,CENR_0152,Tuesday,Evening,2024-25 Ballet
+STU_0067,1,CENR_0153,Tuesday,Evening,2024-25 Ballet
+STU_0068,1,CENR_0154,Tuesday,Evening,2024-25 Ballet
+STU_0069,1,CENR_0155,Tuesday,Evening,2024-25 Ballet
+STU_0070,1,CENR_0156,Tuesday,Evening,2024-25 Ballet
+STU_0072,1,CENR_0157,Tuesday,Evening,2024-25 Ballet
+STU_0073,1,CENR_0158,Tuesday,Evening,2024-25 Ballet
+STU_0074,1,CENR_0159,Tuesday,Evening,2024-25 Ballet
+STU_0076,0,CENR_0160,Wednesday,Evening,2024-25 Ballet
+STU_0067,1,CENR_0161,Wednesday,Evening,2024-25 Ballet
+STU_0068,1,CENR_0162,Wednesday,Evening,2024-25 Ballet
+STU_0075,1,CENR_0163,Wednesday,Evening,2024-25 Ballet
+STU_0069,1,CENR_0164,Wednesday,Evening,2024-25 Ballet
+STU_0052,1,CENR_0165,Wednesday,Evening,2024-25 Ballet
+STU_0070,1,CENR_0166,Wednesday,Evening,2024-25 Ballet
+STU_0071,0,CENR_0167,Wednesday,Evening,2024-25 Ballet
+STU_0072,1,CENR_0168,Wednesday,Evening,2024-25 Ballet
+STU_0073,1,CENR_0169,Wednesday,Evening,2024-25 Ballet
+STU_0074,1,CENR_0170,Wednesday,Evening,2024-25 Ballet
+STU_0055,1,CENR_0171,Wednesday,Evening,2024-25 Ballet
+STU_0067,1,CENR_0172,Thursday,Evening,2024-25 Ballet
+STU_0070,1,CENR_0173,Thursday,Evening,2024-25 Ballet
+STU_0071,0,CENR_0174,Thursday,Evening,2024-25 Ballet
+STU_0073,1,CENR_0175,Thursday,Evening,2024-25 Ballet
+STU_0074,1,CENR_0176,Thursday,Evening,2024-25 Ballet
+STU_0066,1,CENR_0177,Sunday,Morning,Other
+STU_0077,1,CENR_0178,Friday,Evening,2024-25 Ballet
+STU_0078,0,CENR_0179,Friday,Evening,2024-25 Ballet
+STU_0079,1,CENR_0180,Friday,Evening,2024-25 Ballet
+STU_0080,1,CENR_0181,Friday,Evening,2024-25 Ballet
+STU_0081,0,CENR_0182,Friday,Evening,2024-25 Ballet
+STU_0082,0,CENR_0183,Friday,Evening,2024-25 Ballet
+STU_0083,1,CENR_0184,Friday,Evening,2024-25 Ballet
+STU_0084,1,CENR_0185,Thursday,Evening,2024-25 Ballet
+STU_0085,0,CENR_0186,Thursday,Evening,2024-25 Ballet
+STU_0086,1,CENR_0187,Thursday,Evening,2024-25 Ballet
+STU_0087,1,CENR_0188,Thursday,Evening,2024-25 Ballet
+STU_0088,0,CENR_0189,Thursday,Evening,2024-25 Ballet
+STU_0089,1,CENR_0190,Thursday,Evening,2024-25 Ballet
+STU_0090,1,CENR_0191,Thursday,Evening,2024-25 Ballet
+STU_0091,1,CENR_0192,Thursday,Evening,2024-25 Ballet
+STU_0092,1,CENR_0193,Thursday,Evening,2024-25 Ballet
+STU_0093,1,CENR_0194,Thursday,Evening,2024-25 Ballet
+STU_0094,1,CENR_0195,Thursday,Evening,2024-25 Ballet
+STU_0095,1,CENR_0196,Thursday,Evening,2024-25 Ballet
+STU_0096,1,CENR_0197,Thursday,Evening,2024-25 Ballet
+STU_0097,1,CENR_0198,Thursday,Evening,2024-25 Ballet
+STU_0098,0,CENR_0199,Thursday,Evening,2024-25 Ballet
+STU_0099,0,CENR_0200,Thursday,Evening,2024-25 Ballet
+STU_0100,1,CENR_0201,Thursday,Evening,2024-25 Ballet
+STU_0101,1,CENR_0202,Thursday,Evening,2024-25 Ballet
+STU_0102,0,CENR_0203,Thursday,Evening,2024-25 Ballet
+STU_0030,1,CENR_0204,Thursday,Evening,2024-25 Ballet
+STU_0103,1,CENR_0205,Thursday,Evening,2024-25 Ballet
+STU_0104,1,CENR_0206,Thursday,Evening,2024-25 Ballet
+STU_0105,1,CENR_0207,Thursday,Evening,2024-25 Ballet
+STU_0106,0,CENR_0208,Thursday,Evening,2024-25 Ballet
+STU_0107,1,CENR_0209,Thursday,Evening,2024-25 Ballet
+STU_0108,1,CENR_0210,Thursday,Evening,2024-25 Ballet
+STU_0109,1,CENR_0211,Thursday,Evening,2024-25 Ballet
+STU_0110,1,CENR_0212,Thursday,Evening,2024-25 Ballet
+STU_0033,0,CENR_0213,Thursday,Evening,2024-25 Ballet
+STU_0111,1,CENR_0214,Thursday,Evening,2024-25 Ballet
+STU_0112,1,CENR_0215,Thursday,Evening,2024-25 Ballet
+STU_0010,1,CENR_0216,Wednesday,Afternoon,2024-25 Ballet
+STU_0011,1,CENR_0217,Wednesday,Afternoon,2024-25 Ballet
+STU_0113,0,CENR_0218,Wednesday,Afternoon,2024-25 Ballet
+STU_0014,1,CENR_0219,Wednesday,Afternoon,2024-25 Ballet
+STU_0114,0,CENR_0220,Wednesday,Afternoon,2024-25 Ballet
+STU_0115,1,CENR_0221,Wednesday,Afternoon,2024-25 Ballet
+STU_0015,1,CENR_0222,Wednesday,Afternoon,2024-25 Ballet
+STU_0016,1,CENR_0223,Wednesday,Afternoon,2024-25 Ballet
+STU_0017,1,CENR_0224,Wednesday,Afternoon,2024-25 Ballet
+STU_0018,1,CENR_0225,Wednesday,Afternoon,2024-25 Ballet
+STU_0116,0,CENR_0226,Wednesday,Afternoon,2024-25 Ballet
+STU_0117,1,CENR_0227,Wednesday,Afternoon,2024-25 Ballet
+STU_0021,1,CENR_0228,Wednesday,Afternoon,2024-25 Ballet
+STU_0028,1,CENR_0229,Wednesday,Afternoon,2024-25 Ballet
+STU_0022,1,CENR_0230,Wednesday,Afternoon,2024-25 Ballet
+STU_0044,1,CENR_0231,Sunday,Morning,Other
+STU_0057,1,CENR_0232,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_0233,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0048,1,CENR_0234,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0049,1,CENR_0235,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0010,1,CENR_0236,Sunday,Morning,Other
+STU_0067,1,CENR_0237,Sunday,Morning,Other
+STU_0071,0,CENR_0238,Sunday,Morning,Other
+STU_0264,1,CENR_0239,Monday,Evening,2024-25 Hip Hop
+STU_0479,1,CENR_0240,Monday,Evening,2024-25 Hip Hop
+STU_0480,1,CENR_0241,Monday,Evening,2024-25 Hip Hop
+STU_0103,1,CENR_0242,Sunday,Morning,Other
+STU_0057,1,CENR_0243,Sunday,Morning,Other
+STU_0079,1,CENR_0244,Sunday,Morning,Other
+STU_0118,1,CENR_0245,Sunday,Morning,Other
+STU_0105,1,CENR_0246,Sunday,Morning,Other
+STU_0119,0,CENR_0247,Sunday,Morning,2024-25 Twinkle Stars
+STU_0120,0,CENR_0248,Sunday,Morning,2024-25 Twinkle Stars
+STU_0122,0,CENR_0249,Saturday,Morning,Other
+STU_0093,1,CENR_0250,Saturday,Morning,Other
+STU_0123,0,CENR_0251,Saturday,Morning,Other
+STU_0124,0,CENR_0252,Saturday,Morning,Other
+STU_0125,0,CENR_0253,Saturday,Morning,Other
+STU_0126,1,CENR_0254,Saturday,Afternoon,Other
+STU_0035,1,CENR_0255,Wednesday,Evening,2024-25 Lyrical
+STU_0127,1,CENR_0256,Wednesday,Evening,2024-25 Lyrical
+STU_0128,0,CENR_0257,Wednesday,Evening,2024-25 Lyrical
+STU_0062,0,CENR_0258,Wednesday,Evening,2024-25 Lyrical
+STU_0129,0,CENR_0259,Friday,Evening,2024-25 Jazz
+STU_0037,1,CENR_0260,Friday,Evening,2024-25 Jazz
+STU_0038,1,CENR_0261,Friday,Evening,2024-25 Jazz
+STU_0039,1,CENR_0262,Friday,Evening,2024-25 Jazz
+STU_0040,1,CENR_0263,Friday,Evening,2024-25 Jazz
+STU_0130,0,CENR_0264,Friday,Evening,2024-25 Jazz
+STU_0127,1,CENR_0265,Friday,Evening,2024-25 Jazz
+STU_0041,1,CENR_0266,Friday,Evening,2024-25 Jazz
+STU_0042,1,CENR_0267,Friday,Evening,2024-25 Jazz
+STU_0131,1,CENR_0268,Friday,Evening,2024-25 Jazz
+STU_0061,1,CENR_0269,Friday,Evening,2024-25 Jazz
+STU_0043,1,CENR_0270,Friday,Evening,2024-25 Jazz
+STU_0062,0,CENR_0271,Friday,Evening,2024-25 Jazz
+STU_0132,0,CENR_0272,Thursday,Evening,2024-25 Jazz
+STU_0086,1,CENR_0273,Thursday,Evening,2024-25 Jazz
+STU_0090,1,CENR_0274,Thursday,Evening,2024-25 Jazz
+STU_0092,1,CENR_0275,Thursday,Evening,2024-25 Jazz
+STU_0093,1,CENR_0276,Thursday,Evening,2024-25 Jazz
+STU_0094,1,CENR_0277,Thursday,Evening,2024-25 Jazz
+STU_0133,0,CENR_0278,Thursday,Evening,2024-25 Jazz
+STU_0134,0,CENR_0279,Thursday,Evening,2024-25 Jazz
+STU_0095,1,CENR_0280,Thursday,Evening,2024-25 Jazz
+STU_0096,1,CENR_0281,Thursday,Evening,2024-25 Jazz
+STU_0097,1,CENR_0282,Thursday,Evening,2024-25 Jazz
+STU_0135,0,CENR_0283,Tuesday,Evening,2024-25 Jazz
+STU_0136,0,CENR_0284,Tuesday,Evening,2024-25 Jazz
+STU_0060,1,CENR_0285,Tuesday,Evening,2024-25 Jazz
+STU_0137,0,CENR_0286,Tuesday,Evening,2024-25 Jazz
+STU_0138,0,CENR_0287,Tuesday,Evening,2024-25 Jazz
+STU_0059,0,CENR_0288,Tuesday,Evening,2024-25 Jazz
+STU_0139,0,CENR_0289,Tuesday,Evening,2024-25 Jazz
+STU_0101,1,CENR_0290,Wednesday,Evening,2024-25 Jazz
+STU_0030,1,CENR_0291,Wednesday,Evening,2024-25 Jazz
+STU_0140,1,CENR_0292,Wednesday,Evening,2024-25 Jazz
+STU_0141,1,CENR_0293,Wednesday,Evening,2024-25 Jazz
+STU_0103,1,CENR_0294,Wednesday,Evening,2024-25 Jazz
+STU_0104,1,CENR_0295,Wednesday,Evening,2024-25 Jazz
+STU_0079,1,CENR_0296,Wednesday,Evening,2024-25 Jazz
+STU_0142,1,CENR_0297,Wednesday,Evening,2024-25 Jazz
+STU_0118,1,CENR_0298,Wednesday,Evening,2024-25 Jazz
+STU_0105,1,CENR_0299,Wednesday,Evening,2024-25 Jazz
+STU_0143,1,CENR_0300,Wednesday,Evening,2024-25 Jazz
+STU_0144,1,CENR_0301,Monday,Evening,2024-25 Tap
+STU_0145,1,CENR_0302,Monday,Evening,2024-25 Tap
+STU_0146,0,CENR_0303,Monday,Evening,2024-25 Tap
+STU_0147,0,CENR_0304,Saturday,Afternoon,2024-25 Combo
+STU_0148,0,CENR_0305,Saturday,Afternoon,2024-25 Combo
+STU_0149,1,CENR_0306,Sunday,Morning,Other
+STU_0150,0,CENR_0307,Tuesday,Evening,2024-25 Hip Hop
+STU_0151,0,CENR_0308,Tuesday,Evening,2024-25 Hip Hop
+STU_0152,1,CENR_0309,Tuesday,Evening,2024-25 Hip Hop
+STU_0153,0,CENR_0310,Tuesday,Evening,2024-25 Hip Hop
+STU_0154,0,CENR_0311,Tuesday,Evening,2024-25 Hip Hop
+STU_0155,0,CENR_0312,Tuesday,Evening,2024-25 Hip Hop
+STU_0156,0,CENR_0313,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0157,1,CENR_0314,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0158,0,CENR_0315,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0159,1,CENR_0316,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0160,0,CENR_0317,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0161,0,CENR_0318,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0162,0,CENR_0319,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0163,0,CENR_0320,Monday,Evening,2024-25 Hip Hop
+STU_0164,1,CENR_0321,Monday,Evening,2024-25 Hip Hop
+STU_0165,1,CENR_0322,Monday,Evening,2024-25 Hip Hop
+STU_0166,1,CENR_0323,Monday,Evening,2024-25 Hip Hop
+STU_0061,1,CENR_0324,Monday,Evening,2024-25 Hip Hop
+STU_0167,0,CENR_0325,Monday,Evening,2024-25 Hip Hop
+STU_0168,0,CENR_0326,Monday,Evening,2024-25 Hip Hop
+STU_0169,1,CENR_0327,Monday,Evening,2024-25 Hip Hop
+STU_0170,0,CENR_0328,Monday,Evening,2024-25 Hip Hop
+STU_0171,1,CENR_0329,Monday,Evening,2024-25 Hip Hop
+STU_0172,1,CENR_0330,Tuesday,Evening,2024-25 Hip Hop
+STU_0173,1,CENR_0331,Tuesday,Evening,2024-25 Hip Hop
+STU_0174,1,CENR_0332,Tuesday,Evening,2024-25 Hip Hop
+STU_0175,1,CENR_0333,Tuesday,Evening,2024-25 Hip Hop
+STU_0176,0,CENR_0334,Tuesday,Evening,2024-25 Hip Hop
+STU_0177,0,CENR_0335,Tuesday,Evening,2024-25 Hip Hop
+STU_0178,0,CENR_0336,Tuesday,Evening,2024-25 Hip Hop
+STU_0179,1,CENR_0337,Tuesday,Evening,2024-25 Hip Hop
+STU_0097,1,CENR_0338,Tuesday,Evening,2024-25 Hip Hop
+STU_0180,1,CENR_0339,Tuesday,Evening,2024-25 Hip Hop
+STU_0170,0,CENR_0340,Tuesday,Evening,2024-25 Hip Hop
+STU_0181,0,CENR_0341,Tuesday,Evening,2024-25 Hip Hop
+STU_0078,0,CENR_0342,Tuesday,Evening,2024-25 Hip Hop
+STU_0182,0,CENR_0343,Tuesday,Evening,2024-25 Hip Hop
+STU_0183,1,CENR_0344,Tuesday,Evening,2024-25 Hip Hop
+STU_0184,0,CENR_0345,Tuesday,Evening,2024-25 Hip Hop
+STU_0185,0,CENR_0346,Tuesday,Evening,2024-25 Hip Hop
+STU_0186,1,CENR_0347,Tuesday,Evening,2024-25 Hip Hop
+STU_0187,0,CENR_0348,Tuesday,Evening,2024-25 Hip Hop
+STU_0188,1,CENR_0349,Tuesday,Evening,2024-25 Hip Hop
+STU_0189,0,CENR_0350,Tuesday,Evening,2024-25 Hip Hop
+STU_0190,0,CENR_0351,Monday,Evening,2024-25 Hip Hop
+STU_0191,0,CENR_0352,Monday,Evening,2024-25 Hip Hop
+STU_0367,1,CENR_0353,Saturday,Afternoon,2024-25 Ta
+STU_0126,1,CENR_0354,Saturday,Afternoon,2024-25 Ta
+STU_0254,1,CENR_0355,Saturday,Afternoon,2024-25 Ta
+STU_0193,0,CENR_0356,Sunday,Afternoon,2024-25 Hip Hop
+STU_0194,1,CENR_0357,Sunday,Afternoon,2024-25 Hip Hop
+STU_0195,1,CENR_0358,Sunday,Afternoon,2024-25 Hip Hop
+STU_0196,0,CENR_0359,Sunday,Afternoon,2024-25 Hip Hop
+STU_0197,1,CENR_0360,Sunday,Afternoon,2024-25 Hip Hop
+STU_0198,0,CENR_0361,Sunday,Afternoon,2024-25 Hip Hop
+STU_0199,0,CENR_0362,Sunday,Afternoon,2024-25 Hip Hop
+STU_0200,0,CENR_0363,Sunday,Afternoon,2024-25 Hip Hop
+STU_0201,0,CENR_0364,Sunday,Afternoon,2024-25 Hip Hop
+STU_0202,0,CENR_0365,Sunday,Afternoon,2024-25 Hip Hop
+STU_0203,1,CENR_0366,Sunday,Afternoon,2024-25 Hip Hop
+STU_0204,1,CENR_0367,Thursday,Evening,2024-25 Hip Hop
+STU_0101,1,CENR_0368,Thursday,Evening,2024-25 Hip Hop
+STU_0205,1,CENR_0369,Thursday,Evening,2024-25 Hip Hop
+STU_0206,0,CENR_0370,Thursday,Evening,2024-25 Hip Hop
+STU_0207,0,CENR_0371,Thursday,Evening,2024-25 Hip Hop
+STU_0208,0,CENR_0372,Thursday,Evening,2024-25 Hip Hop
+STU_0209,1,CENR_0373,Tuesday,Evening,2024-25 Hip Hop
+STU_0210,1,CENR_0374,Tuesday,Evening,2024-25 Hip Hop
+STU_0211,0,CENR_0375,Tuesday,Evening,2024-25 Hip Hop
+STU_0212,1,CENR_0376,Tuesday,Evening,2024-25 Hip Hop
+STU_0213,0,CENR_0377,Tuesday,Evening,2024-25 Hip Hop
+STU_0214,0,CENR_0378,Tuesday,Evening,2024-25 Hip Hop
+STU_0215,0,CENR_0379,Tuesday,Evening,2024-25 Hip Hop
+STU_0216,1,CENR_0380,Tuesday,Evening,2024-25 Hip Hop
+STU_0217,1,CENR_0381,Tuesday,Evening,2024-25 Hip Hop
+STU_0218,0,CENR_0382,Tuesday,Evening,2024-25 Hip Hop
+STU_0219,0,CENR_0383,Tuesday,Evening,2024-25 Hip Hop
+STU_0220,0,CENR_0384,Tuesday,Evening,2024-25 Hip Hop
+STU_0221,1,CENR_0385,Tuesday,Evening,2024-25 Hip Hop
+STU_0156,0,CENR_0386,Wednesday,Evening,2024-25 Hip Hop
+STU_0157,1,CENR_0387,Wednesday,Evening,2024-25 Hip Hop
+STU_0158,0,CENR_0388,Wednesday,Evening,2024-25 Hip Hop
+STU_0159,1,CENR_0389,Wednesday,Evening,2024-25 Hip Hop
+STU_0160,0,CENR_0390,Wednesday,Evening,2024-25 Hip Hop
+STU_0161,0,CENR_0391,Wednesday,Evening,2024-25 Hip Hop
+STU_0162,0,CENR_0392,Wednesday,Evening,2024-25 Hip Hop
+STU_0066,1,CENR_0393,Saturday,Afternoon,2024-25 Pointe
+STU_0067,1,CENR_0394,Saturday,Afternoon,2024-25 Pointe
+STU_0068,1,CENR_0395,Saturday,Afternoon,2024-25 Pointe
+STU_0075,1,CENR_0396,Saturday,Afternoon,2024-25 Pointe
+STU_0069,1,CENR_0397,Saturday,Afternoon,2024-25 Pointe
+STU_0070,1,CENR_0398,Saturday,Afternoon,2024-25 Pointe
+STU_0071,0,CENR_0399,Saturday,Afternoon,2024-25 Pointe
+STU_0072,1,CENR_0400,Saturday,Afternoon,2024-25 Pointe
+STU_0073,1,CENR_0401,Saturday,Afternoon,2024-25 Pointe
+STU_0074,1,CENR_0402,Saturday,Afternoon,2024-25 Pointe
+STU_0055,1,CENR_0403,Saturday,Afternoon,2024-25 Pointe
+STU_0070,1,CENR_0404,Tuesday,Evening,2024-25 Pointe
+STU_0072,1,CENR_0405,Tuesday,Evening,2024-25 Pointe
+STU_0073,1,CENR_0406,Tuesday,Evening,2024-25 Pointe
+STU_0074,1,CENR_0407,Tuesday,Evening,2024-25 Pointe
+STU_0222,1,CENR_0408,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_0409,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0010,1,CENR_0410,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0011,1,CENR_0411,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0016,1,CENR_0412,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0017,1,CENR_0413,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0223,1,CENR_0414,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0224,0,CENR_0415,Thursday,Evening,2024-25 Ballet
+STU_0225,0,CENR_0416,Thursday,Evening,2024-25 Ballet
+STU_0089,1,CENR_0417,Thursday,Evening,2024-25 Ballet
+STU_0226,1,CENR_0418,Thursday,Evening,2024-25 Ballet
+STU_0227,0,CENR_0419,Thursday,Evening,2024-25 Ballet
+STU_0228,0,CENR_0420,Thursday,Evening,2024-25 Ballet
+STU_0197,1,CENR_0421,Thursday,Evening,2024-25 Ballet
+STU_0229,0,CENR_0422,Thursday,Evening,2024-25 Ballet
+STU_0230,1,CENR_0423,Thursday,Evening,2024-25 Ballet
+STU_0231,1,CENR_0424,Thursday,Evening,2024-25 Ballet
+STU_0232,1,CENR_0425,Thursday,Evening,2024-25 Ballet
+STU_0233,1,CENR_0426,Thursday,Evening,2024-25 Ballet
+STU_0234,1,CENR_0427,Thursday,Evening,2024-25 Ballet
+STU_0235,0,CENR_0428,Monday,Evening,2024-25 Ballet
+STU_0236,0,CENR_0429,Monday,Evening,2024-25 Ballet
+STU_0237,0,CENR_0430,Monday,Evening,2024-25 Ballet
+STU_0238,1,CENR_0431,Monday,Evening,2024-25 Ballet
+STU_0239,0,CENR_0432,Monday,Evening,2024-25 Ballet
+STU_0240,0,CENR_0433,Monday,Evening,2024-25 Ballet
+STU_0241,1,CENR_0434,Monday,Evening,2024-25 Ballet
+STU_0138,0,CENR_0435,Monday,Evening,2024-25 Ballet
+STU_0242,1,CENR_0436,Thursday,Evening,2024-25 Ballet
+STU_0243,1,CENR_0437,Thursday,Evening,2024-25 Ballet
+STU_0244,1,CENR_0438,Thursday,Evening,2024-25 Ballet
+STU_0245,0,CENR_0439,Thursday,Evening,2024-25 Ballet
+STU_0246,1,CENR_0440,Thursday,Evening,2024-25 Ballet
+STU_0247,1,CENR_0441,Thursday,Evening,2024-25 Ballet
+STU_0248,0,CENR_0442,Thursday,Evening,2024-25 Ballet
+STU_0249,0,CENR_0443,Thursday,Evening,2024-25 Ballet
+STU_0250,1,CENR_0444,Thursday,Evening,2024-25 Ballet
+STU_0141,1,CENR_0445,Wednesday,Evening,2024-25 Ballet
+STU_0251,1,CENR_0446,Wednesday,Evening,2024-25 Ballet
+STU_0252,0,CENR_0447,Wednesday,Evening,2024-25 Ballet
+STU_0079,1,CENR_0448,Wednesday,Evening,2024-25 Ballet
+STU_0253,1,CENR_0449,Wednesday,Evening,2024-25 Ballet
+STU_0118,1,CENR_0450,Wednesday,Evening,2024-25 Ballet
+STU_0254,1,CENR_0451,Wednesday,Evening,2024-25 Ballet
+STU_0255,1,CENR_0452,Wednesday,Evening,2024-25 Ballet
+STU_0143,1,CENR_0453,Wednesday,Evening,2024-25 Ballet
+STU_0256,0,CENR_0454,Monday,Evening,2024-25 Combo
+STU_0257,0,CENR_0455,Monday,Evening,2024-25 Combo
+STU_0258,0,CENR_0456,Monday,Evening,2024-25 Combo
+STU_0259,0,CENR_0457,Monday,Evening,2024-25 Combo
+STU_0260,1,CENR_0458,Monday,Evening,2024-25 Combo
+STU_0261,0,CENR_0459,Monday,Evening,2024-25 Combo
+STU_0262,0,CENR_0460,Tuesday,Evening,2024-25 Combo
+STU_0263,0,CENR_0461,Tuesday,Evening,2024-25 Combo
+STU_0264,1,CENR_0462,Tuesday,Evening,2024-25 Combo
+STU_0265,1,CENR_0463,Tuesday,Evening,2024-25 Combo
+STU_0266,0,CENR_0464,Tuesday,Evening,2024-25 Combo
+STU_0267,0,CENR_0465,Tuesday,Evening,2024-25 Combo
+STU_0268,1,CENR_0466,Tuesday,Evening,2024-25 Combo
+STU_0269,1,CENR_0467,Tuesday,Evening,2024-25 Combo
+STU_0270,1,CENR_0468,Tuesday,Evening,2024-25 Combo
+STU_0271,0,CENR_0469,Tuesday,Evening,2024-25 Combo
+STU_0272,1,CENR_0470,Tuesday,Evening,2024-25 Combo
+STU_0273,1,CENR_0471,Tuesday,Evening,2024-25 Combo
+STU_0171,1,CENR_0472,Tuesday,Evening,2024-25 Combo
+STU_0274,1,CENR_0473,Monday,Evening,2024-25 Combo
+STU_0190,0,CENR_0474,Monday,Evening,2024-25 Combo
+STU_0275,0,CENR_0475,Monday,Evening,2024-25 Combo
+STU_0276,1,CENR_0476,Monday,Evening,2024-25 Combo
+STU_0277,0,CENR_0477,Monday,Evening,2024-25 Combo
+STU_0041,1,CENR_0478,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0092,1,CENR_0479,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0061,1,CENR_0480,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0062,0,CENR_0481,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0043,1,CENR_0482,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0064,1,CENR_0483,Wednesday,Evening,2024-25 Combo
+STU_0463,1,CENR_0484,Wednesday,Evening,2024-25 Combo
+STU_0010,1,CENR_0485,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0011,1,CENR_0486,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0015,1,CENR_0487,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0016,1,CENR_0488,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0017,1,CENR_0489,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0018,1,CENR_0490,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0117,1,CENR_0491,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0028,1,CENR_0492,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_0493,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0010,1,CENR_0494,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0011,1,CENR_0495,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0014,1,CENR_0496,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0115,1,CENR_0497,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0015,1,CENR_0498,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0016,1,CENR_0499,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0017,1,CENR_0500,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0018,1,CENR_0501,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0116,0,CENR_0502,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0117,1,CENR_0503,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0028,1,CENR_0504,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_0505,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0037,1,CENR_0506,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0040,1,CENR_0507,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0041,1,CENR_0508,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0042,1,CENR_0509,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0061,1,CENR_0510,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0043,1,CENR_0511,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0062,0,CENR_0512,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0010,1,CENR_0513,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0011,1,CENR_0514,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0018,1,CENR_0515,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0015,1,CENR_0516,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0016,1,CENR_0517,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0017,1,CENR_0518,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0020,1,CENR_0519,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_0520,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0278,0,CENR_0521,Wednesday,Evening,2024-25 Jazz
+STU_0279,0,CENR_0522,Wednesday,Evening,2024-25 Jazz
+STU_0246,1,CENR_0523,Wednesday,Evening,2024-25 Jazz
+STU_0280,1,CENR_0524,Wednesday,Evening,2024-25 Jazz
+STU_0281,1,CENR_0525,Wednesday,Evening,2024-25 Jazz
+STU_0282,0,CENR_0526,Wednesday,Evening,2024-25 Jazz
+STU_0283,0,CENR_0527,Wednesday,Evening,2024-25 Jazz
+STU_0010,1,CENR_0528,Thursday,Evening,2024-25 Performing Company Technique
+STU_0011,1,CENR_0529,Thursday,Evening,2024-25 Performing Company Technique
+STU_0014,1,CENR_0530,Thursday,Evening,2024-25 Performing Company Technique
+STU_0115,1,CENR_0531,Thursday,Evening,2024-25 Performing Company Technique
+STU_0015,1,CENR_0532,Thursday,Evening,2024-25 Performing Company Technique
+STU_0016,1,CENR_0533,Thursday,Evening,2024-25 Performing Company Technique
+STU_0017,1,CENR_0534,Thursday,Evening,2024-25 Performing Company Technique
+STU_0018,1,CENR_0535,Thursday,Evening,2024-25 Performing Company Technique
+STU_0116,0,CENR_0536,Thursday,Evening,2024-25 Performing Company Technique
+STU_0117,1,CENR_0537,Thursday,Evening,2024-25 Performing Company Technique
+STU_0022,1,CENR_0538,Thursday,Evening,2024-25 Performing Company Technique
+STU_0008,0,CENR_0539,Friday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0079,1,CENR_0540,Friday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0007,1,CENR_0541,Friday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0032,1,CENR_0542,Friday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0034,1,CENR_0543,Friday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0016,1,CENR_0544,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0017,1,CENR_0545,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0018,1,CENR_0546,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0223,1,CENR_0547,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_0548,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0029,1,CENR_0549,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0284,1,CENR_0550,Thursday,Evening,2024-25 Tap
+STU_0246,1,CENR_0551,Thursday,Evening,2024-25 Tap
+STU_0247,1,CENR_0552,Thursday,Evening,2024-25 Tap
+STU_0285,1,CENR_0553,Thursday,Evening,2024-25 Tap
+STU_0249,0,CENR_0554,Thursday,Evening,2024-25 Tap
+STU_0281,1,CENR_0555,Thursday,Evening,2024-25 Tap
+STU_0016,1,CENR_0556,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0018,1,CENR_0557,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0286,0,CENR_0558,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_0559,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0029,1,CENR_0560,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0223,1,CENR_0561,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0287,1,CENR_0562,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0288,1,CENR_0563,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0032,1,CENR_0564,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0289,0,CENR_0565,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0015,1,CENR_0566,Sunday,Morning,Other
+STU_0069,1,CENR_0567,Sunday,Morning,Other
+STU_0058,1,CENR_0568,Sunday,Morning,Other
+STU_0016,1,CENR_0569,Sunday,Morning,Other
+STU_0022,1,CENR_0570,Sunday,Morning,Other
+STU_0554,0,CENR_0571,Sunday,Morning,2024-25 Twinkle Stars
+STU_0555,0,CENR_0572,Sunday,Morning,2024-25 Twinkle Stars
+STU_0556,0,CENR_0573,Sunday,Morning,2024-25 Twinkle Stars
+STU_0067,1,CENR_0574,Sunday,Morning,Other
+STU_0210,1,CENR_0575,Tuesday,Afternoon,2024-25 Ballet
+STU_0290,1,CENR_0576,Tuesday,Afternoon,2024-25 Ballet
+STU_0212,1,CENR_0577,Tuesday,Afternoon,2024-25 Ballet
+STU_0216,1,CENR_0578,Tuesday,Afternoon,2024-25 Ballet
+STU_0291,1,CENR_0579,Tuesday,Afternoon,2024-25 Ballet
+STU_0292,1,CENR_0580,Tuesday,Afternoon,2024-25 Ballet
+STU_0293,0,CENR_0581,Tuesday,Afternoon,2024-25 Ballet
+STU_0221,1,CENR_0582,Tuesday,Afternoon,2024-25 Ballet
+STU_0294,0,CENR_0583,Monday,Evening,2024-25 Combo
+STU_0295,0,CENR_0584,Monday,Evening,2024-25 Combo
+STU_0296,0,CENR_0585,Monday,Evening,2024-25 Combo
+STU_0297,0,CENR_0586,Monday,Evening,2024-25 Combo
+STU_0298,0,CENR_0587,Monday,Evening,2024-25 Combo
+STU_0152,1,CENR_0588,Monday,Evening,2024-25 Combo
+STU_0299,0,CENR_0589,Monday,Evening,2024-25 Combo
+STU_0300,0,CENR_0590,Monday,Evening,2024-25 Combo
+STU_0301,0,CENR_0591,Monday,Evening,2024-25 Combo
+STU_0302,0,CENR_0592,Monday,Evening,2024-25 Combo
+STU_0303,0,CENR_0593,Monday,Evening,2024-25 Combo
+STU_0304,0,CENR_0594,Monday,Evening,2024-25 Combo
+STU_0305,0,CENR_0595,Monday,Evening,2024-25 Combo
+STU_0306,0,CENR_0596,Thursday,Evening,2024-25 Combo
+STU_0307,1,CENR_0597,Thursday,Evening,2024-25 Combo
+STU_0308,0,CENR_0598,Thursday,Evening,2024-25 Combo
+STU_0155,0,CENR_0599,Thursday,Evening,2024-25 Combo
+STU_0309,1,CENR_0600,Tuesday,Evening,2024-25 Combo
+STU_0310,0,CENR_0601,Tuesday,Evening,2024-25 Combo
+STU_0311,1,CENR_0602,Tuesday,Evening,2024-25 Combo
+STU_0312,1,CENR_0603,Tuesday,Evening,2024-25 Combo
+STU_0313,1,CENR_0604,Tuesday,Evening,2024-25 Combo
+STU_0314,1,CENR_0605,Monday,Evening,2024-25 Combo
+STU_0315,0,CENR_0606,Monday,Evening,2024-25 Combo
+STU_0316,1,CENR_0607,Monday,Evening,2024-25 Combo
+STU_0317,0,CENR_0608,Monday,Evening,2024-25 Combo
+STU_0318,0,CENR_0609,Monday,Evening,2024-25 Combo
+STU_0319,0,CENR_0610,Monday,Evening,2024-25 Combo
+STU_0320,0,CENR_0611,Monday,Evening,2024-25 Combo
+STU_0309,1,CENR_0612,Sunday,Morning,2024-25 Combo
+STU_0321,0,CENR_0613,Sunday,Morning,2024-25 Combo
+STU_0322,1,CENR_0614,Sunday,Morning,2024-25 Combo
+STU_0323,0,CENR_0615,Sunday,Morning,2024-25 Combo
+STU_0324,0,CENR_0616,Sunday,Morning,2024-25 Combo
+STU_0325,0,CENR_0617,Sunday,Morning,2024-25 Combo
+STU_0326,0,CENR_0618,Sunday,Morning,2024-25 Combo
+STU_0327,0,CENR_0619,Sunday,Morning,2024-25 Combo
+STU_0328,1,CENR_0620,Sunday,Morning,2024-25 Combo
+STU_0329,0,CENR_0621,Tuesday,Evening,2024-25 Combo
+STU_0330,0,CENR_0622,Tuesday,Evening,2024-25 Combo
+STU_0331,0,CENR_0623,Tuesday,Evening,2024-25 Combo
+STU_0332,1,CENR_0624,Tuesday,Evening,2024-25 Combo
+STU_0333,0,CENR_0625,Tuesday,Evening,2024-25 Combo
+STU_0334,1,CENR_0626,Tuesday,Evening,2024-25 Combo
+STU_0335,1,CENR_0627,Tuesday,Evening,2024-25 Combo
+STU_0336,0,CENR_0628,Tuesday,Evening,2024-25 Combo
+STU_0337,0,CENR_0629,Tuesday,Evening,2024-25 Combo
+STU_0338,0,CENR_0630,Tuesday,Evening,2024-25 Combo
+STU_0339,1,CENR_0631,Tuesday,Evening,2024-25 Combo
+STU_0340,1,CENR_0632,Tuesday,Evening,2024-25 Combo
+STU_0341,0,CENR_0633,Saturday,Afternoon,2024-25 Combo
+STU_0342,1,CENR_0634,Saturday,Afternoon,2024-25 Combo
+STU_0343,1,CENR_0635,Saturday,Afternoon,2024-25 Combo
+STU_0344,0,CENR_0636,Saturday,Afternoon,2024-25 Combo
+STU_0345,0,CENR_0637,Saturday,Afternoon,2024-25 Combo
+STU_0346,1,CENR_0638,Saturday,Afternoon,2024-25 Combo
+STU_0347,1,CENR_0639,Saturday,Afternoon,2024-25 Combo
+STU_0126,1,CENR_0640,Saturday,Afternoon,2024-25 Combo
+STU_0348,1,CENR_0641,Saturday,Afternoon,2024-25 Combo
+STU_0349,0,CENR_0642,Saturday,Afternoon,2024-25 Combo
+STU_0350,0,CENR_0643,Saturday,Afternoon,2024-25 Combo
+STU_0351,0,CENR_0644,Saturday,Afternoon,2024-25 Combo
+STU_0194,1,CENR_0645,Sunday,Afternoon,2024-25 Combo
+STU_0352,1,CENR_0646,Sunday,Afternoon,2024-25 Combo
+STU_0353,1,CENR_0647,Sunday,Afternoon,2024-25 Combo
+STU_0354,1,CENR_0648,Sunday,Afternoon,2024-25 Combo
+STU_0355,1,CENR_0649,Sunday,Afternoon,2024-25 Combo
+STU_0356,1,CENR_0650,Sunday,Afternoon,2024-25 Combo
+STU_0357,1,CENR_0651,Sunday,Afternoon,2024-25 Combo
+STU_0358,1,CENR_0652,Sunday,Afternoon,2024-25 Combo
+STU_0359,1,CENR_0653,Sunday,Afternoon,2024-25 Combo
+STU_0360,1,CENR_0654,Sunday,Afternoon,2024-25 Combo
+STU_0361,1,CENR_0655,Thursday,Evening,2024-25 Combo
+STU_0362,1,CENR_0656,Thursday,Evening,2024-25 Combo
+STU_0363,1,CENR_0657,Thursday,Evening,2024-25 Combo
+STU_0364,0,CENR_0658,Thursday,Evening,2024-25 Combo
+STU_0365,1,CENR_0659,Thursday,Evening,2024-25 Combo
+STU_0366,0,CENR_0660,Thursday,Evening,2024-25 Combo
+STU_0367,1,CENR_0661,Tuesday,Evening,2024-25 Combo
+STU_0368,0,CENR_0662,Tuesday,Evening,2024-25 Combo
+STU_0369,1,CENR_0663,Tuesday,Evening,2024-25 Combo
+STU_0370,1,CENR_0664,Tuesday,Evening,2024-25 Combo
+STU_0371,0,CENR_0665,Tuesday,Evening,2024-25 Combo
+STU_0372,1,CENR_0666,Tuesday,Evening,2024-25 Combo
+STU_0373,0,CENR_0667,Tuesday,Evening,2024-25 Combo
+STU_0374,0,CENR_0668,Tuesday,Evening,2024-25 Combo
+STU_0375,0,CENR_0669,Tuesday,Evening,2024-25 Combo
+STU_0376,0,CENR_0670,Tuesday,Evening,2024-25 Combo
+STU_0377,0,CENR_0671,Tuesday,Evening,2024-25 Combo
+STU_0378,0,CENR_0672,Tuesday,Evening,2024-25 Combo
+STU_0379,0,CENR_0673,Tuesday,Evening,2024-25 Combo
+STU_0380,0,CENR_0674,Tuesday,Evening,2024-25 Combo
+STU_0381,0,CENR_0675,Tuesday,Evening,2024-25 Combo
+STU_0382,1,CENR_0676,Wednesday,Evening,2024-25 Combo
+STU_0383,1,CENR_0677,Wednesday,Evening,2024-25 Combo
+STU_0370,1,CENR_0678,Wednesday,Evening,2024-25 Combo
+STU_0384,1,CENR_0679,Wednesday,Evening,2024-25 Combo
+STU_0385,1,CENR_0680,Wednesday,Evening,2024-25 Combo
+STU_0386,1,CENR_0681,Wednesday,Evening,2024-25 Combo
+STU_0364,0,CENR_0682,Wednesday,Evening,2024-25 Combo
+STU_0387,1,CENR_0683,Wednesday,Evening,2024-25 Combo
+STU_0388,0,CENR_0684,Wednesday,Evening,2024-25 Combo
+STU_0389,0,CENR_0685,Wednesday,Evening,2024-25 Combo
+STU_0390,1,CENR_0686,Wednesday,Evening,2024-25 Combo
+STU_0391,1,CENR_0687,Wednesday,Evening,2024-25 Combo
+STU_0392,1,CENR_0688,Friday,Evening,2024-25 Combo
+STU_0393,0,CENR_0689,Friday,Evening,2024-25 Combo
+STU_0394,1,CENR_0690,Friday,Evening,2024-25 Combo
+STU_0395,1,CENR_0691,Friday,Evening,2024-25 Combo
+STU_0396,0,CENR_0692,Friday,Evening,2024-25 Combo
+STU_0397,1,CENR_0693,Friday,Evening,2024-25 Combo
+STU_0398,1,CENR_0694,Friday,Evening,2024-25 Combo
+STU_0399,0,CENR_0695,Friday,Evening,2024-25 Combo
+STU_0400,1,CENR_0696,Friday,Evening,2024-25 Combo
+STU_0401,0,CENR_0697,Friday,Evening,2024-25 Combo
+STU_0402,1,CENR_0698,Friday,Evening,2024-25 Combo
+STU_0403,1,CENR_0699,Friday,Evening,2024-25 Combo
+STU_0404,1,CENR_0700,Friday,Evening,2024-25 Combo
+STU_0405,0,CENR_0701,Friday,Evening,2024-25 Combo
+STU_0406,0,CENR_0702,Friday,Evening,2024-25 Combo
+STU_0407,0,CENR_0703,Friday,Evening,2024-25 Combo
+STU_0408,1,CENR_0704,Friday,Evening,2024-25 Combo
+STU_0409,0,CENR_0705,Friday,Evening,2024-25 Combo
+STU_0410,0,CENR_0706,Friday,Evening,2024-25 Combo
+STU_0411,0,CENR_0707,Friday,Evening,2024-25 Combo
+STU_0412,0,CENR_0708,Friday,Evening,2024-25 Combo
+STU_0413,0,CENR_0709,Friday,Evening,2024-25 Combo
+STU_0414,0,CENR_0710,Friday,Evening,2024-25 Combo
+STU_0415,0,CENR_0711,Friday,Evening,2024-25 Combo
+STU_0416,0,CENR_0712,Friday,Evening,2024-25 Combo
+STU_0417,0,CENR_0713,Friday,Evening,2024-25 Combo
+STU_0418,1,CENR_0714,Monday,Evening,2024-25 Combo
+STU_0419,1,CENR_0715,Monday,Evening,2024-25 Combo
+STU_0207,0,CENR_0716,Monday,Evening,2024-25 Combo
+STU_0420,1,CENR_0717,Monday,Evening,2024-25 Combo
+STU_0421,1,CENR_0718,Monday,Evening,2024-25 Combo
+STU_0422,0,CENR_0719,Monday,Evening,2024-25 Combo
+STU_0423,0,CENR_0720,Monday,Evening,2024-25 Combo
+STU_0424,1,CENR_0721,Monday,Evening,2024-25 Combo
+STU_0425,1,CENR_0722,Monday,Evening,2024-25 Combo
+STU_0426,0,CENR_0723,Monday,Evening,2024-25 Combo
+STU_0427,1,CENR_0724,Monday,Evening,2024-25 Combo
+STU_0428,1,CENR_0725,Monday,Evening,2024-25 Combo
+STU_0429,1,CENR_0726,Monday,Evening,2024-25 Combo
+STU_0430,1,CENR_0727,Monday,Evening,2024-25 Combo
+STU_0431,0,CENR_0728,Monday,Evening,2024-25 Combo
+STU_0432,1,CENR_0729,Monday,Evening,2024-25 Combo
+STU_0433,1,CENR_0730,Monday,Evening,2024-25 Combo
+STU_0434,1,CENR_0731,Monday,Evening,2024-25 Combo
+STU_0435,1,CENR_0732,Monday,Evening,2024-25 Combo
+STU_0436,1,CENR_0733,Monday,Evening,2024-25 Combo
+STU_0437,1,CENR_0734,Tuesday,Evening,2024-25 Combo
+STU_0438,0,CENR_0735,Tuesday,Evening,2024-25 Combo
+STU_0439,1,CENR_0736,Tuesday,Evening,2024-25 Combo
+STU_0440,0,CENR_0737,Tuesday,Evening,2024-25 Combo
+STU_0441,0,CENR_0738,Tuesday,Evening,2024-25 Combo
+STU_0442,0,CENR_0739,Tuesday,Evening,2024-25 Combo
+STU_0443,0,CENR_0740,Tuesday,Evening,2024-25 Combo
+STU_0444,1,CENR_0741,Tuesday,Evening,2024-25 Combo
+STU_0445,0,CENR_0742,Tuesday,Evening,2024-25 Combo
+STU_0446,0,CENR_0743,Tuesday,Evening,2024-25 Combo
+STU_0447,1,CENR_0744,Tuesday,Evening,2024-25 Combo
+STU_0448,0,CENR_0745,Tuesday,Evening,2024-25 Combo
+STU_0449,1,CENR_0746,Tuesday,Evening,2024-25 Combo
+STU_0450,0,CENR_0747,Tuesday,Evening,2024-25 Combo
+STU_0451,1,CENR_0748,Tuesday,Evening,2024-25 Combo
+STU_0452,1,CENR_0749,Wednesday,Evening,2024-25 Combo
+STU_0453,1,CENR_0750,Wednesday,Evening,2024-25 Combo
+STU_0454,1,CENR_0751,Wednesday,Evening,2024-25 Combo
+STU_0455,1,CENR_0752,Wednesday,Evening,2024-25 Combo
+STU_0456,1,CENR_0753,Wednesday,Evening,2024-25 Combo
+STU_0457,1,CENR_0754,Wednesday,Evening,2024-25 Combo
+STU_0458,1,CENR_0755,Wednesday,Evening,2024-25 Combo
+STU_0342,1,CENR_0756,Wednesday,Evening,2024-25 Combo
+STU_0459,0,CENR_0757,Wednesday,Evening,2024-25 Combo
+STU_0460,1,CENR_0758,Wednesday,Evening,2024-25 Combo
+STU_0461,1,CENR_0759,Wednesday,Evening,2024-25 Combo
+STU_0462,1,CENR_0760,Saturday,Afternoon,2024-25 Combo
+STU_0463,1,CENR_0761,Saturday,Afternoon,2024-25 Combo
+STU_0464,1,CENR_0762,Saturday,Afternoon,2024-25 Combo
+STU_0465,1,CENR_0763,Saturday,Afternoon,2024-25 Combo
+STU_0466,0,CENR_0764,Saturday,Afternoon,2024-25 Combo
+STU_0453,1,CENR_0765,Saturday,Afternoon,2024-25 Combo
+STU_0467,0,CENR_0766,Saturday,Afternoon,2024-25 Combo
+STU_0468,0,CENR_0767,Saturday,Afternoon,2024-25 Combo
+STU_0066,1,CENR_0768,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0065,1,CENR_0769,Wednesday,Evening,2024-25 Combo
+STU_0200,0,CENR_0770,Wednesday,Evening,2024-25 Combo
+STU_0469,1,CENR_0771,Wednesday,Evening,2024-25 Combo
+STU_0470,1,CENR_0772,Wednesday,Evening,2024-25 Combo
+STU_0471,1,CENR_0773,Wednesday,Evening,2024-25 Combo
+STU_0472,1,CENR_0774,Thursday,Evening,2024-25 Combo
+STU_0473,0,CENR_0775,Thursday,Evening,2024-25 Combo
+STU_0460,1,CENR_0776,Thursday,Evening,2024-25 Combo
+STU_0474,0,CENR_0777,Thursday,Evening,2024-25 Combo
+STU_0475,0,CENR_0778,Thursday,Evening,2024-25 Combo
+STU_0007,1,CENR_0779,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0476,1,CENR_0780,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0255,1,CENR_0781,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0008,0,CENR_0782,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0477,0,CENR_0783,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0141,1,CENR_0784,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0078,0,CENR_0785,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0408,1,CENR_0786,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0142,1,CENR_0787,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0362,1,CENR_0788,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0106,0,CENR_0789,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0478,0,CENR_0790,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0268,1,CENR_0791,Monday,Evening,2024-25 Hip Hop
+STU_0481,0,CENR_0792,Monday,Evening,2024-25 Hip Hop
+STU_0482,1,CENR_0793,Monday,Evening,2024-25 Hip Hop
+STU_0483,1,CENR_0794,Monday,Evening,2024-25 Hip Hop
+STU_0272,1,CENR_0795,Monday,Evening,2024-25 Hip Hop
+STU_0404,1,CENR_0796,Monday,Evening,2024-25 Hip Hop
+STU_0484,1,CENR_0797,Monday,Evening,2024-25 Hip Hop
+STU_0224,0,CENR_0798,Thursday,Afternoon,2024-25 Hip Hop
+STU_0485,1,CENR_0799,Thursday,Afternoon,2024-25 Hip Hop
+STU_0089,1,CENR_0800,Thursday,Afternoon,2024-25 Hip Hop
+STU_0077,1,CENR_0801,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0008,0,CENR_0802,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0103,1,CENR_0803,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0079,1,CENR_0804,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0118,1,CENR_0805,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0105,1,CENR_0806,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0254,1,CENR_0807,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0380,0,CENR_0808,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0007,1,CENR_0809,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0032,1,CENR_0810,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0034,1,CENR_0811,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0086,1,CENR_0812,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0092,1,CENR_0813,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0093,1,CENR_0814,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0094,1,CENR_0815,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0095,1,CENR_0816,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0096,1,CENR_0817,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0097,1,CENR_0818,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0194,1,CENR_0819,Sunday,Afternoon,2024-25 Lyrical
+STU_0195,1,CENR_0820,Sunday,Afternoon,2024-25 Lyrical
+STU_0352,1,CENR_0821,Sunday,Afternoon,2024-25 Lyrical
+STU_0196,0,CENR_0822,Sunday,Afternoon,2024-25 Lyrical
+STU_0419,1,CENR_0823,Sunday,Afternoon,2024-25 Lyrical
+STU_0363,1,CENR_0824,Sunday,Afternoon,2024-25 Lyrical
+STU_0384,1,CENR_0825,Sunday,Afternoon,2024-25 Lyrical
+STU_0105,1,CENR_0826,Sunday,Afternoon,2024-25 Lyrical
+STU_0357,1,CENR_0827,Sunday,Afternoon,2024-25 Lyrical
+STU_0232,1,CENR_0828,Sunday,Afternoon,2024-25 Lyrical
+STU_0420,1,CENR_0829,Sunday,Afternoon,2024-25 Lyrical
+STU_0486,0,CENR_0830,Sunday,Afternoon,2024-25 Lyrical
+STU_0487,1,CENR_0831,Monday,Evening,2024-25 Tap
+STU_0440,0,CENR_0832,Monday,Evening,2024-25 Tap
+STU_0290,1,CENR_0833,Monday,Evening,2024-25 Tap
+STU_0488,1,CENR_0834,Monday,Evening,2024-25 Tap
+STU_0428,1,CENR_0835,Monday,Evening,2024-25 Tap
+STU_0489,1,CENR_0836,Monday,Evening,2024-25 Tap
+STU_0451,1,CENR_0837,Monday,Evening,2024-25 Tap
+STU_0192,0,CENR_0838,Saturday,Afternoon,2024-25 Ta
+STU_0017,1,CENR_0839,Sunday,Morning,Other
+STU_0032,1,CENR_0840,Sunday,Morning,Other
+STU_0050,1,CENR_0841,Sunday,Morning,Other
+STU_0051,1,CENR_0842,Sunday,Morning,Other
+STU_0011,1,CENR_0843,Sunday,Morning,Other
+STU_0018,1,CENR_0844,Sunday,Morning,Other
+STU_0009,1,CENR_0845,Saturday,Morning,2024-25 Pointe
+STU_0044,1,CENR_0846,Saturday,Morning,2024-25 Pointe
+STU_0057,1,CENR_0847,Saturday,Morning,2024-25 Pointe
+STU_0058,1,CENR_0848,Saturday,Morning,2024-25 Pointe
+STU_0024,0,CENR_0849,Saturday,Morning,2024-25 Pointe
+STU_0046,0,CENR_0850,Saturday,Morning,2024-25 Pointe
+STU_0047,1,CENR_0851,Saturday,Morning,2024-25 Pointe
+STU_0048,1,CENR_0852,Saturday,Morning,2024-25 Pointe
+STU_0049,1,CENR_0853,Saturday,Morning,2024-25 Pointe
+STU_0050,1,CENR_0854,Saturday,Morning,2024-25 Pointe
+STU_0051,1,CENR_0855,Saturday,Morning,2024-25 Pointe
+STU_0027,0,CENR_0856,Saturday,Morning,2024-25 Pointe
+STU_0052,1,CENR_0857,Saturday,Morning,2024-25 Pointe
+STU_0054,1,CENR_0858,Saturday,Morning,2024-25 Pointe
+STU_0056,1,CENR_0859,Saturday,Morning,2024-25 Pointe
+STU_0009,1,CENR_0860,Wednesday,Evening,2024-25 Pointe
+STU_0044,1,CENR_0861,Wednesday,Evening,2024-25 Pointe
+STU_0057,1,CENR_0862,Wednesday,Evening,2024-25 Pointe
+STU_0058,1,CENR_0863,Wednesday,Evening,2024-25 Pointe
+STU_0047,1,CENR_0864,Wednesday,Evening,2024-25 Pointe
+STU_0048,1,CENR_0865,Wednesday,Evening,2024-25 Pointe
+STU_0049,1,CENR_0866,Wednesday,Evening,2024-25 Pointe
+STU_0050,1,CENR_0867,Wednesday,Evening,2024-25 Pointe
+STU_0051,1,CENR_0868,Wednesday,Evening,2024-25 Pointe
+STU_0052,1,CENR_0869,Wednesday,Evening,2024-25 Pointe
+STU_0055,1,CENR_0870,Wednesday,Evening,2024-25 Pointe
+STU_0056,1,CENR_0871,Wednesday,Evening,2024-25 Pointe
+STU_0210,1,CENR_0872,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0212,1,CENR_0873,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0216,1,CENR_0874,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0291,1,CENR_0875,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0449,1,CENR_0876,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0367,1,CENR_0877,Tuesday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0369,1,CENR_0878,Tuesday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0126,1,CENR_0879,Tuesday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0372,1,CENR_0880,Tuesday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0469,1,CENR_0881,Tuesday,Afternoon,2024-25 Performing Company Rehearsal
+STU_0330,0,CENR_0882,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0266,0,CENR_0883,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0317,0,CENR_0884,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0226,1,CENR_0885,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0334,1,CENR_0886,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0335,1,CENR_0887,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0338,0,CENR_0888,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0067,1,CENR_0889,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0068,1,CENR_0890,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0069,1,CENR_0891,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0071,0,CENR_0892,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0072,1,CENR_0893,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0073,1,CENR_0894,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0074,1,CENR_0895,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0052,1,CENR_0896,Sunday,Morning,Other
+STU_0067,1,CENR_0897,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0069,1,CENR_0898,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0070,1,CENR_0899,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0071,0,CENR_0900,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0072,1,CENR_0901,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0073,1,CENR_0902,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0074,1,CENR_0903,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0067,1,CENR_0904,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0068,1,CENR_0905,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0149,1,CENR_0906,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0069,1,CENR_0907,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0070,1,CENR_0908,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0850,1,CENR_0909,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0072,1,CENR_0910,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0073,1,CENR_0911,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0074,1,CENR_0912,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0067,1,CENR_0913,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0068,1,CENR_0914,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0069,1,CENR_0915,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0070,1,CENR_0916,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0071,0,CENR_0917,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0072,1,CENR_0918,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0073,1,CENR_0919,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0074,1,CENR_0920,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0067,1,CENR_0921,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0068,1,CENR_0922,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0069,1,CENR_0923,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0070,1,CENR_0924,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0072,1,CENR_0925,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0073,1,CENR_0926,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0074,1,CENR_0927,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0070,1,CENR_0928,Sunday,Morning,Other
+STU_0073,1,CENR_0929,Sunday,Morning,Other
+STU_0074,1,CENR_0930,Sunday,Morning,Other
+STU_0071,0,CENR_0931,Sunday,Morning,Other
+STU_0072,1,CENR_0932,Sunday,Morning,Other
+STU_0071,0,CENR_0933,Sunday,Morning,Other
+STU_0071,0,CENR_0934,Sunday,Morning,Other
+STU_0044,1,CENR_0935,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0057,1,CENR_0936,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_0937,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0048,1,CENR_0938,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0049,1,CENR_0939,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0050,1,CENR_0940,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0051,1,CENR_0941,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0490,0,CENR_0942,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0059,0,CENR_0943,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0009,1,CENR_0944,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0044,1,CENR_0945,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0057,1,CENR_0946,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_0947,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0049,1,CENR_0948,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0050,1,CENR_0949,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0051,1,CENR_0950,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0052,1,CENR_0951,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0054,1,CENR_0952,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0055,1,CENR_0953,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0056,1,CENR_0954,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0009,1,CENR_0955,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0044,1,CENR_0956,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0057,1,CENR_0957,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_0958,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0047,1,CENR_0959,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0048,1,CENR_0960,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0049,1,CENR_0961,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0050,1,CENR_0962,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0051,1,CENR_0963,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0052,1,CENR_0964,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0054,1,CENR_0965,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0055,1,CENR_0966,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0056,1,CENR_0967,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0009,1,CENR_0968,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0044,1,CENR_0969,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0057,1,CENR_0970,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_0971,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0048,1,CENR_0972,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0049,1,CENR_0973,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0050,1,CENR_0974,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0051,1,CENR_0975,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0052,1,CENR_0976,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0055,1,CENR_0977,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0067,1,CENR_0978,Wednesday,Evening,2024-25 Pointe
+STU_0068,1,CENR_0979,Wednesday,Evening,2024-25 Pointe
+STU_0075,1,CENR_0980,Wednesday,Evening,2024-25 Pointe
+STU_0069,1,CENR_0981,Wednesday,Evening,2024-25 Pointe
+STU_0070,1,CENR_0982,Wednesday,Evening,2024-25 Pointe
+STU_0071,0,CENR_0983,Wednesday,Evening,2024-25 Pointe
+STU_0072,1,CENR_0984,Wednesday,Evening,2024-25 Pointe
+STU_0073,1,CENR_0985,Wednesday,Evening,2024-25 Pointe
+STU_0074,1,CENR_0986,Wednesday,Evening,2024-25 Pointe
+STU_0009,1,CENR_0987,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0057,1,CENR_0988,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_0989,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0286,0,CENR_0990,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0054,1,CENR_0991,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0044,1,CENR_0992,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0057,1,CENR_0993,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0058,1,CENR_0994,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0047,1,CENR_0995,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0048,1,CENR_0996,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0049,1,CENR_0997,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0050,1,CENR_0998,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0051,1,CENR_0999,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0056,1,CENR_1000,Wednesday,Evening,2024-25 Performing Company Technique
+STU_0491,0,CENR_1001,Thursday,Evening,2024-25 Twinkle Babies
+STU_0492,0,CENR_1002,Thursday,Evening,2024-25 Twinkle Babies
+STU_0493,0,CENR_1003,Thursday,Evening,2024-25 Twinkle Babies
+STU_0494,0,CENR_1004,Tuesday,Evening,2024-25 Twinkle Babies
+STU_0495,0,CENR_1005,Tuesday,Evening,2024-25 Twinkle Babies
+STU_0496,0,CENR_1006,Tuesday,Evening,2024-25 Twinkle Babies
+STU_0497,0,CENR_1007,Saturday,Morning,2024-25 Twinkle Babies
+STU_0498,0,CENR_1008,Saturday,Morning,2024-25 Twinkle Babies
+STU_0499,1,CENR_1009,Saturday,Morning,2024-25 Twinkle Babies
+STU_0500,0,CENR_1010,Saturday,Morning,2024-25 Twinkle Babies
+STU_0501,0,CENR_1011,Saturday,Morning,2024-25 Twinkle Babies
+STU_0502,0,CENR_1012,Saturday,Morning,2024-25 Twinkle Babies
+STU_0503,0,CENR_1013,Saturday,Morning,2024-25 Twinkle Babies
+STU_0504,0,CENR_1014,Saturday,Morning,2024-25 Twinkle Babies
+STU_0505,0,CENR_1015,Saturday,Morning,2024-25 Twinkle Babies
+STU_0506,0,CENR_1016,Saturday,Morning,2024-25 Twinkle Babies
+STU_0507,0,CENR_1017,Saturday,Morning,2024-25 Twinkle Babies
+STU_0508,0,CENR_1018,Saturday,Morning,2024-25 Twinkle Babies
+STU_0509,0,CENR_1019,Saturday,Morning,2024-25 Twinkle Babies
+STU_0510,0,CENR_1020,Saturday,Morning,2024-25 Twinkle Babies
+STU_0511,0,CENR_1021,Saturday,Morning,2024-25 Twinkle Babies
+STU_0512,0,CENR_1022,Saturday,Morning,2024-25 Twinkle Babies
+STU_0513,1,CENR_1023,Saturday,Morning,2024-25 Twinkle Babies
+STU_0514,0,CENR_1024,Saturday,Morning,2024-25 Twinkle Babies
+STU_0515,0,CENR_1025,Saturday,Morning,2024-25 Twinkle Babies
+STU_0516,0,CENR_1026,Saturday,Morning,2024-25 Twinkle Babies
+STU_0517,0,CENR_1027,Saturday,Morning,2024-25 Twinkle Babies
+STU_0518,0,CENR_1028,Saturday,Morning,2024-25 Twinkle Babies
+STU_0519,0,CENR_1029,Saturday,Morning,2024-25 Twinkle Babies
+STU_0520,0,CENR_1030,Saturday,Morning,2024-25 Twinkle Babies
+STU_0521,0,CENR_1031,Saturday,Morning,2024-25 Twinkle Babies
+STU_0522,0,CENR_1032,Saturday,Morning,2024-25 Twinkle Babies
+STU_0523,0,CENR_1033,Saturday,Morning,2024-25 Twinkle Babies
+STU_0524,0,CENR_1034,Saturday,Morning,2024-25 Twinkle Babies
+STU_0525,1,CENR_1035,Saturday,Morning,2024-25 Twinkle Babies
+STU_0526,0,CENR_1036,Saturday,Morning,2024-25 Twinkle Babies
+STU_0527,0,CENR_1037,Saturday,Morning,2024-25 Twinkle Babies
+STU_0528,0,CENR_1038,Saturday,Morning,2024-25 Twinkle Babies
+STU_0529,0,CENR_1039,Saturday,Morning,2024-25 Twinkle Babies
+STU_0530,0,CENR_1040,Sunday,Morning,2024-25 Twinkle Babies
+STU_0531,0,CENR_1041,Sunday,Morning,2024-25 Twinkle Babies
+STU_0499,1,CENR_1042,Sunday,Morning,2024-25 Twinkle Babies
+STU_0500,0,CENR_1043,Sunday,Morning,2024-25 Twinkle Babies
+STU_0532,1,CENR_1044,Sunday,Morning,2024-25 Twinkle Babies
+STU_0533,0,CENR_1045,Sunday,Morning,2024-25 Twinkle Babies
+STU_0534,0,CENR_1046,Sunday,Morning,2024-25 Twinkle Babies
+STU_0535,0,CENR_1047,Sunday,Morning,2024-25 Twinkle Babies
+STU_0536,0,CENR_1048,Sunday,Morning,2024-25 Twinkle Babies
+STU_0537,0,CENR_1049,Sunday,Morning,2024-25 Twinkle Babies
+STU_0538,0,CENR_1050,Sunday,Morning,2024-25 Twinkle Babies
+STU_0539,0,CENR_1051,Sunday,Morning,2024-25 Twinkle Babies
+STU_0540,0,CENR_1052,Sunday,Morning,2024-25 Twinkle Babies
+STU_0530,0,CENR_1053,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0499,1,CENR_1054,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0541,0,CENR_1055,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0533,0,CENR_1056,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0542,0,CENR_1057,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0543,0,CENR_1058,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0506,0,CENR_1059,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0544,0,CENR_1060,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0514,0,CENR_1061,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0545,0,CENR_1062,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0546,0,CENR_1063,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0547,0,CENR_1064,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0517,0,CENR_1065,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0548,0,CENR_1066,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0549,0,CENR_1067,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0550,0,CENR_1068,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0551,0,CENR_1069,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0552,0,CENR_1070,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0553,0,CENR_1071,Wednesday,Evening,2024-25 Twinkle Babies
+STU_0557,0,CENR_1072,Sunday,Morning,2024-25 Twinkle Stars
+STU_0558,0,CENR_1073,Sunday,Morning,2024-25 Twinkle Stars
+STU_0559,0,CENR_1074,Sunday,Morning,2024-25 Twinkle Stars
+STU_0560,0,CENR_1075,Sunday,Morning,2024-25 Twinkle Stars
+STU_0561,1,CENR_1076,Sunday,Morning,2024-25 Twinkle Stars
+STU_0562,0,CENR_1077,Sunday,Morning,2024-25 Twinkle Stars
+STU_0563,0,CENR_1078,Sunday,Morning,2024-25 Twinkle Stars
+STU_0564,0,CENR_1079,Sunday,Morning,2024-25 Twinkle Stars
+STU_0565,0,CENR_1080,Monday,Evening,2024-25 Twinkle Stars
+STU_0566,0,CENR_1081,Monday,Evening,2024-25 Twinkle Stars
+STU_0567,0,CENR_1082,Monday,Evening,2024-25 Twinkle Stars
+STU_0568,0,CENR_1083,Monday,Evening,2024-25 Twinkle Stars
+STU_0569,1,CENR_1084,Monday,Evening,2024-25 Twinkle Stars
+STU_0570,0,CENR_1085,Monday,Evening,2024-25 Twinkle Stars
+STU_0571,0,CENR_1086,Monday,Evening,2024-25 Twinkle Stars
+STU_0572,0,CENR_1087,Monday,Evening,2024-25 Twinkle Stars
+STU_0573,0,CENR_1088,Monday,Evening,2024-25 Twinkle Stars
+STU_0574,0,CENR_1089,Monday,Evening,2024-25 Twinkle Stars
+STU_0575,0,CENR_1090,Monday,Evening,2024-25 Twinkle Stars
+STU_0576,0,CENR_1091,Monday,Evening,2024-25 Twinkle Stars
+STU_0577,0,CENR_1092,Monday,Evening,2024-25 Twinkle Stars
+STU_0578,1,CENR_1093,Thursday,Evening,2024-25 Twinkle Stars
+STU_0579,0,CENR_1094,Thursday,Evening,2024-25 Twinkle Stars
+STU_0580,0,CENR_1095,Thursday,Evening,2024-25 Twinkle Stars
+STU_0581,0,CENR_1096,Thursday,Evening,2024-25 Twinkle Stars
+STU_0582,0,CENR_1097,Thursday,Evening,2024-25 Twinkle Stars
+STU_0583,0,CENR_1098,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0584,0,CENR_1099,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0585,0,CENR_1100,Monday,Evening,2024-25 Twinkle Stars
+STU_0586,0,CENR_1101,Monday,Evening,2024-25 Twinkle Stars
+STU_0587,0,CENR_1102,Monday,Evening,2024-25 Twinkle Stars
+STU_0588,1,CENR_1103,Monday,Evening,2024-25 Twinkle Stars
+STU_0589,0,CENR_1104,Monday,Evening,2024-25 Twinkle Stars
+STU_0590,0,CENR_1105,Monday,Evening,2024-25 Twinkle Stars
+STU_0591,0,CENR_1106,Monday,Evening,2024-25 Twinkle Stars
+STU_0592,0,CENR_1107,Monday,Evening,2024-25 Twinkle Stars
+STU_0593,0,CENR_1108,Monday,Evening,2024-25 Twinkle Stars
+STU_0594,0,CENR_1109,Monday,Evening,2024-25 Twinkle Stars
+STU_0595,0,CENR_1110,Thursday,Evening,2024-25 Twinkle Stars
+STU_0596,0,CENR_1111,Thursday,Evening,2024-25 Twinkle Stars
+STU_0597,0,CENR_1112,Thursday,Evening,2024-25 Twinkle Stars
+STU_0598,0,CENR_1113,Thursday,Evening,2024-25 Twinkle Stars
+STU_0599,0,CENR_1114,Thursday,Evening,2024-25 Twinkle Stars
+STU_0600,0,CENR_1115,Thursday,Evening,2024-25 Twinkle Stars
+STU_0601,0,CENR_1116,Thursday,Evening,2024-25 Twinkle Stars
+STU_0602,0,CENR_1117,Thursday,Evening,2024-25 Twinkle Stars
+STU_0603,0,CENR_1118,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0604,0,CENR_1119,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0605,0,CENR_1120,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0606,0,CENR_1121,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0607,0,CENR_1122,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0608,1,CENR_1123,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0609,0,CENR_1124,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0610,0,CENR_1125,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0611,0,CENR_1126,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0612,0,CENR_1127,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0613,0,CENR_1128,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0614,0,CENR_1129,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0615,0,CENR_1130,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0616,0,CENR_1131,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0617,0,CENR_1132,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0618,1,CENR_1133,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0619,0,CENR_1134,Saturday,Morning,2024-25 Twinkle Stars
+STU_0620,0,CENR_1135,Saturday,Morning,2024-25 Twinkle Stars
+STU_0621,0,CENR_1136,Saturday,Morning,2024-25 Twinkle Stars
+STU_0622,0,CENR_1137,Saturday,Morning,2024-25 Twinkle Stars
+STU_0623,0,CENR_1138,Saturday,Morning,2024-25 Twinkle Stars
+STU_0624,0,CENR_1139,Saturday,Morning,2024-25 Twinkle Stars
+STU_0625,0,CENR_1140,Saturday,Morning,2024-25 Twinkle Stars
+STU_0626,0,CENR_1141,Saturday,Morning,2024-25 Twinkle Stars
+STU_0627,0,CENR_1142,Saturday,Morning,2024-25 Twinkle Stars
+STU_0628,0,CENR_1143,Saturday,Morning,2024-25 Twinkle Stars
+STU_0629,0,CENR_1144,Saturday,Morning,2024-25 Twinkle Stars
+STU_0630,0,CENR_1145,Saturday,Morning,2024-25 Twinkle Stars
+STU_0631,0,CENR_1146,Saturday,Morning,2024-25 Twinkle Stars
+STU_0632,0,CENR_1147,Saturday,Morning,2024-25 Twinkle Stars
+STU_0633,0,CENR_1148,Saturday,Morning,2024-25 Twinkle Stars
+STU_0634,0,CENR_1149,Saturday,Morning,2024-25 Twinkle Stars
+STU_0635,0,CENR_1150,Saturday,Morning,2024-25 Twinkle Stars
+STU_0636,0,CENR_1151,Saturday,Morning,2024-25 Twinkle Stars
+STU_0637,0,CENR_1152,Saturday,Morning,2024-25 Twinkle Stars
+STU_0638,0,CENR_1153,Saturday,Morning,2024-25 Twinkle Stars
+STU_0639,0,CENR_1154,Saturday,Morning,2024-25 Twinkle Stars
+STU_0640,0,CENR_1155,Saturday,Morning,2024-25 Twinkle Stars
+STU_0641,0,CENR_1156,Saturday,Morning,2024-25 Twinkle Stars
+STU_0642,0,CENR_1157,Saturday,Morning,2024-25 Twinkle Stars
+STU_0643,0,CENR_1158,Saturday,Morning,2024-25 Twinkle Stars
+STU_0644,0,CENR_1159,Saturday,Morning,2024-25 Twinkle Stars
+STU_0645,0,CENR_1160,Saturday,Morning,2024-25 Twinkle Stars
+STU_0646,0,CENR_1161,Saturday,Morning,2024-25 Twinkle Stars
+STU_0647,0,CENR_1162,Saturday,Morning,2024-25 Twinkle Stars
+STU_0648,0,CENR_1163,Saturday,Morning,2024-25 Twinkle Stars
+STU_0649,1,CENR_1164,Saturday,Morning,2024-25 Twinkle Stars
+STU_0644,0,CENR_1165,Saturday,Morning,2024-25 Twinkle Stars
+STU_0650,0,CENR_1166,Saturday,Morning,2024-25 Twinkle Stars
+STU_0651,0,CENR_1167,Saturday,Morning,2024-25 Twinkle Stars
+STU_0652,0,CENR_1168,Saturday,Morning,2024-25 Twinkle Stars
+STU_0653,0,CENR_1169,Saturday,Morning,2024-25 Twinkle Stars
+STU_0561,1,CENR_1170,Saturday,Morning,2024-25 Twinkle Stars
+STU_0654,0,CENR_1171,Saturday,Morning,2024-25 Twinkle Stars
+STU_0655,0,CENR_1172,Saturday,Morning,2024-25 Twinkle Stars
+STU_0656,0,CENR_1173,Saturday,Morning,2024-25 Twinkle Stars
+STU_0657,0,CENR_1174,Saturday,Morning,2024-25 Twinkle Stars
+STU_0658,0,CENR_1175,Saturday,Morning,2024-25 Twinkle Stars
+STU_0659,0,CENR_1176,Saturday,Morning,2024-25 Twinkle Stars
+STU_0660,0,CENR_1177,Saturday,Morning,2024-25 Twinkle Stars
+STU_0661,0,CENR_1178,Saturday,Morning,2024-25 Twinkle Stars
+STU_0662,0,CENR_1179,Saturday,Morning,2024-25 Twinkle Stars
+STU_0663,0,CENR_1180,Saturday,Morning,2024-25 Twinkle Stars
+STU_0664,0,CENR_1181,Saturday,Morning,2024-25 Twinkle Stars
+STU_0665,0,CENR_1182,Saturday,Morning,2024-25 Twinkle Stars
+STU_0666,0,CENR_1183,Saturday,Morning,2024-25 Twinkle Stars
+STU_0667,0,CENR_1184,Saturday,Morning,2024-25 Twinkle Stars
+STU_0668,0,CENR_1185,Saturday,Morning,2024-25 Twinkle Stars
+STU_0669,0,CENR_1186,Saturday,Morning,2024-25 Twinkle Stars
+STU_0670,0,CENR_1187,Saturday,Morning,2024-25 Twinkle Stars
+STU_0671,0,CENR_1188,Saturday,Morning,2024-25 Twinkle Stars
+STU_0672,0,CENR_1189,Sunday,Morning,2024-25 Twinkle Stars
+STU_0673,0,CENR_1190,Sunday,Morning,2024-25 Twinkle Stars
+STU_0674,0,CENR_1191,Sunday,Morning,2024-25 Twinkle Stars
+STU_0675,0,CENR_1192,Sunday,Morning,2024-25 Twinkle Stars
+STU_0676,0,CENR_1193,Sunday,Morning,2024-25 Twinkle Stars
+STU_0677,0,CENR_1194,Sunday,Morning,2024-25 Twinkle Stars
+STU_0650,0,CENR_1195,Sunday,Morning,2024-25 Twinkle Stars
+STU_0678,0,CENR_1196,Sunday,Morning,2024-25 Twinkle Stars
+STU_0679,0,CENR_1197,Sunday,Morning,2024-25 Twinkle Stars
+STU_0680,0,CENR_1198,Sunday,Morning,2024-25 Twinkle Stars
+STU_0681,0,CENR_1199,Sunday,Morning,2024-25 Twinkle Stars
+STU_0682,0,CENR_1200,Sunday,Morning,2024-25 Twinkle Stars
+STU_0683,0,CENR_1201,Sunday,Morning,2024-25 Twinkle Stars
+STU_0684,1,CENR_1202,Sunday,Morning,2024-25 Twinkle Stars
+STU_0685,0,CENR_1203,Thursday,Evening,2024-25 Twinkle Stars
+STU_0561,1,CENR_1204,Thursday,Evening,2024-25 Twinkle Stars
+STU_0686,0,CENR_1205,Thursday,Evening,2024-25 Twinkle Stars
+STU_0687,0,CENR_1206,Thursday,Evening,2024-25 Twinkle Stars
+STU_0688,0,CENR_1207,Thursday,Evening,2024-25 Twinkle Stars
+STU_0689,0,CENR_1208,Thursday,Evening,2024-25 Twinkle Stars
+STU_0690,0,CENR_1209,Thursday,Evening,2024-25 Twinkle Stars
+STU_0691,0,CENR_1210,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0653,0,CENR_1211,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0624,0,CENR_1212,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0692,0,CENR_1213,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0688,0,CENR_1214,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0614,0,CENR_1215,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0617,0,CENR_1216,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0650,0,CENR_1217,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0693,0,CENR_1218,Friday,Evening,2024-25 Twinkle Stars
+STU_0694,0,CENR_1219,Friday,Evening,2024-25 Twinkle Stars
+STU_0695,0,CENR_1220,Friday,Evening,2024-25 Twinkle Stars
+STU_0696,0,CENR_1221,Friday,Evening,2024-25 Twinkle Stars
+STU_0697,0,CENR_1222,Monday,Evening,2024-25 Twinkle Stars
+STU_0698,0,CENR_1223,Monday,Evening,2024-25 Twinkle Stars
+STU_0699,0,CENR_1224,Monday,Evening,2024-25 Twinkle Stars
+STU_0700,0,CENR_1225,Monday,Evening,2024-25 Twinkle Stars
+STU_0701,0,CENR_1226,Monday,Evening,2024-25 Twinkle Stars
+STU_0702,0,CENR_1227,Monday,Evening,2024-25 Twinkle Stars
+STU_0703,0,CENR_1228,Monday,Evening,2024-25 Twinkle Stars
+STU_0704,0,CENR_1229,Monday,Evening,2024-25 Twinkle Stars
+STU_0705,0,CENR_1230,Monday,Evening,2024-25 Twinkle Stars
+STU_0706,0,CENR_1231,Monday,Evening,2024-25 Twinkle Stars
+STU_0707,0,CENR_1232,Monday,Evening,2024-25 Twinkle Stars
+STU_0708,0,CENR_1233,Monday,Evening,2024-25 Twinkle Stars
+STU_0709,0,CENR_1234,Monday,Evening,2024-25 Twinkle Stars
+STU_0710,0,CENR_1235,Monday,Evening,2024-25 Twinkle Stars
+STU_0711,0,CENR_1236,Monday,Evening,2024-25 Twinkle Stars
+STU_0712,1,CENR_1237,Monday,Evening,2024-25 Twinkle Stars
+STU_0713,0,CENR_1238,Monday,Evening,2024-25 Twinkle Stars
+STU_0714,0,CENR_1239,Monday,Evening,2024-25 Twinkle Stars
+STU_0715,0,CENR_1240,Monday,Evening,2024-25 Twinkle Stars
+STU_0716,0,CENR_1241,Monday,Evening,2024-25 Twinkle Stars
+STU_0717,0,CENR_1242,Monday,Evening,2024-25 Twinkle Stars
+STU_0718,0,CENR_1243,Monday,Evening,2024-25 Twinkle Stars
+STU_0719,0,CENR_1244,Saturday,Morning,2024-25 Twinkle Stars
+STU_0720,0,CENR_1245,Saturday,Morning,2024-25 Twinkle Stars
+STU_0721,0,CENR_1246,Saturday,Morning,2024-25 Twinkle Stars
+STU_0722,0,CENR_1247,Saturday,Morning,2024-25 Twinkle Stars
+STU_0723,0,CENR_1248,Saturday,Morning,2024-25 Twinkle Stars
+STU_0724,1,CENR_1249,Saturday,Morning,2024-25 Twinkle Stars
+STU_0725,0,CENR_1250,Saturday,Morning,2024-25 Twinkle Stars
+STU_0726,0,CENR_1251,Saturday,Morning,2024-25 Twinkle Stars
+STU_0727,0,CENR_1252,Saturday,Morning,2024-25 Twinkle Stars
+STU_0728,0,CENR_1253,Saturday,Morning,2024-25 Twinkle Stars
+STU_0729,0,CENR_1254,Saturday,Morning,2024-25 Twinkle Stars
+STU_0730,0,CENR_1255,Saturday,Morning,2024-25 Twinkle Stars
+STU_0731,0,CENR_1256,Saturday,Morning,2024-25 Twinkle Stars
+STU_0732,0,CENR_1257,Saturday,Morning,2024-25 Twinkle Stars
+STU_0733,0,CENR_1258,Saturday,Morning,2024-25 Twinkle Stars
+STU_0734,0,CENR_1259,Saturday,Morning,2024-25 Twinkle Stars
+STU_0735,1,CENR_1260,Saturday,Morning,2024-25 Twinkle Stars
+STU_0736,0,CENR_1261,Saturday,Morning,2024-25 Twinkle Stars
+STU_0737,0,CENR_1262,Saturday,Morning,2024-25 Twinkle Stars
+STU_0738,0,CENR_1263,Saturday,Morning,2024-25 Twinkle Stars
+STU_0739,0,CENR_1264,Saturday,Morning,2024-25 Twinkle Stars
+STU_0740,0,CENR_1265,Saturday,Morning,2024-25 Twinkle Stars
+STU_0741,0,CENR_1266,Saturday,Morning,2024-25 Twinkle Stars
+STU_0742,1,CENR_1267,Saturday,Morning,2024-25 Twinkle Stars
+STU_0718,0,CENR_1268,Saturday,Morning,2024-25 Twinkle Stars
+STU_0743,0,CENR_1269,Saturday,Morning,2024-25 Twinkle Stars
+STU_0744,0,CENR_1270,Saturday,Morning,2024-25 Twinkle Stars
+STU_0745,1,CENR_1271,Saturday,Morning,2024-25 Twinkle Stars
+STU_0746,0,CENR_1272,Saturday,Morning,2024-25 Twinkle Stars
+STU_0747,0,CENR_1273,Saturday,Morning,2024-25 Twinkle Stars
+STU_0748,0,CENR_1274,Saturday,Morning,2024-25 Twinkle Stars
+STU_0749,0,CENR_1275,Saturday,Morning,2024-25 Twinkle Stars
+STU_0750,1,CENR_1276,Saturday,Morning,2024-25 Twinkle Stars
+STU_0751,0,CENR_1277,Saturday,Morning,2024-25 Twinkle Stars
+STU_0752,1,CENR_1278,Saturday,Morning,2024-25 Twinkle Stars
+STU_0753,0,CENR_1279,Saturday,Morning,2024-25 Twinkle Stars
+STU_0754,0,CENR_1280,Saturday,Morning,2024-25 Twinkle Stars
+STU_0745,1,CENR_1281,Saturday,Morning,2024-25 Twinkle Stars
+STU_0755,0,CENR_1282,Sunday,Morning,2024-25 Twinkle Stars
+STU_0756,0,CENR_1283,Sunday,Morning,2024-25 Twinkle Stars
+STU_0757,0,CENR_1284,Sunday,Morning,2024-25 Twinkle Stars
+STU_0758,0,CENR_1285,Sunday,Morning,2024-25 Twinkle Stars
+STU_0759,0,CENR_1286,Sunday,Morning,2024-25 Twinkle Stars
+STU_0760,0,CENR_1287,Sunday,Morning,2024-25 Twinkle Stars
+STU_0761,1,CENR_1288,Sunday,Morning,2024-25 Twinkle Stars
+STU_0762,0,CENR_1289,Sunday,Morning,2024-25 Twinkle Stars
+STU_0763,0,CENR_1290,Sunday,Morning,2024-25 Twinkle Stars
+STU_0764,0,CENR_1291,Sunday,Morning,2024-25 Twinkle Stars
+STU_0765,0,CENR_1292,Sunday,Morning,2024-25 Twinkle Stars
+STU_0766,0,CENR_1293,Sunday,Morning,2024-25 Twinkle Stars
+STU_0767,0,CENR_1294,Sunday,Morning,2024-25 Twinkle Stars
+STU_0768,0,CENR_1295,Sunday,Morning,2024-25 Twinkle Stars
+STU_0121,0,CENR_1296,Sunday,Morning,2024-25 Twinkle Stars
+STU_0693,0,CENR_1297,Sunday,Morning,2024-25 Twinkle Stars
+STU_0769,0,CENR_1298,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0770,0,CENR_1299,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0771,1,CENR_1300,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0772,0,CENR_1301,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0773,0,CENR_1302,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0774,0,CENR_1303,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0775,0,CENR_1304,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0764,0,CENR_1305,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0776,1,CENR_1306,Thursday,Evening,2024-25 Twinkle Stars
+STU_0771,1,CENR_1307,Thursday,Evening,2024-25 Twinkle Stars
+STU_0777,0,CENR_1308,Thursday,Evening,2024-25 Twinkle Stars
+STU_0778,0,CENR_1309,Thursday,Evening,2024-25 Twinkle Stars
+STU_0779,0,CENR_1310,Thursday,Evening,2024-25 Twinkle Stars
+STU_0780,0,CENR_1311,Thursday,Evening,2024-25 Twinkle Stars
+STU_0781,0,CENR_1312,Thursday,Evening,2024-25 Twinkle Stars
+STU_0782,0,CENR_1313,Thursday,Evening,2024-25 Twinkle Stars
+STU_0783,0,CENR_1314,Thursday,Evening,2024-25 Twinkle Stars
+STU_0784,0,CENR_1315,Thursday,Evening,2024-25 Twinkle Stars
+STU_0785,0,CENR_1316,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0786,1,CENR_1317,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0787,0,CENR_1318,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0788,0,CENR_1319,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0789,0,CENR_1320,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0790,0,CENR_1321,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0791,0,CENR_1322,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0792,0,CENR_1323,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0793,1,CENR_1324,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0794,0,CENR_1325,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0754,0,CENR_1326,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0716,0,CENR_1327,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0795,1,CENR_1328,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0796,1,CENR_1329,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0797,0,CENR_1330,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0798,0,CENR_1331,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0799,0,CENR_1332,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0800,0,CENR_1333,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0801,1,CENR_1334,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0802,0,CENR_1335,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0803,0,CENR_1336,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0804,1,CENR_1337,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0696,0,CENR_1338,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0805,0,CENR_1339,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0806,0,CENR_1340,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0807,0,CENR_1341,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0808,0,CENR_1342,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0809,1,CENR_1343,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0752,1,CENR_1344,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0794,0,CENR_1345,Wednesday,Evening,2024-25 Twinkle Stars
+STU_0810,0,CENR_1346,Saturday,Afternoon,2024-25 Twinkle Stars
+STU_0561,1,CENR_1347,Saturday,Afternoon,2024-25 Twinkle Stars
+STU_0811,0,CENR_1348,Saturday,Afternoon,2024-25 Twinkle Stars
+STU_0812,0,CENR_1349,Saturday,Afternoon,2024-25 Twinkle Stars
+STU_0072,1,CENR_1350,Sunday,Morning,Other
+STU_0020,1,CENR_1351,Sunday,Morning,Other
+STU_0054,1,CENR_1352,Sunday,Morning,Other
+STU_0073,1,CENR_1353,Sunday,Morning,Other
+STU_0476,1,CENR_1354,Sunday,Morning,Other
+STU_0074,1,CENR_1355,Sunday,Morning,Other
+STU_0055,1,CENR_1356,Sunday,Morning,Other
+STU_0055,1,CENR_1357,Sunday,Morning,Other
+STU_0055,1,CENR_1358,Sunday,Morning,Other
+STU_0022,1,CENR_1359,Sunday,Morning,Other
+STU_0813,0,CENR_1360,Thursday,Evening,2024-25 Tap
+STU_0814,0,CENR_1361,Friday,Evening,2024-25 Combo
+STU_0147,0,CENR_1362,Saturday,Afternoon,2024-25 Combo
+STU_0148,0,CENR_1363,Saturday,Afternoon,2024-25 Combo
+STU_0342,1,CENR_1364,Saturday,Afternoon,2024-25 Combo
+STU_0815,0,CENR_1365,Saturday,Morning,2024-25 Twinkle Stars
+STU_0816,0,CENR_1366,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0817,0,CENR_1367,Monday,Evening,2024-25 Combo
+STU_0818,0,CENR_1368,Saturday,Afternoon,2024-25 Combo
+STU_0819,1,CENR_1369,Saturday,Afternoon,2024-25 Combo
+STU_0341,0,CENR_1370,Saturday,Afternoon,2024-25 Combo
+STU_0820,0,CENR_1371,Sunday,Morning,2024-25 Twinkle Babies
+STU_0821,0,CENR_1372,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0731,0,CENR_1373,Sunday,Morning,2024-25 Twinkle Stars
+STU_0822,0,CENR_1374,Monday,Evening,2024-25 Combo
+STU_0371,0,CENR_1375,Monday,Evening,2024-25 Combo
+STU_0823,1,CENR_1376,Sunday,Morning,2024-25 Twinkle Babies
+STU_0823,1,CENR_1377,Thursday,Afternoon,2024-25 Twinkle Babies
+STU_0824,0,CENR_1378,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0370,1,CENR_1379,Thursday,Evening,2024-25 Combo
+STU_0472,1,CENR_1380,Wednesday,Evening,2024-25 Combo
+STU_0825,0,CENR_1381,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0826,0,CENR_1382,Monday,Evening,2024-25 Twinkle Stars
+STU_0693,0,CENR_1383,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0485,1,CENR_1384,Wednesday,Evening,2024-25 Hip Hop
+STU_0827,0,CENR_1385,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0828,0,CENR_1386,Sunday,Afternoon,2024-25 Twinkle Stars
+STU_0829,0,CENR_1387,Tuesday,Evening,2024-25 Combo
+STU_0608,1,CENR_1388,Thursday,Evening,2024-25 Twinkle Stars
+STU_0830,1,CENR_1389,Tuesday,Evening,2024-25 Hip Hop
+STU_0831,0,CENR_1390,Monday,Evening,2024-25 Hip Hop
+STU_0832,1,CENR_1391,Thursday,Evening,2024-25 Hip Hop
+STU_0833,0,CENR_1392,Sunday,Afternoon,2024-25 Combo
+STU_0834,1,CENR_1393,Wednesday,Evening,2024-25 Combo
+STU_0835,0,CENR_1394,Tuesday,Evening,2024-25 Twinkle Babies
+STU_0836,0,CENR_1395,Monday,Afternoon,2024-25 Twinkle Stars
+STU_0837,0,CENR_1396,Saturday,Morning,2024-25 Twinkle Stars
+STU_0736,0,CENR_1397,Monday,Evening,2024-25 Twinkle Stars
+STU_0067,1,CENR_1398,Sunday,Morning,Other
+STU_0071,0,CENR_1399,Sunday,Morning,Other
+STU_0010,1,CENR_1400,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0011,1,CENR_1401,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0015,1,CENR_1402,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0016,1,CENR_1403,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0017,1,CENR_1404,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0018,1,CENR_1405,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0117,1,CENR_1406,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0028,1,CENR_1407,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0022,1,CENR_1408,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0050,1,CENR_1409,Sunday,Morning,Other
+STU_0051,1,CENR_1410,Sunday,Morning,Other
+STU_0011,1,CENR_1411,Sunday,Morning,Other
+STU_0018,1,CENR_1412,Sunday,Morning,Other
+STU_0052,1,CENR_1413,Sunday,Morning,Other
+STU_0066,1,CENR_1414,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0067,1,CENR_1415,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0069,1,CENR_1416,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0070,1,CENR_1417,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0071,0,CENR_1418,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0072,1,CENR_1419,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0073,1,CENR_1420,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0068,1,CENR_1421,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0149,1,CENR_1422,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0074,1,CENR_1423,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0071,0,CENR_1424,Sunday,Morning,Other
+STU_0009,1,CENR_1425,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0044,1,CENR_1426,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0057,1,CENR_1427,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0058,1,CENR_1428,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0049,1,CENR_1429,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0050,1,CENR_1430,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0051,1,CENR_1431,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0052,1,CENR_1432,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0054,1,CENR_1433,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0055,1,CENR_1434,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0056,1,CENR_1435,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0685,0,CENR_1436,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0838,0,CENR_1437,Friday,Evening,2024-25 Twinkle Stars
+STU_0476,1,CENR_1438,Sunday,Morning,Other
+STU_0074,1,CENR_1439,Sunday,Morning,Other
+STU_0024,0,CENR_1440,Saturday,Morning,2024-25 Ballet
+STU_0839,0,CENR_1441,Friday,Afternoon,2024-25 Twinkle Stars
+STU_0839,0,CENR_1442,Sunday,Morning,2024-25 Twinkle Stars
+STU_0840,0,CENR_1443,Friday,Evening,2024-25 Twinkle Stars
+STU_0841,0,CENR_1444,Saturday,Afternoon,2024-25 Combo
+STU_0517,0,CENR_1445,Saturday,Morning,2024-25 Twinkle Babies
+STU_0842,0,CENR_1446,Saturday,Morning,2024-25 Twinkle Babies
+STU_0686,0,CENR_1447,Saturday,Morning,2024-25 Twinkle Stars
+STU_0843,0,CENR_1448,Monday,Evening,2024-25 Hip Hop
+STU_0149,1,CENR_1449,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0844,0,CENR_1450,Tuesday,Evening,2024-25 Hip Hop
+STU_0845,0,CENR_1451,Tuesday,Evening,2024-25 Hip Hop
+STU_0846,0,CENR_1452,Tuesday,Evening,2024-25 Hip Hop
+STU_0847,0,CENR_1453,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0149,1,CENR_1454,Tuesday,Evening,2024-25 Performing Company Rehearsal
+STU_0848,0,CENR_1455,Thursday,Evening,2024-25 Twinkle Stars
+STU_0849,0,CENR_1456,Sunday,Morning,2024-25 Twinkle Stars
+STU_0029,1,CENR_1457,Saturday,Morning,2024-25 Pointe
+STU_0212,1,CENR_1458,Wednesday,Evening,2024-25 Jazz
+STU_0850,1,CENR_1459,Saturday,Afternoon,2024-25 Ballet
+STU_0850,1,CENR_1460,Monday,Evening,2024-25 Ballet
+STU_0850,1,CENR_1461,Saturday,Afternoon,2024-25 Ballet
+STU_0850,1,CENR_1462,Wednesday,Evening,2024-25 Ballet
+STU_0850,1,CENR_1463,Thursday,Evening,2024-25 Ballet
+STU_0850,1,CENR_1464,Sunday,Morning,Other
+STU_0851,1,CENR_1465,Sunday,Afternoon,2024-25 Hip Hop
+STU_0850,1,CENR_1466,Saturday,Afternoon,2024-25 Pointe
+STU_0850,1,CENR_1467,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0850,1,CENR_1468,Thursday,Evening,2024-25 Performing Company Rehearsal
+STU_0850,1,CENR_1469,Monday,Evening,2024-25 Performing Company Rehearsal
+STU_0850,1,CENR_1470,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0850,1,CENR_1471,Sunday,Morning,Other
+STU_0850,1,CENR_1472,Sunday,Morning,Other
+STU_0850,1,CENR_1473,Sunday,Morning,Other
+STU_0850,1,CENR_1474,Wednesday,Evening,2024-25 Pointe
+STU_0852,0,CENR_1475,Monday,Evening,2024-25 Hip Hop
+STU_0853,1,CENR_1476,Saturday,Afternoon,2024-25 Combo
+STU_0854,1,CENR_1477,Thursday,Evening,2024-25 Tap
+STU_0771,1,CENR_1478,Tuesday,Evening,2024-25 Twinkle Stars
+STU_0009,1,CENR_1479,Saturday,Afternoon,2024-25 Ballet
+STU_0050,1,CENR_1480,Saturday,Afternoon,2024-25 Ballet
+STU_0855,1,CENR_1481,Wednesday,Evening,2024-25 Combo
+STU_0485,1,CENR_1482,Friday,Evening,2024-25 Hip Hop
+STU_0157,1,CENR_1483,Friday,Evening,2024-25 Hip Hop
+STU_0159,1,CENR_1484,Friday,Evening,2024-25 Hip Hop
+STU_0035,1,CENR_1485,Friday,Evening,2024-25 Lyrical
+STU_0127,1,CENR_1486,Friday,Evening,2024-25 Lyrical
+STU_0392,1,CENR_1487,Friday,Afternoon,2024-25 Combo
+STU_0394,1,CENR_1488,Friday,Afternoon,2024-25 Combo
+STU_0395,1,CENR_1489,Friday,Afternoon,2024-25 Combo
+STU_0397,1,CENR_1490,Friday,Afternoon,2024-25 Combo
+STU_0398,1,CENR_1491,Friday,Afternoon,2024-25 Combo
+STU_0400,1,CENR_1492,Friday,Afternoon,2024-25 Combo
+STU_0402,1,CENR_1493,Friday,Afternoon,2024-25 Combo
+STU_0403,1,CENR_1494,Friday,Afternoon,2024-25 Combo
+STU_0404,1,CENR_1495,Friday,Afternoon,2024-25 Combo
+STU_0157,1,CENR_1496,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0159,1,CENR_1497,Friday,Evening,2024-25 Performing Company Rehearsal
+STU_0055,1,CENR_1498,Sunday,Morning,Other
+STU_0055,1,CENR_1499,Sunday,Morning,Other
+STU_0020,1,CENR_1500,Wednesday,Evening,2024-25 Performing Company Rehearsal
+STU_0613,0,CENR_1501,Monday,Evening,2025-26 Twinkle Stars
+STU_0856,0,CENR_1502,Monday,Evening,2025-26 Twinkle Stars
+STU_0858,0,CENR_1503,Thursday,Evening,2025-26 Twinkle Stars
+STU_0859,0,CENR_1504,Thursday,Evening,2025-26 Twinkle Stars
+STU_0860,0,CENR_1505,Thursday,Evening,2025-26 Twinkle Stars
+STU_0602,0,CENR_1506,Thursday,Evening,2025-26 Twinkle Stars
+STU_0023,0,CENR_1507,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_1508,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0011,1,CENR_1509,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_1510,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_1511,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_1512,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0223,1,CENR_1513,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0117,1,CENR_1514,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0222,1,CENR_1515,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0028,1,CENR_1516,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_1517,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0119,0,CENR_1518,Monday,Evening,2025-26 Combo
+STU_0314,1,CENR_1519,Monday,Evening,2025-26 Combo
+STU_0785,0,CENR_1520,Monday,Evening,2025-26 Combo
+STU_0316,1,CENR_1521,Monday,Evening,2025-26 Combo
+STU_0787,0,CENR_1522,Monday,Evening,2025-26 Combo
+STU_0788,0,CENR_1523,Monday,Evening,2025-26 Combo
+STU_0706,0,CENR_1524,Monday,Evening,2025-26 Combo
+STU_0320,0,CENR_1525,Monday,Evening,2025-26 Combo
+STU_0884,0,CENR_1526,Monday,Evening,2025-26 Combo
+STU_0885,0,CENR_1527,Monday,Evening,2025-26 Combo
+STU_0182,0,CENR_1528,Tuesday,Evening,2025-26 Hip Hop
+STU_0142,1,CENR_1529,Tuesday,Evening,2025-26 Hip Hop
+STU_0184,0,CENR_1530,Tuesday,Evening,2025-26 Hip Hop
+STU_0186,1,CENR_1531,Tuesday,Evening,2025-26 Hip Hop
+STU_0189,0,CENR_1532,Tuesday,Evening,2025-26 Hip Hop
+STU_0754,0,CENR_1533,Tuesday,Evening,2025-26 Combo
+STU_0452,1,CENR_1534,Tuesday,Evening,2025-26 Combo
+STU_0439,1,CENR_1535,Tuesday,Evening,2025-26 Combo
+STU_0441,0,CENR_1536,Tuesday,Evening,2025-26 Combo
+STU_0453,1,CENR_1537,Tuesday,Evening,2025-26 Combo
+STU_0925,0,CENR_1538,Tuesday,Evening,2025-26 Combo
+STU_0447,1,CENR_1539,Tuesday,Evening,2025-26 Combo
+STU_0428,1,CENR_1540,Tuesday,Evening,2025-26 Combo
+STU_0716,0,CENR_1541,Tuesday,Evening,2025-26 Combo
+STU_0449,1,CENR_1542,Tuesday,Evening,2025-26 Combo
+STU_0926,0,CENR_1543,Tuesday,Evening,2025-26 Combo
+STU_0927,0,CENR_1544,Tuesday,Evening,2025-26 Combo
+STU_0460,1,CENR_1545,Tuesday,Evening,2025-26 Combo
+STU_0795,1,CENR_1546,Tuesday,Evening,2025-26 Combo
+STU_0461,1,CENR_1547,Tuesday,Evening,2025-26 Combo
+STU_0718,0,CENR_1548,Tuesday,Evening,2025-26 Combo
+STU_0744,0,CENR_1549,Tuesday,Evening,2025-26 Combo
+STU_0855,1,CENR_1550,Tuesday,Evening,2025-26 Combo
+STU_0931,0,CENR_1551,Monday,Evening,2025-26 Twinkle Stars
+STU_0711,0,CENR_1552,Monday,Evening,2025-26 Twinkle Stars
+STU_0932,0,CENR_1553,Monday,Evening,2025-26 Twinkle Stars
+STU_0933,0,CENR_1554,Monday,Evening,2025-26 Twinkle Stars
+STU_0934,0,CENR_1555,Monday,Evening,2025-26 Twinkle Stars
+STU_0935,0,CENR_1556,Monday,Evening,2025-26 Twinkle Stars
+STU_0718,0,CENR_1557,Monday,Evening,2025-26 Twinkle Stars
+STU_0936,0,CENR_1558,Monday,Evening,2025-26 Twinkle Stars
+STU_0937,0,CENR_1559,Monday,Evening,2025-26 Twinkle Stars
+STU_0869,0,CENR_1560,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0870,0,CENR_1561,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0616,0,CENR_1562,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0060,1,CENR_1563,Tuesday,Evening,2025-26 Jazz
+STU_0244,1,CENR_1564,Tuesday,Evening,2025-26 Jazz
+STU_0241,1,CENR_1565,Tuesday,Evening,2025-26 Jazz
+STU_0871,0,CENR_1566,Tuesday,Evening,2025-26 Jazz
+STU_0067,1,CENR_1567,Saturday,Afternoon,2025-26 Ballet
+STU_0068,1,CENR_1568,Saturday,Afternoon,2025-26 Ballet
+STU_0075,1,CENR_1569,Saturday,Afternoon,2025-26 Ballet
+STU_0070,1,CENR_1570,Saturday,Afternoon,2025-26 Ballet
+STU_0072,1,CENR_1571,Saturday,Afternoon,2025-26 Ballet
+STU_0074,1,CENR_1572,Saturday,Afternoon,2025-26 Ballet
+STU_0055,1,CENR_1573,Saturday,Afternoon,2025-26 Ballet
+STU_0324,0,CENR_1574,Sunday,Morning,2025-26 Combo
+STU_0325,0,CENR_1575,Sunday,Morning,2025-26 Combo
+STU_0326,0,CENR_1576,Sunday,Morning,2025-26 Combo
+STU_0327,0,CENR_1577,Sunday,Morning,2025-26 Combo
+STU_0889,0,CENR_1578,Sunday,Morning,2025-26 Combo
+STU_0023,0,CENR_1579,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_1580,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0011,1,CENR_1581,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0015,1,CENR_1582,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_1583,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_1584,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_1585,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0020,1,CENR_1586,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0028,1,CENR_1587,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_1588,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0067,1,CENR_1589,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0068,1,CENR_1590,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_1591,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0850,1,CENR_1592,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_1593,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_1594,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0023,0,CENR_1595,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_1596,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0011,1,CENR_1597,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0898,0,CENR_1598,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0014,1,CENR_1599,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0115,1,CENR_1600,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0015,1,CENR_1601,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_1602,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_1603,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_1604,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0117,1,CENR_1605,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0028,1,CENR_1606,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_1607,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0035,1,CENR_1608,Thursday,Evening,2025-26 Ballet
+STU_0036,0,CENR_1609,Thursday,Evening,2025-26 Ballet
+STU_0037,1,CENR_1610,Thursday,Evening,2025-26 Ballet
+STU_0039,1,CENR_1611,Thursday,Evening,2025-26 Ballet
+STU_0040,1,CENR_1612,Thursday,Evening,2025-26 Ballet
+STU_0887,0,CENR_1613,Thursday,Evening,2025-26 Ballet
+STU_0041,1,CENR_1614,Thursday,Evening,2025-26 Ballet
+STU_0092,1,CENR_1615,Thursday,Evening,2025-26 Ballet
+STU_0042,1,CENR_1616,Thursday,Evening,2025-26 Ballet
+STU_0043,1,CENR_1617,Thursday,Evening,2025-26 Ballet
+STU_0062,0,CENR_1618,Thursday,Evening,2025-26 Ballet
+STU_0044,1,CENR_1619,Monday,Evening,2025-26 Ballet
+STU_0057,1,CENR_1620,Monday,Evening,2025-26 Ballet
+STU_0058,1,CENR_1621,Monday,Evening,2025-26 Ballet
+STU_0048,1,CENR_1622,Monday,Evening,2025-26 Ballet
+STU_0049,1,CENR_1623,Monday,Evening,2025-26 Ballet
+STU_0050,1,CENR_1624,Monday,Evening,2025-26 Ballet
+STU_0051,1,CENR_1625,Monday,Evening,2025-26 Ballet
+STU_0052,1,CENR_1626,Monday,Evening,2025-26 Ballet
+STU_0054,1,CENR_1627,Monday,Evening,2025-26 Ballet
+STU_0055,1,CENR_1628,Monday,Evening,2025-26 Ballet
+STU_0056,1,CENR_1629,Monday,Evening,2025-26 Ballet
+STU_0907,0,CENR_1630,Thursday,Evening,2025-26 Twinkle Stars
+STU_0908,0,CENR_1631,Thursday,Evening,2025-26 Twinkle Stars
+STU_0671,0,CENR_1632,Thursday,Evening,2025-26 Twinkle Stars
+STU_0210,1,CENR_1633,Wednesday,Evening,2025-26 Jazz
+STU_0466,0,CENR_1634,Wednesday,Evening,2025-26 Jazz
+STU_0278,0,CENR_1635,Wednesday,Evening,2025-26 Jazz
+STU_0424,1,CENR_1636,Wednesday,Evening,2025-26 Jazz
+STU_0215,0,CENR_1637,Wednesday,Evening,2025-26 Jazz
+STU_0218,0,CENR_1638,Wednesday,Evening,2025-26 Jazz
+STU_0280,1,CENR_1639,Wednesday,Evening,2025-26 Jazz
+STU_0281,1,CENR_1640,Wednesday,Evening,2025-26 Jazz
+STU_0451,1,CENR_1641,Wednesday,Evening,2025-26 Jazz
+STU_0553,0,CENR_1642,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0909,0,CENR_1643,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0035,1,CENR_1644,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0040,1,CENR_1645,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0876,0,CENR_1646,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0041,1,CENR_1647,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0092,1,CENR_1648,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0061,1,CENR_1649,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0043,1,CENR_1650,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0062,0,CENR_1651,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0685,0,CENR_1652,Friday,Evening,2025-26 Twinkle Stars
+STU_0840,0,CENR_1653,Friday,Evening,2025-26 Twinkle Stars
+STU_0009,1,CENR_1654,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0044,1,CENR_1655,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_1656,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_1657,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0048,1,CENR_1658,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_1659,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_1660,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_1661,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0052,1,CENR_1662,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_1663,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0055,1,CENR_1664,Wednesday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_1665,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_1666,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0048,1,CENR_1667,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_1668,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_1669,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_1670,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0286,0,CENR_1671,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0223,1,CENR_1672,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_1673,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0029,1,CENR_1674,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0067,1,CENR_1675,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0068,1,CENR_1676,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_1677,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0850,1,CENR_1678,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_1679,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_1680,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0118,1,CENR_1681,Friday,Afternoon,2025-26  Performing Company Rehearsal
+STU_0107,1,CENR_1682,Friday,Afternoon,2025-26  Performing Company Rehearsal
+STU_0007,1,CENR_1683,Friday,Afternoon,2025-26  Performing Company Rehearsal
+STU_0023,0,CENR_1684,Wednesday,Afternoon,2025-26 Ballet
+STU_0010,1,CENR_1685,Wednesday,Afternoon,2025-26 Ballet
+STU_0011,1,CENR_1686,Wednesday,Afternoon,2025-26 Ballet
+STU_0012,0,CENR_1687,Wednesday,Afternoon,2025-26 Ballet
+STU_0014,1,CENR_1688,Wednesday,Afternoon,2025-26 Ballet
+STU_0115,1,CENR_1689,Wednesday,Afternoon,2025-26 Ballet
+STU_0015,1,CENR_1690,Wednesday,Afternoon,2025-26 Ballet
+STU_0016,1,CENR_1691,Wednesday,Afternoon,2025-26 Ballet
+STU_0017,1,CENR_1692,Wednesday,Afternoon,2025-26 Ballet
+STU_0246,1,CENR_1693,Wednesday,Afternoon,2025-26 Ballet
+STU_0882,0,CENR_1694,Wednesday,Afternoon,2025-26 Ballet
+STU_0018,1,CENR_1695,Wednesday,Afternoon,2025-26 Ballet
+STU_0026,0,CENR_1696,Wednesday,Afternoon,2025-26 Ballet
+STU_0116,0,CENR_1697,Wednesday,Afternoon,2025-26 Ballet
+STU_0117,1,CENR_1698,Wednesday,Afternoon,2025-26 Ballet
+STU_0021,1,CENR_1699,Wednesday,Afternoon,2025-26 Ballet
+STU_0028,1,CENR_1700,Wednesday,Afternoon,2025-26 Ballet
+STU_0022,1,CENR_1701,Wednesday,Afternoon,2025-26 Ballet
+STU_0044,1,CENR_1702,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_1703,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_1704,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0048,1,CENR_1705,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_1706,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_1707,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_1708,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0490,0,CENR_1709,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0059,0,CENR_1710,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0139,0,CENR_1711,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0567,0,CENR_1712,Monday,Evening,2025-26 Twinkle Stars
+STU_0569,1,CENR_1713,Monday,Evening,2025-26 Twinkle Stars
+STU_0961,0,CENR_1714,Monday,Evening,2025-26 Twinkle Stars
+STU_0614,0,CENR_1715,Tuesday,Evening,2025-26 Combo
+STU_0704,0,CENR_1716,Tuesday,Evening,2025-26 Combo
+STU_0789,0,CENR_1717,Tuesday,Evening,2025-26 Combo
+STU_0790,0,CENR_1718,Tuesday,Evening,2025-26 Combo
+STU_0791,0,CENR_1719,Tuesday,Evening,2025-26 Combo
+STU_0792,0,CENR_1720,Tuesday,Evening,2025-26 Combo
+STU_0400,1,CENR_1721,Tuesday,Evening,2025-26 Combo
+STU_0312,1,CENR_1722,Tuesday,Evening,2025-26 Combo
+STU_0531,0,CENR_1723,Sunday,Morning,2025-26 Twinkle Stars
+STU_0954,0,CENR_1724,Sunday,Morning,2025-26 Twinkle Stars
+STU_0823,1,CENR_1725,Sunday,Morning,2025-26 Twinkle Stars
+STU_0955,0,CENR_1726,Sunday,Morning,2025-26 Twinkle Stars
+STU_0956,0,CENR_1727,Monday,Evening,2025-26 Combo
+STU_0957,0,CENR_1728,Monday,Evening,2025-26 Combo
+STU_0588,1,CENR_1729,Monday,Evening,2025-26 Combo
+STU_0299,0,CENR_1730,Monday,Evening,2025-26 Combo
+STU_0591,0,CENR_1731,Monday,Evening,2025-26 Combo
+STU_0302,0,CENR_1732,Monday,Evening,2025-26 Combo
+STU_0594,0,CENR_1733,Monday,Evening,2025-26 Combo
+STU_0958,0,CENR_1734,Monday,Evening,2025-26 Combo
+STU_0959,0,CENR_1735,Monday,Evening,2025-26 Combo
+STU_0960,0,CENR_1736,Monday,Evening,2025-26 Combo
+STU_0009,1,CENR_1737,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0044,1,CENR_1738,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_1739,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_1740,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0046,0,CENR_1741,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0047,1,CENR_1742,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0048,1,CENR_1743,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_1744,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_1745,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_1746,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0052,1,CENR_1747,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0053,0,CENR_1748,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0059,0,CENR_1749,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_1750,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0055,1,CENR_1751,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0056,1,CENR_1752,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0029,1,CENR_1753,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0315,0,CENR_1754,Tuesday,Evening,2025-26 Combo
+STU_0317,0,CENR_1755,Tuesday,Evening,2025-26 Combo
+STU_0332,1,CENR_1756,Tuesday,Evening,2025-26 Combo
+STU_0318,0,CENR_1757,Tuesday,Evening,2025-26 Combo
+STU_0335,1,CENR_1758,Tuesday,Evening,2025-26 Combo
+STU_0793,1,CENR_1759,Tuesday,Evening,2025-26 Combo
+STU_0311,1,CENR_1760,Tuesday,Evening,2025-26 Combo
+STU_0403,1,CENR_1761,Tuesday,Evening,2025-26 Combo
+STU_0708,0,CENR_1762,Tuesday,Evening,2025-26 Combo
+STU_0906,0,CENR_1763,Tuesday,Evening,2025-26 Combo
+STU_0962,0,CENR_1764,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0207,0,CENR_1765,Thursday,Evening,2025-26 Hip Hop
+STU_0067,1,CENR_1766,Wednesday,Evening,2025-26 Ballet
+STU_0068,1,CENR_1767,Wednesday,Evening,2025-26 Ballet
+STU_0075,1,CENR_1768,Wednesday,Evening,2025-26 Ballet
+STU_0070,1,CENR_1769,Wednesday,Evening,2025-26 Ballet
+STU_0072,1,CENR_1770,Wednesday,Evening,2025-26 Ballet
+STU_0074,1,CENR_1771,Wednesday,Evening,2025-26 Ballet
+STU_0055,1,CENR_1772,Wednesday,Evening,2025-26 Ballet
+STU_0963,0,CENR_1773,Saturday,Morning,2025-26 Twinkle Stars
+STU_0964,0,CENR_1774,Saturday,Morning,2025-26 Twinkle Stars
+STU_0632,0,CENR_1775,Saturday,Morning,2025-26 Twinkle Stars
+STU_0044,1,CENR_1776,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0057,1,CENR_1777,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0058,1,CENR_1778,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0048,1,CENR_1779,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0049,1,CENR_1780,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0050,1,CENR_1781,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0051,1,CENR_1782,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0052,1,CENR_1783,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0053,0,CENR_1784,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0059,0,CENR_1785,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0054,1,CENR_1786,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0056,1,CENR_1787,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0029,1,CENR_1788,Wednesday,Evening,2025-26 Performing Company Technique
+STU_0542,0,CENR_1789,Monday,Afternoon,2025-26 Twinkle Stars
+STU_0035,1,CENR_1790,Friday,Evening,2025-26 Jazz
+STU_0129,0,CENR_1791,Friday,Evening,2025-26 Jazz
+STU_0037,1,CENR_1792,Friday,Evening,2025-26 Jazz
+STU_0039,1,CENR_1793,Friday,Evening,2025-26 Jazz
+STU_0040,1,CENR_1794,Friday,Evening,2025-26 Jazz
+STU_0876,0,CENR_1795,Friday,Evening,2025-26 Jazz
+STU_0041,1,CENR_1796,Friday,Evening,2025-26 Jazz
+STU_0091,1,CENR_1797,Friday,Evening,2025-26 Jazz
+STU_0042,1,CENR_1798,Friday,Evening,2025-26 Jazz
+STU_0133,0,CENR_1799,Friday,Evening,2025-26 Jazz
+STU_0134,0,CENR_1800,Friday,Evening,2025-26 Jazz
+STU_0043,1,CENR_1801,Friday,Evening,2025-26 Jazz
+STU_0062,0,CENR_1802,Friday,Evening,2025-26 Jazz
+STU_0739,0,CENR_1803,Monday,Evening,2025-26 Combo
+STU_0965,0,CENR_1804,Monday,Evening,2025-26 Combo
+STU_0549,0,CENR_1805,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0966,0,CENR_1806,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0512,0,CENR_1807,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0667,0,CENR_1808,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0545,0,CENR_1809,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0967,0,CENR_1810,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0968,0,CENR_1811,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0522,0,CENR_1812,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0969,0,CENR_1813,Wednesday,Evening,2025-26 Hip Hop
+STU_0086,1,CENR_1814,Wednesday,Evening,2025-26 Hip Hop
+STU_0485,1,CENR_1815,Wednesday,Evening,2025-26 Hip Hop
+STU_0156,0,CENR_1816,Wednesday,Evening,2025-26 Hip Hop
+STU_0157,1,CENR_1817,Wednesday,Evening,2025-26 Hip Hop
+STU_0158,0,CENR_1818,Wednesday,Evening,2025-26 Hip Hop
+STU_0159,1,CENR_1819,Wednesday,Evening,2025-26 Hip Hop
+STU_0160,0,CENR_1820,Wednesday,Evening,2025-26 Hip Hop
+STU_0970,0,CENR_1821,Wednesday,Evening,2025-26 Hip Hop
+STU_0161,0,CENR_1822,Wednesday,Evening,2025-26 Hip Hop
+STU_0171,1,CENR_1823,Wednesday,Evening,2025-26 Hip Hop
+STU_0928,0,CENR_1824,Wednesday,Evening,2025-26 Twinkle Babies
+STU_0508,0,CENR_1825,Saturday,Morning,2025-26 Twinkle Stars
+STU_0511,0,CENR_1826,Saturday,Morning,2025-26 Twinkle Stars
+STU_0513,1,CENR_1827,Saturday,Morning,2025-26 Twinkle Stars
+STU_0515,0,CENR_1828,Saturday,Morning,2025-26 Twinkle Stars
+STU_0517,0,CENR_1829,Saturday,Morning,2025-26 Twinkle Stars
+STU_0518,0,CENR_1830,Saturday,Morning,2025-26 Twinkle Stars
+STU_0519,0,CENR_1831,Saturday,Morning,2025-26 Twinkle Stars
+STU_0972,0,CENR_1832,Saturday,Morning,2025-26 Twinkle Stars
+STU_0532,1,CENR_1833,Saturday,Morning,2025-26 Twinkle Stars
+STU_0973,0,CENR_1834,Saturday,Morning,2025-26 Twinkle Stars
+STU_0534,0,CENR_1835,Saturday,Morning,2025-26 Twinkle Stars
+STU_0974,0,CENR_1836,Saturday,Morning,2025-26 Twinkle Stars
+STU_0975,0,CENR_1837,Saturday,Morning,2025-26 Twinkle Stars
+STU_0976,0,CENR_1838,Saturday,Morning,2025-26 Twinkle Stars
+STU_0365,1,CENR_1839,Thursday,Evening,2025-26 Combo
+STU_0892,0,CENR_1840,Monday,Evening,2025-26 Combo
+STU_0421,1,CENR_1841,Monday,Evening,2025-26 Combo
+STU_0390,1,CENR_1842,Monday,Evening,2025-26 Combo
+STU_0893,0,CENR_1843,Sunday,Morning,2025-26 Twinkle Babies
+STU_0894,0,CENR_1844,Sunday,Morning,2025-26 Twinkle Babies
+STU_0895,0,CENR_1845,Sunday,Morning,2025-26 Twinkle Babies
+STU_0535,0,CENR_1846,Sunday,Morning,2025-26 Twinkle Babies
+STU_0896,0,CENR_1847,Sunday,Morning,2025-26 Twinkle Babies
+STU_0897,0,CENR_1848,Sunday,Morning,2025-26 Twinkle Babies
+STU_0225,0,CENR_1849,Thursday,Evening,2025-26 Ballet
+STU_0227,0,CENR_1850,Thursday,Evening,2025-26 Ballet
+STU_0408,1,CENR_1851,Thursday,Evening,2025-26 Jazz
+STU_0362,1,CENR_1852,Thursday,Evening,2025-26 Jazz
+STU_0501,0,CENR_1853,Saturday,Afternoon,2025-26 Twinkle Stars
+STU_0957,0,CENR_1854,Tuesday,Evening,2025-26 Hip Hop
+STU_0499,1,CENR_1855,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0977,0,CENR_1856,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0978,0,CENR_1857,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0835,0,CENR_1858,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0979,0,CENR_1859,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0980,0,CENR_1860,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0879,0,CENR_1861,Thursday,Evening,2025-26 Twinkle Stars
+STU_0880,0,CENR_1862,Thursday,Evening,2025-26 Twinkle Stars
+STU_0783,0,CENR_1863,Thursday,Evening,2025-26 Twinkle Stars
+STU_0690,0,CENR_1864,Thursday,Evening,2025-26 Twinkle Stars
+STU_0857,0,CENR_1865,Monday,Afternoon,2025-26 Twinkle Stars
+STU_0205,1,CENR_1866,Wednesday,Evening,2025-26 Hip Hop
+STU_0369,1,CENR_1867,Wednesday,Evening,2025-26 Hip Hop
+STU_0378,0,CENR_1868,Wednesday,Evening,2025-26 Hip Hop
+STU_0379,0,CENR_1869,Wednesday,Evening,2025-26 Hip Hop
+STU_0380,0,CENR_1870,Wednesday,Evening,2025-26 Hip Hop
+STU_0498,0,CENR_1871,Saturday,Morning,2025-26 Twinkle Stars
+STU_0981,0,CENR_1872,Saturday,Morning,2025-26 Twinkle Stars
+STU_0503,0,CENR_1873,Saturday,Morning,2025-26 Twinkle Stars
+STU_0504,0,CENR_1874,Saturday,Morning,2025-26 Twinkle Stars
+STU_0506,0,CENR_1875,Saturday,Morning,2025-26 Twinkle Stars
+STU_0982,0,CENR_1876,Saturday,Morning,2025-26 Twinkle Stars
+STU_0023,0,CENR_1877,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_1878,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0011,1,CENR_1879,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0898,0,CENR_1880,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0014,1,CENR_1881,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0115,1,CENR_1882,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0015,1,CENR_1883,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_1884,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_1885,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0246,1,CENR_1886,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_1887,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0026,0,CENR_1888,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0027,0,CENR_1889,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0116,0,CENR_1890,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0117,1,CENR_1891,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0139,0,CENR_1892,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0028,1,CENR_1893,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_1894,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0132,0,CENR_1895,Thursday,Evening,2025-26 Ballet
+STU_0084,1,CENR_1896,Thursday,Evening,2025-26 Ballet
+STU_0085,0,CENR_1897,Thursday,Evening,2025-26 Ballet
+STU_0086,1,CENR_1898,Thursday,Evening,2025-26 Ballet
+STU_0087,1,CENR_1899,Thursday,Evening,2025-26 Ballet
+STU_0321,0,CENR_1900,Thursday,Evening,2025-26 Ballet
+STU_0089,1,CENR_1901,Thursday,Evening,2025-26 Ballet
+STU_0999,0,CENR_1902,Thursday,Evening,2025-26 Ballet
+STU_0090,1,CENR_1903,Thursday,Evening,2025-26 Ballet
+STU_0091,1,CENR_1904,Thursday,Evening,2025-26 Ballet
+STU_0094,1,CENR_1905,Thursday,Evening,2025-26 Ballet
+STU_0095,1,CENR_1906,Thursday,Evening,2025-26 Ballet
+STU_0868,0,CENR_1907,Thursday,Evening,2025-26 Ballet
+STU_0098,0,CENR_1908,Thursday,Evening,2025-26 Ballet
+STU_0228,0,CENR_1909,Thursday,Evening,2025-26 Ballet
+STU_0044,1,CENR_1910,Wednesday,Evening,2025-26 Pointe
+STU_0057,1,CENR_1911,Wednesday,Evening,2025-26 Pointe
+STU_0058,1,CENR_1912,Wednesday,Evening,2025-26 Pointe
+STU_0075,1,CENR_1913,Wednesday,Evening,2025-26 Pointe
+STU_0048,1,CENR_1914,Wednesday,Evening,2025-26 Pointe
+STU_0049,1,CENR_1915,Wednesday,Evening,2025-26 Pointe
+STU_0050,1,CENR_1916,Wednesday,Evening,2025-26 Pointe
+STU_0051,1,CENR_1917,Wednesday,Evening,2025-26 Pointe
+STU_0052,1,CENR_1918,Wednesday,Evening,2025-26 Pointe
+STU_0054,1,CENR_1919,Wednesday,Evening,2025-26 Pointe
+STU_0055,1,CENR_1920,Wednesday,Evening,2025-26 Pointe
+STU_0056,1,CENR_1921,Wednesday,Evening,2025-26 Pointe
+STU_0101,1,CENR_1922,Wednesday,Evening,2025-26 Ballet
+STU_0141,1,CENR_1923,Wednesday,Evening,2025-26 Ballet
+STU_0251,1,CENR_1924,Wednesday,Evening,2025-26 Ballet
+STU_0103,1,CENR_1925,Wednesday,Evening,2025-26 Ballet
+STU_0104,1,CENR_1926,Wednesday,Evening,2025-26 Ballet
+STU_0079,1,CENR_1927,Wednesday,Evening,2025-26 Ballet
+STU_0118,1,CENR_1928,Wednesday,Evening,2025-26 Ballet
+STU_0229,0,CENR_1929,Wednesday,Evening,2025-26 Ballet
+STU_0105,1,CENR_1930,Wednesday,Evening,2025-26 Ballet
+STU_0106,0,CENR_1931,Wednesday,Evening,2025-26 Ballet
+STU_0107,1,CENR_1932,Wednesday,Evening,2025-26 Ballet
+STU_0233,1,CENR_1933,Wednesday,Evening,2025-26 Ballet
+STU_0525,1,CENR_1934,Saturday,Morning,2025-26 Twinkle Stars
+STU_0842,0,CENR_1935,Saturday,Morning,2025-26 Twinkle Stars
+STU_0527,0,CENR_1936,Saturday,Morning,2025-26 Twinkle Stars
+STU_0529,0,CENR_1937,Saturday,Morning,2025-26 Twinkle Stars
+STU_0881,0,CENR_1938,Monday,Evening,2025-26 Twinkle Stars
+STU_0685,0,CENR_1939,Monday,Evening,2025-26 Twinkle Stars
+STU_0687,0,CENR_1940,Monday,Evening,2025-26 Twinkle Stars
+STU_0023,0,CENR_1941,Tuesday,Evening,2025-26 Ballet
+STU_0010,1,CENR_1942,Tuesday,Evening,2025-26 Ballet
+STU_0011,1,CENR_1943,Tuesday,Evening,2025-26 Ballet
+STU_0012,0,CENR_1944,Tuesday,Evening,2025-26 Ballet
+STU_0014,1,CENR_1945,Tuesday,Evening,2025-26 Ballet
+STU_0115,1,CENR_1946,Tuesday,Evening,2025-26 Ballet
+STU_0015,1,CENR_1947,Tuesday,Evening,2025-26 Ballet
+STU_0239,0,CENR_1948,Tuesday,Evening,2025-26 Ballet
+STU_0016,1,CENR_1949,Tuesday,Evening,2025-26 Ballet
+STU_0017,1,CENR_1950,Tuesday,Evening,2025-26 Ballet
+STU_0018,1,CENR_1951,Tuesday,Evening,2025-26 Ballet
+STU_0249,0,CENR_1952,Tuesday,Evening,2025-26 Ballet
+STU_0117,1,CENR_1953,Tuesday,Evening,2025-26 Ballet
+STU_0139,0,CENR_1954,Tuesday,Evening,2025-26 Ballet
+STU_0250,1,CENR_1955,Tuesday,Evening,2025-26 Ballet
+STU_0020,1,CENR_1956,Tuesday,Evening,2025-26 Ballet
+STU_0021,1,CENR_1957,Tuesday,Evening,2025-26 Ballet
+STU_0028,1,CENR_1958,Tuesday,Evening,2025-26 Ballet
+STU_0022,1,CENR_1959,Tuesday,Evening,2025-26 Ballet
+STU_0132,0,CENR_1960,Thursday,Evening,2025-26 Jazz
+STU_0086,1,CENR_1961,Thursday,Evening,2025-26 Jazz
+STU_0089,1,CENR_1962,Thursday,Evening,2025-26 Jazz
+STU_0090,1,CENR_1963,Thursday,Evening,2025-26 Jazz
+STU_0092,1,CENR_1964,Thursday,Evening,2025-26 Jazz
+STU_0867,0,CENR_1965,Thursday,Evening,2025-26 Jazz
+STU_0094,1,CENR_1966,Thursday,Evening,2025-26 Jazz
+STU_0272,1,CENR_1967,Thursday,Evening,2025-26 Jazz
+STU_0095,1,CENR_1968,Thursday,Evening,2025-26 Jazz
+STU_0868,0,CENR_1969,Thursday,Evening,2025-26 Jazz
+STU_0228,0,CENR_1970,Thursday,Evening,2025-26 Jazz
+STU_0044,1,CENR_1971,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_1972,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_1973,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_1974,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_1975,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_1976,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0052,1,CENR_1977,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_1978,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0055,1,CENR_1979,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0056,1,CENR_1980,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0030,1,CENR_1981,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0078,0,CENR_1982,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0287,1,CENR_1983,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0288,1,CENR_1984,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0007,1,CENR_1985,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0032,1,CENR_1986,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0188,1,CENR_1987,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0289,0,CENR_1988,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0067,1,CENR_1989,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_1990,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0850,1,CENR_1991,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_1992,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_1993,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0163,0,CENR_1994,Monday,Evening,2025-26 Hip Hop
+STU_0164,1,CENR_1995,Monday,Evening,2025-26 Hip Hop
+STU_0165,1,CENR_1996,Monday,Evening,2025-26 Hip Hop
+STU_0166,1,CENR_1997,Monday,Evening,2025-26 Hip Hop
+STU_0272,1,CENR_1998,Monday,Evening,2025-26 Hip Hop
+STU_0983,0,CENR_1999,Monday,Evening,2025-26 Hip Hop
+STU_0098,0,CENR_2000,Monday,Evening,2025-26 Hip Hop
+STU_0023,0,CENR_2001,Saturday,Morning,2025-26 Ballet
+STU_0010,1,CENR_2002,Saturday,Morning,2025-26 Ballet
+STU_0011,1,CENR_2003,Saturday,Morning,2025-26 Ballet
+STU_0024,0,CENR_2004,Saturday,Morning,2025-26 Ballet
+STU_0014,1,CENR_2005,Saturday,Morning,2025-26 Ballet
+STU_0115,1,CENR_2006,Saturday,Morning,2025-26 Ballet
+STU_0015,1,CENR_2007,Saturday,Morning,2025-26 Ballet
+STU_0016,1,CENR_2008,Saturday,Morning,2025-26 Ballet
+STU_0017,1,CENR_2009,Saturday,Morning,2025-26 Ballet
+STU_0018,1,CENR_2010,Saturday,Morning,2025-26 Ballet
+STU_0026,0,CENR_2011,Saturday,Morning,2025-26 Ballet
+STU_0117,1,CENR_2012,Saturday,Morning,2025-26 Ballet
+STU_0871,0,CENR_2013,Saturday,Morning,2025-26 Ballet
+STU_0028,1,CENR_2014,Saturday,Morning,2025-26 Ballet
+STU_0022,1,CENR_2015,Saturday,Morning,2025-26 Ballet
+STU_0295,0,CENR_2016,Monday,Evening,2025-26 Combo
+STU_0984,0,CENR_2017,Monday,Evening,2025-26 Combo
+STU_0985,0,CENR_2018,Monday,Evening,2025-26 Combo
+STU_0986,0,CENR_2019,Monday,Evening,2025-26 Combo
+STU_0023,0,CENR_2020,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_2021,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0011,1,CENR_2022,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0898,0,CENR_2023,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0014,1,CENR_2024,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0115,1,CENR_2025,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0015,1,CENR_2026,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_2027,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_2028,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_2029,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0117,1,CENR_2030,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0028,1,CENR_2031,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_2032,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0368,0,CENR_2033,Tuesday,Evening,2025-26 Combo
+STU_0067,1,CENR_2034,Tuesday,Evening,2025-26 Ballet
+STU_0068,1,CENR_2035,Tuesday,Evening,2025-26 Ballet
+STU_0070,1,CENR_2036,Tuesday,Evening,2025-26 Ballet
+STU_0072,1,CENR_2037,Tuesday,Evening,2025-26 Ballet
+STU_0074,1,CENR_2038,Tuesday,Evening,2025-26 Ballet
+STU_0268,1,CENR_2039,Thursday,Afternoon,2025-26 Hip Hop
+STU_0612,0,CENR_2040,Tuesday,Evening,2025-26 Twinkle Stars
+STU_1000,0,CENR_2041,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0618,1,CENR_2042,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0945,0,CENR_2043,Tuesday,Evening,2025-26 Combo
+STU_0376,0,CENR_2044,Tuesday,Evening,2025-26 Combo
+STU_0796,1,CENR_2045,Tuesday,Evening,2025-26 Combo
+STU_0946,0,CENR_2046,Tuesday,Evening,2025-26 Combo
+STU_0440,0,CENR_2047,Wednesday,Evening,2025-26 Combo
+STU_0453,1,CENR_2048,Wednesday,Evening,2025-26 Combo
+STU_0472,1,CENR_2049,Wednesday,Evening,2025-26 Combo
+STU_0737,0,CENR_2050,Wednesday,Evening,2025-26 Combo
+STU_0457,1,CENR_2051,Wednesday,Evening,2025-26 Combo
+STU_0740,0,CENR_2052,Wednesday,Evening,2025-26 Combo
+STU_0811,0,CENR_2053,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0563,0,CENR_2054,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0987,0,CENR_2055,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0812,0,CENR_2056,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0030,1,CENR_2057,Monday,Evening,2025-26 Ballet
+STU_0031,0,CENR_2058,Monday,Evening,2025-26 Ballet
+STU_0033,0,CENR_2059,Monday,Evening,2025-26 Ballet
+STU_0496,0,CENR_2060,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0023,0,CENR_2061,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_2062,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0898,0,CENR_2063,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_2064,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_2065,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0246,1,CENR_2066,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_2067,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0223,1,CENR_2068,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_2069,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0029,1,CENR_2070,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0210,1,CENR_2071,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0444,1,CENR_2072,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0425,1,CENR_2073,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0915,0,CENR_2074,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0216,1,CENR_2075,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0291,1,CENR_2076,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0451,1,CENR_2077,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0916,0,CENR_2078,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0664,0,CENR_2079,Saturday,Afternoon,2025-26 Combo
+STU_0610,0,CENR_2080,Tuesday,Evening,2025-26 Combo
+STU_0888,0,CENR_2081,Tuesday,Evening,2025-26 Combo
+STU_0210,1,CENR_2082,Tuesday,Afternoon,2025-26 Ballet
+STU_0988,1,CENR_2083,Tuesday,Afternoon,2025-26 Ballet
+STU_0424,1,CENR_2084,Tuesday,Afternoon,2025-26 Ballet
+STU_0443,0,CENR_2085,Tuesday,Afternoon,2025-26 Ballet
+STU_0444,1,CENR_2086,Tuesday,Afternoon,2025-26 Ballet
+STU_0425,1,CENR_2087,Tuesday,Afternoon,2025-26 Ballet
+STU_0915,0,CENR_2088,Tuesday,Afternoon,2025-26 Ballet
+STU_0446,0,CENR_2089,Tuesday,Afternoon,2025-26 Ballet
+STU_0216,1,CENR_2090,Tuesday,Afternoon,2025-26 Ballet
+STU_0291,1,CENR_2091,Tuesday,Afternoon,2025-26 Ballet
+STU_0293,0,CENR_2092,Tuesday,Afternoon,2025-26 Ballet
+STU_0451,1,CENR_2093,Tuesday,Afternoon,2025-26 Ballet
+STU_0916,0,CENR_2094,Tuesday,Afternoon,2025-26 Ballet
+STU_0067,1,CENR_2095,Thursday,Evening,2025-26 Ballet
+STU_0070,1,CENR_2096,Thursday,Evening,2025-26 Ballet
+STU_0850,1,CENR_2097,Thursday,Evening,2025-26 Ballet
+STU_0072,1,CENR_2098,Thursday,Evening,2025-26 Ballet
+STU_0074,1,CENR_2099,Thursday,Evening,2025-26 Ballet
+STU_0242,1,CENR_2100,Thursday,Evening,2025-26 Ballet
+STU_0898,0,CENR_2101,Thursday,Evening,2025-26 Ballet
+STU_0243,1,CENR_2102,Thursday,Evening,2025-26 Ballet
+STU_0250,1,CENR_2103,Thursday,Evening,2025-26 Ballet
+STU_0347,1,CENR_2104,Saturday,Afternoon,2025-26 Combo
+STU_0750,1,CENR_2105,Saturday,Afternoon,2025-26 Combo
+STU_0922,0,CENR_2106,Saturday,Afternoon,2025-26 Combo
+STU_0828,0,CENR_2107,Saturday,Afternoon,2025-26 Combo
+STU_0753,0,CENR_2108,Saturday,Afternoon,2025-26 Combo
+STU_0009,1,CENR_2109,Wednesday,Evening,2025-26 Ballet
+STU_0044,1,CENR_2110,Wednesday,Evening,2025-26 Ballet
+STU_0057,1,CENR_2111,Wednesday,Evening,2025-26 Ballet
+STU_0058,1,CENR_2112,Wednesday,Evening,2025-26 Ballet
+STU_0045,0,CENR_2113,Wednesday,Evening,2025-26 Ballet
+STU_0046,0,CENR_2114,Wednesday,Evening,2025-26 Ballet
+STU_0047,1,CENR_2115,Wednesday,Evening,2025-26 Ballet
+STU_0048,1,CENR_2116,Wednesday,Evening,2025-26 Ballet
+STU_0049,1,CENR_2117,Wednesday,Evening,2025-26 Ballet
+STU_0050,1,CENR_2118,Wednesday,Evening,2025-26 Ballet
+STU_0051,1,CENR_2119,Wednesday,Evening,2025-26 Ballet
+STU_0052,1,CENR_2120,Wednesday,Evening,2025-26 Ballet
+STU_0053,0,CENR_2121,Wednesday,Evening,2025-26 Ballet
+STU_0059,0,CENR_2122,Wednesday,Evening,2025-26 Ballet
+STU_0054,1,CENR_2123,Wednesday,Evening,2025-26 Ballet
+STU_0055,1,CENR_2124,Wednesday,Evening,2025-26 Ballet
+STU_0056,1,CENR_2125,Wednesday,Evening,2025-26 Ballet
+STU_0029,1,CENR_2126,Wednesday,Evening,2025-26 Ballet
+STU_0584,0,CENR_2127,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0910,0,CENR_2128,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0911,0,CENR_2129,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0912,0,CENR_2130,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0913,0,CENR_2131,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0914,0,CENR_2132,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0757,0,CENR_2133,Sunday,Afternoon,2025-26 Combo
+STU_0759,0,CENR_2134,Sunday,Afternoon,2025-26 Combo
+STU_0891,0,CENR_2135,Sunday,Afternoon,2025-26 Combo
+STU_0695,0,CENR_2136,Sunday,Afternoon,2025-26 Combo
+STU_0486,0,CENR_2137,Sunday,Afternoon,2025-26 Combo
+STU_0360,1,CENR_2138,Sunday,Afternoon,2025-26 Combo
+STU_0837,0,CENR_2139,Sunday,Afternoon,2025-26 Combo
+STU_0765,0,CENR_2140,Sunday,Afternoon,2025-26 Combo
+STU_0077,1,CENR_2141,Thursday,Evening,2025-26 Ballet
+STU_0140,1,CENR_2142,Thursday,Evening,2025-26 Ballet
+STU_0254,1,CENR_2143,Thursday,Evening,2025-26 Ballet
+STU_0374,0,CENR_2144,Thursday,Evening,2025-26 Ballet
+STU_0367,1,CENR_2145,Saturday,Afternoon,2025-26 Tap
+STU_0796,1,CENR_2146,Saturday,Afternoon,2025-26 Tap
+STU_0141,1,CENR_2147,Saturday,Afternoon,2025-26 Tap
+STU_0776,1,CENR_2148,Saturday,Afternoon,2025-26 Tap
+STU_0989,0,CENR_2149,Saturday,Afternoon,2025-26 Tap
+STU_0126,1,CENR_2150,Saturday,Afternoon,2025-26 Tap
+STU_0254,1,CENR_2151,Saturday,Afternoon,2025-26 Tap
+STU_0752,1,CENR_2152,Saturday,Afternoon,2025-26 Tap
+STU_0163,0,CENR_2153,Monday,Evening,2025-26 Hip Hop
+STU_0990,0,CENR_2154,Sunday,Morning,2025-26 Twinkle Stars
+STU_0676,0,CENR_2155,Sunday,Morning,2025-26 Twinkle Stars
+STU_0991,0,CENR_2156,Sunday,Morning,2025-26 Twinkle Stars
+STU_0647,0,CENR_2157,Sunday,Morning,2025-26 Twinkle Stars
+STU_0649,1,CENR_2158,Sunday,Morning,2025-26 Twinkle Stars
+STU_0352,1,CENR_2159,Sunday,Afternoon,2025-26 Hip Hop
+STU_0196,0,CENR_2160,Sunday,Afternoon,2025-26 Hip Hop
+STU_0950,0,CENR_2161,Sunday,Afternoon,2025-26 Hip Hop
+STU_0851,1,CENR_2162,Sunday,Afternoon,2025-26 Hip Hop
+STU_0356,1,CENR_2163,Sunday,Afternoon,2025-26 Hip Hop
+STU_0951,0,CENR_2164,Sunday,Afternoon,2025-26 Hip Hop
+STU_0952,0,CENR_2165,Sunday,Afternoon,2025-26 Hip Hop
+STU_0953,0,CENR_2166,Sunday,Afternoon,2025-26 Hip Hop
+STU_0203,1,CENR_2167,Sunday,Afternoon,2025-26 Hip Hop
+STU_0067,1,CENR_2168,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0068,1,CENR_2169,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_2170,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0850,1,CENR_2171,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_2172,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_2173,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0245,0,CENR_2174,Monday,Evening,2025-26 Ballet
+STU_0342,1,CENR_2175,Monday,Evening,2025-26 Ballet
+STU_0929,0,CENR_2176,Monday,Evening,2025-26 Ballet
+STU_0367,1,CENR_2177,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0361,1,CENR_2178,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0776,1,CENR_2179,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0419,1,CENR_2180,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0369,1,CENR_2181,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0695,0,CENR_2182,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0363,1,CENR_2183,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0126,1,CENR_2184,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0384,1,CENR_2185,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0696,0,CENR_2186,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0372,1,CENR_2187,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0412,0,CENR_2188,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0420,1,CENR_2189,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0469,1,CENR_2190,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0809,1,CENR_2191,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0767,0,CENR_2192,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0752,1,CENR_2193,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0417,0,CENR_2194,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0406,0,CENR_2195,Friday,Evening,2025-26 Ballet
+STU_0118,1,CENR_2196,Friday,Evening,2025-26 Ballet
+STU_0107,1,CENR_2197,Friday,Evening,2025-26 Ballet
+STU_0081,0,CENR_2198,Friday,Evening,2025-26 Ballet
+STU_0111,1,CENR_2199,Friday,Evening,2025-26 Ballet
+STU_0112,1,CENR_2200,Friday,Evening,2025-26 Ballet
+STU_0083,1,CENR_2201,Friday,Evening,2025-26 Ballet
+STU_0367,1,CENR_2202,Wednesday,Evening,2025-26 Ballet
+STU_0462,1,CENR_2203,Wednesday,Evening,2025-26 Ballet
+STU_0369,1,CENR_2204,Wednesday,Evening,2025-26 Ballet
+STU_0126,1,CENR_2205,Wednesday,Evening,2025-26 Ballet
+STU_0372,1,CENR_2206,Wednesday,Evening,2025-26 Ballet
+STU_0199,0,CENR_2207,Wednesday,Evening,2025-26 Ballet
+STU_0947,0,CENR_2208,Wednesday,Evening,2025-26 Ballet
+STU_0234,1,CENR_2209,Wednesday,Evening,2025-26 Ballet
+STU_0469,1,CENR_2210,Wednesday,Evening,2025-26 Ballet
+STU_0883,0,CENR_2211,Monday,Evening,2025-26 Twinkle Stars
+STU_0067,1,CENR_2212,Saturday,Afternoon,2025-26 Ballet
+STU_0068,1,CENR_2213,Saturday,Afternoon,2025-26 Ballet
+STU_0075,1,CENR_2214,Saturday,Afternoon,2025-26 Ballet
+STU_0070,1,CENR_2215,Saturday,Afternoon,2025-26 Ballet
+STU_0072,1,CENR_2216,Saturday,Afternoon,2025-26 Ballet
+STU_0074,1,CENR_2217,Saturday,Afternoon,2025-26 Ballet
+STU_0055,1,CENR_2218,Saturday,Afternoon,2025-26 Ballet
+STU_0997,0,CENR_2219,Thursday,Afternoon,2025-26 Twinkle Stars
+STU_0872,0,CENR_2220,Sunday,Afternoon,2025-26 Combo
+STU_0719,0,CENR_2221,Sunday,Afternoon,2025-26 Combo
+STU_0770,0,CENR_2222,Sunday,Afternoon,2025-26 Combo
+STU_0755,0,CENR_2223,Sunday,Afternoon,2025-26 Combo
+STU_0699,0,CENR_2224,Sunday,Afternoon,2025-26 Combo
+STU_0354,1,CENR_2225,Sunday,Afternoon,2025-26 Combo
+STU_0722,0,CENR_2226,Sunday,Afternoon,2025-26 Combo
+STU_0363,1,CENR_2227,Sunday,Afternoon,2025-26 Combo
+STU_0774,0,CENR_2228,Sunday,Afternoon,2025-26 Combo
+STU_0775,0,CENR_2229,Sunday,Afternoon,2025-26 Combo
+STU_0358,1,CENR_2230,Sunday,Afternoon,2025-26 Combo
+STU_0873,0,CENR_2231,Sunday,Afternoon,2025-26 Combo
+STU_0729,0,CENR_2232,Sunday,Afternoon,2025-26 Combo
+STU_0359,1,CENR_2233,Sunday,Afternoon,2025-26 Combo
+STU_0874,0,CENR_2234,Sunday,Afternoon,2025-26 Combo
+STU_0875,0,CENR_2235,Sunday,Afternoon,2025-26 Combo
+STU_0730,0,CENR_2236,Sunday,Afternoon,2025-26 Combo
+STU_0766,0,CENR_2237,Sunday,Afternoon,2025-26 Combo
+STU_0643,0,CENR_2238,Saturday,Morning,2025-26 Twinkle Stars
+STU_0679,0,CENR_2239,Sunday,Morning,2025-26 Twinkle Stars
+STU_0554,0,CENR_2240,Sunday,Morning,2025-26 Twinkle Stars
+STU_0555,0,CENR_2241,Sunday,Morning,2025-26 Twinkle Stars
+STU_0681,0,CENR_2242,Sunday,Morning,2025-26 Twinkle Stars
+STU_0849,0,CENR_2243,Sunday,Morning,2025-26 Twinkle Stars
+STU_0682,0,CENR_2244,Sunday,Morning,2025-26 Twinkle Stars
+STU_0560,0,CENR_2245,Sunday,Morning,2025-26 Twinkle Stars
+STU_0654,0,CENR_2246,Sunday,Morning,2025-26 Twinkle Stars
+STU_0941,0,CENR_2247,Sunday,Morning,2025-26 Twinkle Stars
+STU_0942,0,CENR_2248,Sunday,Morning,2025-26 Twinkle Stars
+STU_0943,0,CENR_2249,Sunday,Morning,2025-26 Twinkle Stars
+STU_0944,0,CENR_2250,Sunday,Morning,2025-26 Twinkle Stars
+STU_0250,1,CENR_2251,Thursday,Evening,2025-26 Contemporary
+STU_0023,0,CENR_2252,Thursday,Evening,2025-26 Performing Company Technique
+STU_0010,1,CENR_2253,Thursday,Evening,2025-26 Performing Company Technique
+STU_0011,1,CENR_2254,Thursday,Evening,2025-26 Performing Company Technique
+STU_0898,0,CENR_2255,Thursday,Evening,2025-26 Performing Company Technique
+STU_0014,1,CENR_2256,Thursday,Evening,2025-26 Performing Company Technique
+STU_0115,1,CENR_2257,Thursday,Evening,2025-26 Performing Company Technique
+STU_0015,1,CENR_2258,Thursday,Evening,2025-26 Performing Company Technique
+STU_0016,1,CENR_2259,Thursday,Evening,2025-26 Performing Company Technique
+STU_0017,1,CENR_2260,Thursday,Evening,2025-26 Performing Company Technique
+STU_0246,1,CENR_2261,Thursday,Evening,2025-26 Performing Company Technique
+STU_0018,1,CENR_2262,Thursday,Evening,2025-26 Performing Company Technique
+STU_0026,0,CENR_2263,Thursday,Evening,2025-26 Performing Company Technique
+STU_0027,0,CENR_2264,Thursday,Evening,2025-26 Performing Company Technique
+STU_0116,0,CENR_2265,Thursday,Evening,2025-26 Performing Company Technique
+STU_0117,1,CENR_2266,Thursday,Evening,2025-26 Performing Company Technique
+STU_0139,0,CENR_2267,Thursday,Evening,2025-26 Performing Company Technique
+STU_0028,1,CENR_2268,Thursday,Evening,2025-26 Performing Company Technique
+STU_0022,1,CENR_2269,Thursday,Evening,2025-26 Performing Company Technique
+STU_0938,0,CENR_2270,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0939,0,CENR_2271,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0940,0,CENR_2272,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0608,1,CENR_2273,Thursday,Evening,2025-26 Combo
+STU_0210,1,CENR_2274,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0466,0,CENR_2275,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0060,1,CENR_2276,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0244,1,CENR_2277,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0241,1,CENR_2278,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0218,0,CENR_2279,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0067,1,CENR_2280,Tuesday,Evening,2025-26 Pointe
+STU_0068,1,CENR_2281,Tuesday,Evening,2025-26 Pointe
+STU_0070,1,CENR_2282,Tuesday,Evening,2025-26 Pointe
+STU_0850,1,CENR_2283,Tuesday,Evening,2025-26 Pointe
+STU_0072,1,CENR_2284,Tuesday,Evening,2025-26 Pointe
+STU_0074,1,CENR_2285,Tuesday,Evening,2025-26 Pointe
+STU_0141,1,CENR_2286,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0408,1,CENR_2287,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0142,1,CENR_2288,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0362,1,CENR_2289,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0201,0,CENR_2290,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0202,0,CENR_2291,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0255,1,CENR_2292,Friday,Evening,2025-26  Performing Company Rehearsal
+STU_0009,1,CENR_2293,Saturday,Morning,2025-26 Ballet
+STU_0044,1,CENR_2294,Saturday,Morning,2025-26 Ballet
+STU_0057,1,CENR_2295,Saturday,Morning,2025-26 Ballet
+STU_0058,1,CENR_2296,Saturday,Morning,2025-26 Ballet
+STU_0045,0,CENR_2297,Saturday,Morning,2025-26 Ballet
+STU_0024,0,CENR_2298,Saturday,Morning,2025-26 Ballet
+STU_0046,0,CENR_2299,Saturday,Morning,2025-26 Ballet
+STU_0047,1,CENR_2300,Saturday,Morning,2025-26 Ballet
+STU_0048,1,CENR_2301,Saturday,Morning,2025-26 Ballet
+STU_0899,0,CENR_2302,Saturday,Morning,2025-26 Ballet
+STU_0049,1,CENR_2303,Saturday,Morning,2025-26 Ballet
+STU_0050,1,CENR_2304,Saturday,Morning,2025-26 Ballet
+STU_0051,1,CENR_2305,Saturday,Morning,2025-26 Ballet
+STU_0027,0,CENR_2306,Saturday,Morning,2025-26 Ballet
+STU_0052,1,CENR_2307,Saturday,Morning,2025-26 Ballet
+STU_0053,0,CENR_2308,Saturday,Morning,2025-26 Ballet
+STU_0059,0,CENR_2309,Saturday,Morning,2025-26 Ballet
+STU_0054,1,CENR_2310,Saturday,Morning,2025-26 Ballet
+STU_0055,1,CENR_2311,Saturday,Morning,2025-26 Ballet
+STU_0056,1,CENR_2312,Saturday,Morning,2025-26 Ballet
+STU_0029,1,CENR_2313,Saturday,Morning,2025-26 Ballet
+STU_0172,1,CENR_2314,Tuesday,Evening,2025-26 Hip Hop
+STU_0830,1,CENR_2315,Tuesday,Evening,2025-26 Hip Hop
+STU_0176,0,CENR_2316,Tuesday,Evening,2025-26 Hip Hop
+STU_0035,1,CENR_2317,Thursday,Evening,2025-26 Ballet
+STU_0037,1,CENR_2318,Thursday,Evening,2025-26 Ballet
+STU_0039,1,CENR_2319,Thursday,Evening,2025-26 Ballet
+STU_0040,1,CENR_2320,Thursday,Evening,2025-26 Ballet
+STU_0887,0,CENR_2321,Thursday,Evening,2025-26 Ballet
+STU_0041,1,CENR_2322,Thursday,Evening,2025-26 Ballet
+STU_0042,1,CENR_2323,Thursday,Evening,2025-26 Ballet
+STU_0043,1,CENR_2324,Thursday,Evening,2025-26 Ballet
+STU_0062,0,CENR_2325,Thursday,Evening,2025-26 Ballet
+STU_0886,0,CENR_2326,Sunday,Morning,2025-26 Twinkle Stars
+STU_0543,0,CENR_2327,Sunday,Morning,2025-26 Twinkle Stars
+STU_0881,0,CENR_2328,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0625,0,CENR_2329,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0992,0,CENR_2330,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0689,0,CENR_2331,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0680,0,CENR_2332,Saturday,Morning,2025-26 Twinkle Stars
+STU_0861,0,CENR_2333,Saturday,Morning,2025-26 Twinkle Stars
+STU_0721,0,CENR_2334,Saturday,Morning,2025-26 Twinkle Stars
+STU_0810,0,CENR_2335,Saturday,Morning,2025-26 Twinkle Stars
+STU_0862,0,CENR_2336,Saturday,Morning,2025-26 Twinkle Stars
+STU_0624,0,CENR_2337,Saturday,Morning,2025-26 Twinkle Stars
+STU_0863,0,CENR_2338,Saturday,Morning,2025-26 Twinkle Stars
+STU_0684,1,CENR_2339,Saturday,Morning,2025-26 Twinkle Stars
+STU_0864,0,CENR_2340,Saturday,Morning,2025-26 Twinkle Stars
+STU_0655,0,CENR_2341,Saturday,Morning,2025-26 Twinkle Stars
+STU_0656,0,CENR_2342,Saturday,Morning,2025-26 Twinkle Stars
+STU_0865,0,CENR_2343,Saturday,Morning,2025-26 Twinkle Stars
+STU_0764,0,CENR_2344,Saturday,Morning,2025-26 Twinkle Stars
+STU_0866,0,CENR_2345,Saturday,Morning,2025-26 Twinkle Stars
+STU_0628,0,CENR_2346,Saturday,Morning,2025-26 Twinkle Stars
+STU_0660,0,CENR_2347,Saturday,Morning,2025-26 Twinkle Stars
+STU_0900,0,CENR_2348,Thursday,Evening,2025-26 Ballet
+STU_0735,1,CENR_2349,Thursday,Evening,2025-26 Ballet
+STU_0262,0,CENR_2350,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0144,1,CENR_2351,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0092,1,CENR_2352,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0334,1,CENR_2353,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0145,1,CENR_2354,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0095,1,CENR_2355,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0315,0,CENR_2356,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0317,0,CENR_2357,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0226,1,CENR_2358,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0334,1,CENR_2359,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0335,1,CENR_2360,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0793,1,CENR_2361,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0708,0,CENR_2362,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0313,1,CENR_2363,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0067,1,CENR_2364,Saturday,Afternoon,2025-26 Pointe
+STU_0068,1,CENR_2365,Saturday,Afternoon,2025-26 Pointe
+STU_0075,1,CENR_2366,Saturday,Afternoon,2025-26 Pointe
+STU_0070,1,CENR_2367,Saturday,Afternoon,2025-26 Pointe
+STU_0850,1,CENR_2368,Saturday,Afternoon,2025-26 Pointe
+STU_0072,1,CENR_2369,Saturday,Afternoon,2025-26 Pointe
+STU_0074,1,CENR_2370,Saturday,Afternoon,2025-26 Pointe
+STU_0055,1,CENR_2371,Saturday,Afternoon,2025-26 Pointe
+STU_0903,0,CENR_2372,Saturday,Morning,2025-26 Twinkle Babies
+STU_0904,0,CENR_2373,Saturday,Morning,2025-26 Twinkle Babies
+STU_0905,0,CENR_2374,Saturday,Morning,2025-26 Twinkle Babies
+STU_0067,1,CENR_2375,Monday,Evening,2025-26 Ballet
+STU_0068,1,CENR_2376,Monday,Evening,2025-26 Ballet
+STU_0075,1,CENR_2377,Monday,Evening,2025-26 Ballet
+STU_0070,1,CENR_2378,Monday,Evening,2025-26 Ballet
+STU_0850,1,CENR_2379,Monday,Evening,2025-26 Ballet
+STU_0072,1,CENR_2380,Monday,Evening,2025-26 Ballet
+STU_0074,1,CENR_2381,Monday,Evening,2025-26 Ballet
+STU_0077,1,CENR_2382,Thursday,Evening,2025-26  Performing Company Rehearsal
+STU_0140,1,CENR_2383,Thursday,Evening,2025-26  Performing Company Rehearsal
+STU_0103,1,CENR_2384,Thursday,Evening,2025-26  Performing Company Rehearsal
+STU_0118,1,CENR_2385,Thursday,Evening,2025-26  Performing Company Rehearsal
+STU_0105,1,CENR_2386,Thursday,Evening,2025-26  Performing Company Rehearsal
+STU_0254,1,CENR_2387,Thursday,Evening,2025-26  Performing Company Rehearsal
+STU_0009,1,CENR_2388,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0044,1,CENR_2389,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_2390,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_2391,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0067,1,CENR_2392,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0068,1,CENR_2393,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0046,0,CENR_2394,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0047,1,CENR_2395,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0048,1,CENR_2396,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_2397,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_2398,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_2399,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0052,1,CENR_2400,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0053,0,CENR_2401,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_2402,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0059,0,CENR_2403,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_2404,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_2405,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_2406,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0055,1,CENR_2407,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0056,1,CENR_2408,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0029,1,CENR_2409,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_0877,0,CENR_2410,Sunday,Morning,2025-26 Twinkle Stars
+STU_0526,0,CENR_2411,Sunday,Morning,2025-26 Twinkle Stars
+STU_0878,0,CENR_2412,Sunday,Morning,2025-26 Twinkle Stars
+STU_0264,1,CENR_2413,Monday,Evening,2025-26 Hip Hop
+STU_0317,0,CENR_2414,Monday,Evening,2025-26 Hip Hop
+STU_0480,1,CENR_2415,Monday,Evening,2025-26 Hip Hop
+STU_0481,0,CENR_2416,Monday,Evening,2025-26 Hip Hop
+STU_0482,1,CENR_2417,Monday,Evening,2025-26 Hip Hop
+STU_0404,1,CENR_2418,Monday,Evening,2025-26 Hip Hop
+STU_0329,0,CENR_2419,Tuesday,Evening,2025-26 Combo
+STU_0392,1,CENR_2420,Tuesday,Evening,2025-26 Combo
+STU_0264,1,CENR_2421,Tuesday,Evening,2025-26 Combo
+STU_0265,1,CENR_2422,Tuesday,Evening,2025-26 Combo
+STU_0268,1,CENR_2423,Tuesday,Evening,2025-26 Combo
+STU_0226,1,CENR_2424,Tuesday,Evening,2025-26 Combo
+STU_0269,1,CENR_2425,Tuesday,Evening,2025-26 Combo
+STU_0270,1,CENR_2426,Tuesday,Evening,2025-26 Combo
+STU_0313,1,CENR_2427,Tuesday,Evening,2025-26 Combo
+STU_0361,1,CENR_2428,Wednesday,Evening,2025-26 Combo
+STU_0776,1,CENR_2429,Wednesday,Evening,2025-26 Combo
+STU_0419,1,CENR_2430,Wednesday,Evening,2025-26 Combo
+STU_0384,1,CENR_2431,Wednesday,Evening,2025-26 Combo
+STU_0779,0,CENR_2432,Wednesday,Evening,2025-26 Combo
+STU_0696,0,CENR_2433,Wednesday,Evening,2025-26 Combo
+STU_0728,0,CENR_2434,Wednesday,Evening,2025-26 Combo
+STU_0412,0,CENR_2435,Wednesday,Evening,2025-26 Combo
+STU_0420,1,CENR_2436,Wednesday,Evening,2025-26 Combo
+STU_0387,1,CENR_2437,Wednesday,Evening,2025-26 Combo
+STU_0993,0,CENR_2438,Wednesday,Evening,2025-26 Combo
+STU_0809,1,CENR_2439,Wednesday,Evening,2025-26 Combo
+STU_0784,0,CENR_2440,Wednesday,Evening,2025-26 Combo
+STU_0767,0,CENR_2441,Wednesday,Evening,2025-26 Combo
+STU_0752,1,CENR_2442,Wednesday,Evening,2025-26 Combo
+STU_0994,0,CENR_2443,Wednesday,Evening,2025-26 Combo
+STU_0375,0,CENR_2444,Wednesday,Evening,2025-26 Combo
+STU_0417,0,CENR_2445,Wednesday,Evening,2025-26 Combo
+STU_0343,1,CENR_2446,Saturday,Afternoon,2025-26 Combo
+STU_0353,1,CENR_2447,Saturday,Afternoon,2025-26 Combo
+STU_0382,1,CENR_2448,Saturday,Afternoon,2025-26 Combo
+STU_0346,1,CENR_2449,Saturday,Afternoon,2025-26 Combo
+STU_0995,0,CENR_2450,Saturday,Afternoon,2025-26 Combo
+STU_0996,0,CENR_2451,Saturday,Afternoon,2025-26 Combo
+STU_0350,0,CENR_2452,Saturday,Afternoon,2025-26 Combo
+STU_0471,1,CENR_2453,Saturday,Afternoon,2025-26 Combo
+STU_0917,0,CENR_2454,Saturday,Morning,2025-26 Twinkle Babies
+STU_0918,0,CENR_2455,Saturday,Morning,2025-26 Twinkle Babies
+STU_0919,0,CENR_2456,Saturday,Morning,2025-26 Twinkle Babies
+STU_0920,0,CENR_2457,Saturday,Morning,2025-26 Twinkle Babies
+STU_0921,0,CENR_2458,Saturday,Morning,2025-26 Twinkle Babies
+STU_0035,1,CENR_2459,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0037,1,CENR_2460,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0040,1,CENR_2461,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0876,0,CENR_2462,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0041,1,CENR_2463,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0042,1,CENR_2464,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0043,1,CENR_2465,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0466,0,CENR_2466,Thursday,Evening,2025-26 Tap
+STU_0988,1,CENR_2467,Thursday,Evening,2025-26 Tap
+STU_0998,0,CENR_2468,Thursday,Evening,2025-26 Tap
+STU_0455,1,CENR_2469,Thursday,Evening,2025-26 Tap
+STU_0488,1,CENR_2470,Thursday,Evening,2025-26 Tap
+STU_0285,1,CENR_2471,Thursday,Evening,2025-26 Tap
+STU_0249,0,CENR_2472,Thursday,Evening,2025-26 Tap
+STU_0281,1,CENR_2473,Thursday,Evening,2025-26 Tap
+STU_0489,1,CENR_2474,Thursday,Evening,2025-26 Tap
+STU_0077,1,CENR_2475,Wednesday,Evening,2025-26 Jazz
+STU_0101,1,CENR_2476,Wednesday,Evening,2025-26 Jazz
+STU_0030,1,CENR_2477,Wednesday,Evening,2025-26 Jazz
+STU_0140,1,CENR_2478,Wednesday,Evening,2025-26 Jazz
+STU_0141,1,CENR_2479,Wednesday,Evening,2025-26 Jazz
+STU_0103,1,CENR_2480,Wednesday,Evening,2025-26 Jazz
+STU_0104,1,CENR_2481,Wednesday,Evening,2025-26 Jazz
+STU_0079,1,CENR_2482,Wednesday,Evening,2025-26 Jazz
+STU_0118,1,CENR_2483,Wednesday,Evening,2025-26 Jazz
+STU_0105,1,CENR_2484,Wednesday,Evening,2025-26 Jazz
+STU_0254,1,CENR_2485,Wednesday,Evening,2025-26 Jazz
+STU_0380,0,CENR_2486,Wednesday,Evening,2025-26 Jazz
+STU_0587,0,CENR_2487,Monday,Evening,2025-26 Combo
+STU_0971,0,CENR_2488,Monday,Evening,2025-26 Combo
+STU_0303,0,CENR_2489,Monday,Evening,2025-26 Combo
+STU_0009,1,CENR_2490,Tuesday,Evening,2025-26 Ballet
+STU_0044,1,CENR_2491,Tuesday,Evening,2025-26 Ballet
+STU_0057,1,CENR_2492,Tuesday,Evening,2025-26 Ballet
+STU_0058,1,CENR_2493,Tuesday,Evening,2025-26 Ballet
+STU_0045,0,CENR_2494,Tuesday,Evening,2025-26 Ballet
+STU_0046,0,CENR_2495,Tuesday,Evening,2025-26 Ballet
+STU_0047,1,CENR_2496,Tuesday,Evening,2025-26 Ballet
+STU_0048,1,CENR_2497,Tuesday,Evening,2025-26 Ballet
+STU_0049,1,CENR_2498,Tuesday,Evening,2025-26 Ballet
+STU_0050,1,CENR_2499,Tuesday,Evening,2025-26 Ballet
+STU_0051,1,CENR_2500,Tuesday,Evening,2025-26 Ballet
+STU_0052,1,CENR_2501,Tuesday,Evening,2025-26 Ballet
+STU_0053,0,CENR_2502,Tuesday,Evening,2025-26 Ballet
+STU_0059,0,CENR_2503,Tuesday,Evening,2025-26 Ballet
+STU_0054,1,CENR_2504,Tuesday,Evening,2025-26 Ballet
+STU_0055,1,CENR_2505,Tuesday,Evening,2025-26 Ballet
+STU_0056,1,CENR_2506,Tuesday,Evening,2025-26 Ballet
+STU_0890,0,CENR_2507,Tuesday,Evening,2025-26 Ballet
+STU_0029,1,CENR_2508,Tuesday,Evening,2025-26 Ballet
+STU_0923,0,CENR_2509,Sunday,Morning,2025-26 Twinkle Babies
+STU_0924,0,CENR_2510,Sunday,Morning,2025-26 Twinkle Babies
+STU_0044,1,CENR_2511,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_2512,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_2513,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_2514,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_2515,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_2516,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0052,1,CENR_2517,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_2518,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0055,1,CENR_2519,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0056,1,CENR_2520,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0407,0,CENR_2521,Friday,Evening,2025-26 Combo
+STU_0412,0,CENR_2522,Friday,Evening,2025-26 Combo
+STU_0416,0,CENR_2523,Friday,Evening,2025-26 Combo
+STU_0930,0,CENR_2524,Friday,Evening,2025-26 Combo
+STU_0771,1,CENR_2525,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0009,1,CENR_2526,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_2527,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_2528,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0286,0,CENR_2529,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_2530,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0969,0,CENR_2531,Saturday,Morning,2025-26 Combo
+STU_0210,1,CENR_2532,Tuesday,Evening,2025-26 Hip Hop
+STU_0988,1,CENR_2533,Tuesday,Evening,2025-26 Hip Hop
+STU_0948,0,CENR_2534,Tuesday,Evening,2025-26 Hip Hop
+STU_0949,0,CENR_2535,Tuesday,Evening,2025-26 Hip Hop
+STU_0447,1,CENR_2536,Tuesday,Evening,2025-26 Hip Hop
+STU_0845,0,CENR_2537,Tuesday,Evening,2025-26 Hip Hop
+STU_0846,0,CENR_2538,Tuesday,Evening,2025-26 Hip Hop
+STU_0216,1,CENR_2539,Tuesday,Evening,2025-26 Hip Hop
+STU_0217,1,CENR_2540,Tuesday,Evening,2025-26 Hip Hop
+STU_0449,1,CENR_2541,Tuesday,Evening,2025-26 Hip Hop
+STU_0450,0,CENR_2542,Tuesday,Evening,2025-26 Hip Hop
+STU_0086,1,CENR_2543,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0091,1,CENR_2544,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0092,1,CENR_2545,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0094,1,CENR_2546,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0095,1,CENR_2547,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0098,0,CENR_2548,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_0901,0,CENR_2549,Saturday,Morning,2025-26 Twinkle Stars
+STU_0544,0,CENR_2550,Saturday,Morning,2025-26 Twinkle Stars
+STU_0902,0,CENR_2551,Saturday,Morning,2025-26 Twinkle Stars
+STU_0718,0,CENR_2552,Saturday,Morning,2025-26 Twinkle Stars
+STU_0009,1,CENR_2553,Saturday,Morning,2025-26 Pointe
+STU_0044,1,CENR_2554,Saturday,Morning,2025-26 Pointe
+STU_0057,1,CENR_2555,Saturday,Morning,2025-26 Pointe
+STU_0058,1,CENR_2556,Saturday,Morning,2025-26 Pointe
+STU_0045,0,CENR_2557,Saturday,Morning,2025-26 Pointe
+STU_0024,0,CENR_2558,Saturday,Morning,2025-26 Pointe
+STU_0046,0,CENR_2559,Saturday,Morning,2025-26 Pointe
+STU_0047,1,CENR_2560,Saturday,Morning,2025-26 Pointe
+STU_0048,1,CENR_2561,Saturday,Morning,2025-26 Pointe
+STU_0899,0,CENR_2562,Saturday,Morning,2025-26 Pointe
+STU_0049,1,CENR_2563,Saturday,Morning,2025-26 Pointe
+STU_0050,1,CENR_2564,Saturday,Morning,2025-26 Pointe
+STU_0051,1,CENR_2565,Saturday,Morning,2025-26 Pointe
+STU_0027,0,CENR_2566,Saturday,Morning,2025-26 Pointe
+STU_0052,1,CENR_2567,Saturday,Morning,2025-26 Pointe
+STU_0053,0,CENR_2568,Saturday,Morning,2025-26 Pointe
+STU_0059,0,CENR_2569,Saturday,Morning,2025-26 Pointe
+STU_0054,1,CENR_2570,Saturday,Morning,2025-26 Pointe
+STU_0056,1,CENR_2571,Saturday,Morning,2025-26 Pointe
+STU_0029,1,CENR_2572,Saturday,Morning,2025-26 Pointe
+STU_0086,1,CENR_2573,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0156,0,CENR_2574,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0157,1,CENR_2575,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0158,0,CENR_2576,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0159,1,CENR_2577,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0160,0,CENR_2578,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0161,0,CENR_2579,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0171,1,CENR_2580,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0067,1,CENR_2581,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0068,1,CENR_2582,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_2583,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0850,1,CENR_2584,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_2585,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_2586,Monday,Evening,2025-26 Performing Company Rehearsal
+STU_1001,0,CENR_2587,Monday,Evening,2025-26 Twinkle Stars
+STU_1002,0,CENR_2588,Monday,Evening,2025-26 Twinkle Stars
+STU_0590,0,CENR_2589,Monday,Evening,2025-26 Twinkle Stars
+STU_0571,0,CENR_2590,Monday,Evening,2025-26 Twinkle Stars
+STU_0572,0,CENR_2591,Monday,Evening,2025-26 Twinkle Stars
+STU_1003,0,CENR_2592,Monday,Evening,2025-26 Twinkle Stars
+STU_0573,0,CENR_2593,Monday,Evening,2025-26 Twinkle Stars
+STU_1004,0,CENR_2594,Monday,Evening,2025-26 Twinkle Stars
+STU_1005,0,CENR_2595,Monday,Evening,2025-26 Twinkle Stars
+STU_0620,0,CENR_2596,Saturday,Morning,2025-26 Twinkle Stars
+STU_0557,0,CENR_2597,Saturday,Morning,2025-26 Twinkle Stars
+STU_0622,0,CENR_2598,Saturday,Morning,2025-26 Twinkle Stars
+STU_0626,0,CENR_2599,Saturday,Morning,2025-26 Twinkle Stars
+STU_0562,0,CENR_2600,Saturday,Morning,2025-26 Twinkle Stars
+STU_1006,0,CENR_2601,Saturday,Morning,2025-26 Twinkle Stars
+STU_1007,0,CENR_2602,Saturday,Morning,2025-26 Twinkle Stars
+STU_1008,0,CENR_2603,Saturday,Morning,2025-26 Twinkle Stars
+STU_1012,0,CENR_2604,Wednesday,Evening,2025-26 Jazz
+STU_1018,0,CENR_2605,Sunday,Morning,2025-26 Twinkle Stars
+STU_0169,1,CENR_2606,Monday,Evening,2025-26 Hip Hop
+STU_0183,1,CENR_2607,Tuesday,Evening,2025-26 Hip Hop
+STU_0274,1,CENR_2608,Monday,Evening,2025-26 Combo
+STU_0531,0,CENR_2609,Sunday,Morning,2025-26 Twinkle Stars
+STU_0954,0,CENR_2610,Sunday,Morning,2025-26 Twinkle Stars
+STU_0823,1,CENR_2611,Sunday,Morning,2025-26 Twinkle Stars
+STU_0955,0,CENR_2612,Sunday,Morning,2025-26 Twinkle Stars
+STU_1009,0,CENR_2613,Sunday,Morning,2025-26 Twinkle Stars
+STU_1010,0,CENR_2614,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0613,0,CENR_2615,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0099,0,CENR_2616,Thursday,Evening,2025-26 Ballet
+STU_1013,0,CENR_2617,Tuesday,Evening,2025-26 Twinkle Stars
+STU_1011,0,CENR_2618,Thursday,Evening,2025-26 Twinkle Stars
+STU_0064,1,CENR_2619,Wednesday,Evening,2025-26 Hip Hop
+STU_0834,1,CENR_2620,Wednesday,Evening,2025-26 Hip Hop
+STU_0065,1,CENR_2621,Wednesday,Evening,2025-26 Hip Hop
+STU_0832,1,CENR_2622,Wednesday,Evening,2025-26 Hip Hop
+STU_0893,0,CENR_2623,Sunday,Morning,2025-26 Twinkle Babies
+STU_0894,0,CENR_2624,Sunday,Morning,2025-26 Twinkle Babies
+STU_0895,0,CENR_2625,Sunday,Morning,2025-26 Twinkle Babies
+STU_0535,0,CENR_2626,Sunday,Morning,2025-26 Twinkle Babies
+STU_0896,0,CENR_2627,Sunday,Morning,2025-26 Twinkle Babies
+STU_0897,0,CENR_2628,Sunday,Morning,2025-26 Twinkle Babies
+STU_0811,0,CENR_2629,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0563,0,CENR_2630,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0987,0,CENR_2631,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0812,0,CENR_2632,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0797,0,CENR_2633,Tuesday,Evening,2025-26 Combo
+STU_0718,0,CENR_2634,Wednesday,Evening,2025-26 Combo
+STU_1019,0,CENR_2635,Wednesday,Evening,2025-26 Twinkle Stars
+STU_1012,0,CENR_2636,Thursday,Evening,2025-26 Ballet
+STU_1017,0,CENR_2637,Saturday,Afternoon,2025-26 Combo
+STU_1016,0,CENR_2638,Sunday,Afternoon,2025-26 Hip Hop
+STU_0919,0,CENR_2639,Saturday,Morning,2025-26 Twinkle Stars
+STU_0997,0,CENR_2640,Monday,Afternoon,2025-26 Twinkle Stars
+STU_0679,0,CENR_2641,Sunday,Morning,2025-26 Twinkle Stars
+STU_0554,0,CENR_2642,Sunday,Morning,2025-26 Twinkle Stars
+STU_0555,0,CENR_2643,Sunday,Morning,2025-26 Twinkle Stars
+STU_0681,0,CENR_2644,Sunday,Morning,2025-26 Twinkle Stars
+STU_0849,0,CENR_2645,Sunday,Morning,2025-26 Twinkle Stars
+STU_0682,0,CENR_2646,Sunday,Morning,2025-26 Twinkle Stars
+STU_0685,0,CENR_2647,Sunday,Morning,2025-26 Twinkle Stars
+STU_0560,0,CENR_2648,Sunday,Morning,2025-26 Twinkle Stars
+STU_0654,0,CENR_2649,Sunday,Morning,2025-26 Twinkle Stars
+STU_0941,0,CENR_2650,Sunday,Morning,2025-26 Twinkle Stars
+STU_0942,0,CENR_2651,Sunday,Morning,2025-26 Twinkle Stars
+STU_0943,0,CENR_2652,Sunday,Morning,2025-26 Twinkle Stars
+STU_0944,0,CENR_2653,Sunday,Morning,2025-26 Twinkle Stars
+STU_0685,0,CENR_2654,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0687,0,CENR_2655,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0690,0,CENR_2656,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_0977,0,CENR_2657,Friday,Evening,2025-26 Twinkle Stars
+STU_1015,0,CENR_2658,Saturday,Morning,2025-26 Twinkle Babies
+STU_0797,0,CENR_2659,Wednesday,Evening,2025-26 Combo
+STU_1014,0,CENR_2660,Tuesday,Evening,2025-26 Jazz
+STU_0470,1,CENR_2661,Wednesday,Evening,2025-26 Ballet
+STU_0479,1,CENR_2662,Monday,Evening,2025-26 Hip Hop
+STU_1020,0,CENR_2663,Friday,Evening,2025-26 Combo
+STU_0666,0,CENR_2664,Saturday,Morning,2025-26 Twinkle Stars
+STU_0615,0,CENR_2665,Monday,Evening,2025-26 Twinkle Stars
+STU_0376,0,CENR_2666,Wednesday,Evening,2025-26 Hip Hop
+STU_1021,0,CENR_2667,Tuesday,Evening,2025-26 Combo
+STU_1023,0,CENR_2668,Sunday,Afternoon,2025-26 Hip Hop
+STU_0907,0,CENR_2669,Thursday,Evening,2025-26 Twinkle Stars
+STU_0908,0,CENR_2670,Thursday,Evening,2025-26 Twinkle Stars
+STU_0671,0,CENR_2671,Thursday,Evening,2025-26 Twinkle Stars
+STU_1025,0,CENR_2672,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0971,0,CENR_2673,Thursday,Evening,2025-26 Combo
+STU_1022,0,CENR_2674,Saturday,Morning,2025-26 Twinkle Babies
+STU_0334,1,CENR_2675,Tuesday,Evening,2025-26 Combo
+STU_0376,0,CENR_2676,Wednesday,Evening,2025-26 Combo
+STU_0218,0,CENR_2677,Thursday,Evening,2025-26 Performing Company Rehearsal
+STU_1024,0,CENR_2678,Wednesday,Evening,2025-26 Ballet
+STU_0926,0,CENR_2679,Tuesday,Evening,2025-26 Hip Hop
+STU_0615,0,CENR_2680,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0335,1,CENR_2681,Tuesday,Evening,2025-26 Combo
+STU_0599,0,CENR_2682,Monday,Evening,2025-26 Combo
+STU_0728,0,CENR_2683,Saturday,Afternoon,2025-26 Combo
+STU_1027,0,CENR_2684,Sunday,Morning,2025-26 Twinkle Stars
+STU_0205,1,CENR_2685,Wednesday,Evening,2025-26 Hip Hop
+STU_0376,0,CENR_2686,Wednesday,Evening,2025-26 Hip Hop
+STU_0064,1,CENR_2687,Wednesday,Evening,2025-26 Hip Hop
+STU_0369,1,CENR_2688,Wednesday,Evening,2025-26 Hip Hop
+STU_0378,0,CENR_2689,Wednesday,Evening,2025-26 Hip Hop
+STU_0379,0,CENR_2690,Wednesday,Evening,2025-26 Hip Hop
+STU_0380,0,CENR_2691,Wednesday,Evening,2025-26 Hip Hop
+STU_0834,1,CENR_2692,Wednesday,Evening,2025-26 Hip Hop
+STU_0065,1,CENR_2693,Wednesday,Evening,2025-26 Hip Hop
+STU_0832,1,CENR_2694,Wednesday,Evening,2025-26 Hip Hop
+STU_1030,0,CENR_2695,Wednesday,Evening,2025-26 Twinkle Stars
+STU_1028,0,CENR_2696,Saturday,Afternoon,2025-26 Twinkle Stars
+STU_0501,0,CENR_2697,Saturday,Morning,2025-26 Twinkle Stars
+STU_0174,1,CENR_2698,Monday,Evening,2025-26 Hip Hop
+STU_0735,1,CENR_2699,Wednesday,Evening,2025-26 Combo
+STU_0770,0,CENR_2700,Sunday,Afternoon,2025-26 Combo
+STU_0174,1,CENR_2701,Monday,Evening,2025-26 Hip Hop
+STU_0175,1,CENR_2702,Monday,Evening,2025-26 Hip Hop
+STU_0199,0,CENR_2703,Sunday,Afternoon,2025-26 Hip Hop
+STU_1032,0,CENR_2704,Tuesday,Evening,2025-26 Hip Hop
+STU_1026,0,CENR_2705,Sunday,Morning,2025-26 Twinkle Stars
+STU_0101,1,CENR_2706,Wednesday,Evening,2025-26 Ballet
+STU_0141,1,CENR_2707,Wednesday,Evening,2025-26 Ballet
+STU_0251,1,CENR_2708,Wednesday,Evening,2025-26 Ballet
+STU_0103,1,CENR_2709,Wednesday,Evening,2025-26 Ballet
+STU_0104,1,CENR_2710,Wednesday,Evening,2025-26 Ballet
+STU_0079,1,CENR_2711,Wednesday,Evening,2025-26 Ballet
+STU_0118,1,CENR_2712,Wednesday,Evening,2025-26 Ballet
+STU_0229,0,CENR_2713,Wednesday,Evening,2025-26 Ballet
+STU_0105,1,CENR_2714,Wednesday,Evening,2025-26 Ballet
+STU_0106,0,CENR_2715,Wednesday,Evening,2025-26 Ballet
+STU_0107,1,CENR_2716,Wednesday,Evening,2025-26 Ballet
+STU_0233,1,CENR_2717,Wednesday,Evening,2025-26 Ballet
+STU_1033,0,CENR_2718,Saturday,Morning,2025-26 Twinkle Babies
+STU_0077,1,CENR_2719,Wednesday,Evening,2025-26 Jazz
+STU_0101,1,CENR_2720,Wednesday,Evening,2025-26 Jazz
+STU_0030,1,CENR_2721,Wednesday,Evening,2025-26 Jazz
+STU_0140,1,CENR_2722,Wednesday,Evening,2025-26 Jazz
+STU_0141,1,CENR_2723,Wednesday,Evening,2025-26 Jazz
+STU_0103,1,CENR_2724,Wednesday,Evening,2025-26 Jazz
+STU_0079,1,CENR_2725,Wednesday,Evening,2025-26 Jazz
+STU_0118,1,CENR_2726,Wednesday,Evening,2025-26 Jazz
+STU_0105,1,CENR_2727,Wednesday,Evening,2025-26 Jazz
+STU_0254,1,CENR_2728,Wednesday,Evening,2025-26 Jazz
+STU_0380,0,CENR_2729,Wednesday,Evening,2025-26 Jazz
+STU_1029,0,CENR_2730,Saturday,Morning,2025-26 Twinkle Babies
+STU_1031,0,CENR_2731,Monday,Evening,2025-26 Combo
+STU_1034,0,CENR_2732,Saturday,Afternoon,2025-26 Combo
+STU_1035,0,CENR_2733,Sunday,Morning,2025-26 Twinkle Babies
+STU_0433,1,CENR_2734,Tuesday,Evening,2025-26 Combo
+STU_0874,0,CENR_2735,Sunday,Afternoon,2025-26 Combo
+STU_1036,0,CENR_2736,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0433,1,CENR_2737,Tuesday,Evening,2025-26 Hip Hop
+STU_0669,0,CENR_2738,Saturday,Morning,2025-26 Twinkle Stars
+STU_1037,0,CENR_2739,Tuesday,Evening,2025-26 Twinkle Stars
+STU_1038,0,CENR_2740,Wednesday,Evening,2025-26 Hip Hop
+STU_0825,0,CENR_2741,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0178,0,CENR_2742,Tuesday,Evening,2025-26 Hip Hop
+STU_1041,0,CENR_2743,Saturday,Morning,2025-26 Twinkle Babies
+STU_1040,0,CENR_2744,Thursday,Afternoon,2025-26 Twinkle Stars
+STU_0437,1,CENR_2745,Tuesday,Evening,2025-26 Hip Hop
+STU_1039,0,CENR_2746,Saturday,Morning,2025-26 Ballet
+STU_1042,0,CENR_2747,Wednesday,Evening,2025-26 Hip Hop
+STU_1043,0,CENR_2748,Saturday,Morning,2025-26 Twinkle Stars
+STU_1044,0,CENR_2749,Saturday,Morning,2025-26 Twinkle Babies
+STU_0139,0,CENR_2750,Tuesday,Evening,2025-26 Jazz
+STU_1045,0,CENR_2751,Saturday,Afternoon,2025-26 Twinkle Stars
+STU_0883,0,CENR_2752,Wednesday,Evening,2025-26 Twinkle Stars
+STU_1047,0,CENR_2753,Saturday,Morning,2025-26 Twinkle Stars
+STU_1046,0,CENR_2754,Tuesday,Evening,2025-26 Twinkle Stars
+STU_1053,0,CENR_2755,Wednesday,Evening,2025-26 Twinkle Stars
+STU_1046,0,CENR_2756,Thursday,Evening,2025-26 Twinkle Stars
+STU_1052,0,CENR_2757,Sunday,Morning,2025-26 Twinkle Babies
+STU_1020,0,CENR_2758,Tuesday,Evening,2025-26 Combo
+STU_1048,0,CENR_2759,Saturday,Morning,2025-26 Twinkle Stars
+STU_1050,0,CENR_2760,Thursday,Evening,2025-26 Twinkle Stars
+STU_1051,0,CENR_2761,Monday,Afternoon,2025-26 Twinkle Stars
+STU_1054,0,CENR_2762,Sunday,Morning,2025-26 Twinkle Stars
+STU_1028,0,CENR_2763,Sunday,Morning,2025-26 Twinkle Stars
+STU_1049,0,CENR_2764,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0628,0,CENR_2765,Saturday,Morning,2025-26 Twinkle Stars
+STU_1055,0,CENR_2766,Saturday,Morning,2025-26 Twinkle Stars
+STU_1056,1,CENR_2767,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_1057,0,CENR_2768,Tuesday,Evening,2025-26 Combo
+STU_0697,0,CENR_2769,Monday,Evening,2025-26 Combo
+STU_0371,0,CENR_2770,Monday,Evening,2025-26 Combo
+STU_1060,0,CENR_2771,Thursday,Evening,2025-26 Twinkle Stars
+STU_0988,1,CENR_2772,Tuesday,Evening,2025-26 Performing Company Rehearsal
+STU_1059,0,CENR_2773,Sunday,Afternoon,2025-26 Hip Hop
+STU_1040,0,CENR_2774,Monday,Afternoon,2025-26 Twinkle Stars
+STU_1058,0,CENR_2775,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0611,0,CENR_2776,Tuesday,Evening,2025-26 Combo
+STU_0219,0,CENR_2777,Tuesday,Evening,2025-26 Hip Hop
+STU_1061,0,CENR_2778,Sunday,Morning,2025-26 Combo
+STU_0745,1,CENR_2779,Thursday,Evening,2025-26 Ballet
+STU_1062,0,CENR_2780,Saturday,Morning,2025-26 Twinkle Babies
+STU_1023,0,CENR_2781,Wednesday,Evening,2025-26 Hip Hop
+STU_1064,0,CENR_2782,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0669,0,CENR_2783,Saturday,Morning,2025-26 Twinkle Stars
+STU_1063,0,CENR_2784,Saturday,Morning,2025-26 Twinkle Stars
+STU_1065,0,CENR_2785,Monday,Evening,2025-26 Twinkle Stars
+STU_1066,0,CENR_2786,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0238,1,CENR_2787,Monday,Evening,2025-26 Ballet
+STU_1066,0,CENR_2788,Monday,Afternoon,2025-26 Twinkle Stars
+STU_0250,1,CENR_2789,Thursday,Evening,2025-26 Contemporary
+STU_1067,0,CENR_2790,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0907,0,CENR_2791,Thursday,Evening,2025-26 Twinkle Stars
+STU_0908,0,CENR_2792,Thursday,Evening,2025-26 Twinkle Stars
+STU_1050,0,CENR_2793,Thursday,Evening,2025-26 Twinkle Stars
+STU_0671,0,CENR_2794,Thursday,Evening,2025-26 Twinkle Stars
+STU_0523,0,CENR_2795,Wednesday,Evening,2025-26 Twinkle Stars
+STU_1068,0,CENR_2796,Wednesday,Evening,2025-26 Twinkle Babies
+STU_1069,0,CENR_2797,Wednesday,Evening,2025-26 Twinkle Babies
+STU_0701,0,CENR_2798,Wednesday,Evening,2025-26 Combo
+STU_0900,0,CENR_2799,Thursday,Evening,2025-26 Ballet
+STU_0745,1,CENR_2800,Thursday,Evening,2025-26 Ballet
+STU_1070,0,CENR_2801,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0685,0,CENR_2802,Saturday,Morning,2025-26 Twinkle Stars
+STU_0854,1,CENR_2803,Tuesday,Evening,2025-26 Ballet
+STU_0004,1,CENR_2804,Tuesday,Evening,2025-26 Ballet
+STU_1071,0,CENR_2805,Sunday,Morning,2025-26 Twinkle Stars
+STU_1089,0,CENR_2806,Tuesday,Evening,2025-26 Ballet
+STU_1090,0,CENR_2807,Sunday,Morning,2025-26 Twinkle Stars
+STU_0009,1,CENR_2808,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0044,1,CENR_2809,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0057,1,CENR_2810,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0058,1,CENR_2811,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0046,0,CENR_2812,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0047,1,CENR_2813,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0048,1,CENR_2814,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0049,1,CENR_2815,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0050,1,CENR_2816,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0051,1,CENR_2817,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0052,1,CENR_2818,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0053,0,CENR_2819,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0059,0,CENR_2820,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0054,1,CENR_2821,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0055,1,CENR_2822,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0056,1,CENR_2823,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0029,1,CENR_2824,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1090,0,CENR_2825,Tuesday,Evening,2025-26 Twinkle Stars
+STU_1090,0,CENR_2826,Saturday,Morning,2025-26 Twinkle Stars
+STU_0900,0,CENR_2827,Wednesday,Evening,2025-26 Combo
+STU_0745,1,CENR_2828,Wednesday,Evening,2025-26 Combo
+STU_0067,1,CENR_2829,Saturday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0068,1,CENR_2830,Saturday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0070,1,CENR_2831,Saturday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0850,1,CENR_2832,Saturday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0072,1,CENR_2833,Saturday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0074,1,CENR_2834,Saturday,Afternoon,2025-26 Performing Company Rehearsal
+STU_0340,1,CENR_2835,Thursday,Afternoon,2025-26 Hip Hop
+STU_1090,0,CENR_2836,Monday,Afternoon,2025-26 Twinkle Stars
+STU_1095,0,CENR_2837,Saturday,Morning,2025-26 Twinkle Stars
+STU_1039,0,CENR_2838,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0023,0,CENR_2839,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_2840,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0011,1,CENR_2841,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1091,0,CENR_2842,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0898,0,CENR_2843,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1092,0,CENR_2844,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0014,1,CENR_2845,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0115,1,CENR_2846,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0015,1,CENR_2847,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0899,0,CENR_2848,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1093,0,CENR_2849,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0016,1,CENR_2850,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0017,1,CENR_2851,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0246,1,CENR_2852,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0018,1,CENR_2853,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1094,0,CENR_2854,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0116,0,CENR_2855,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0117,1,CENR_2856,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0139,0,CENR_2857,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0020,1,CENR_2858,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0028,1,CENR_2859,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0022,1,CENR_2860,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0340,1,CENR_2861,Tuesday,Evening,2025-26 Combo
+STU_1096,0,CENR_2862,Saturday,Morning,2025-26 Twinkle Babies
+STU_1090,0,CENR_2863,Thursday,Afternoon,2025-26 Twinkle Stars
+STU_1072,0,CENR_2864,Thursday,Evening,2025-26 Ballet
+STU_1073,0,CENR_2865,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1074,0,CENR_2866,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0210,1,CENR_2867,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1075,0,CENR_2868,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1076,0,CENR_2869,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1077,0,CENR_2870,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1078,0,CENR_2871,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1079,0,CENR_2872,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1080,0,CENR_2873,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1081,0,CENR_2874,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1082,0,CENR_2875,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1083,0,CENR_2876,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0216,1,CENR_2877,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0291,1,CENR_2878,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1084,0,CENR_2879,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1085,0,CENR_2880,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1086,0,CENR_2881,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1087,0,CENR_2882,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1088,0,CENR_2883,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0264,1,CENR_2884,Monday,Evening,2025-26 Hip Hop
+STU_1097,0,CENR_2885,Monday,Evening,2025-26 Ballet
+STU_1098,0,CENR_2886,Saturday,Morning,2025-26 Twinkle Babies
+STU_0396,0,CENR_2887,Monday,Evening,2025-26 Hip Hop
+STU_1099,0,CENR_2888,Saturday,Morning,2025-26 Twinkle Stars
+STU_1104,0,CENR_2889,Tuesday,Evening,2025-26 Combo
+STU_0204,1,CENR_2890,Wednesday,Evening,2025-26 Hip Hop
+STU_1102,0,CENR_2891,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0222,1,CENR_2892,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_1103,0,CENR_2893,Sunday,Morning,2025-26 Twinkle Babies
+STU_1100,0,CENR_2894,Tuesday,Evening,2025-26 Ballet
+STU_0900,0,CENR_2895,Tuesday,Evening,2025-26 Combo
+STU_0549,0,CENR_2896,Monday,Evening,2025-26 Twinkle Stars
+STU_0222,1,CENR_2897,Thursday,Evening,2025-26 Performing Company Technique
+STU_1105,0,CENR_2898,Tuesday,Evening,2025-26 Twinkle Babies
+STU_0222,1,CENR_2899,Wednesday,Afternoon,2025-26 Ballet
+STU_1101,0,CENR_2900,Tuesday,Evening,2025-26 Jazz
+STU_0899,0,CENR_2901,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_1101,0,CENR_2902,Saturday,Morning,2025-26 Ballet
+STU_0042,1,CENR_2903,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_1107,0,CENR_2904,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_1108,0,CENR_2905,Friday,Evening,2025-26 Twinkle Stars
+STU_1106,0,CENR_2906,Tuesday,Evening,2025-26 Twinkle Stars
+STU_0400,1,CENR_2907,Tuesday,Evening,2025-26 Combo
+STU_0096,1,CENR_2908,Wednesday,Evening,2025-26 Hip Hop
+STU_1109,0,CENR_2909,Sunday,Afternoon,2025-26 Hip Hop
+STU_0544,0,CENR_2910,Saturday,Morning,2025-26 Twinkle Stars
+STU_1017,0,CENR_2911,Wednesday,Evening,2025-26  Performing Company Rehearsal
+STU_0037,1,CENR_2912,Friday,Evening,2025-26 Performing Company Rehearsal
+STU_0486,0,CENR_2913,Wednesday,Evening,2025-26 Ballet
+STU_1110,0,CENR_2914,Sunday,Morning,2025-26 Twinkle Stars
+STU_0245,0,CENR_2915,Thursday,Evening,2025-26 Ballet
+STU_0088,0,CENR_2916,Thursday,Evening,2025-26 Ballet
+STU_0538,0,CENR_2917,Saturday,Morning,2025-26 Twinkle Stars
+STU_1111,0,CENR_2918,Wednesday,Evening,2025-26 Combo
+STU_0427,1,CENR_2919,Monday,Evening,2025-26 Combo
+STU_1111,0,CENR_2920,Tuesday,Evening,2025-26 Combo
+STU_1112,0,CENR_2921,Wednesday,Evening,2025-26 Twinkle Stars
+STU_1113,0,CENR_2922,Saturday,Morning,2025-26 Twinkle Babies
+STU_1114,0,CENR_2923,Tuesday,Evening,2025-26 Combo
+STU_0143,1,CENR_2924,Wednesday,Evening,2025-26 Jazz
+STU_0211,0,CENR_2925,Tuesday,Evening,2025-26 Hip Hop
+STU_1116,0,CENR_2926,Sunday,Morning,2025-26 Twinkle Babies
+STU_1115,0,CENR_2927,Saturday,Morning,2025-26 Twinkle Stars
+STU_1117,0,CENR_2928,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0844,0,CENR_2929,Tuesday,Evening,2025-26 Hip Hop
+STU_1116,0,CENR_2930,Saturday,Morning,2025-26 Twinkle Babies
+STU_0771,1,CENR_2931,Thursday,Evening,2025-26 Twinkle Stars
+STU_0240,0,CENR_2932,Wednesday,Afternoon,2025-26 Ballet
+STU_1106,0,CENR_2933,Wednesday,Afternoon,2025-26 Twinkle Stars
+STU_1118,0,CENR_2934,Saturday,Morning,2025-26 Twinkle Babies
+STU_1119,0,CENR_2935,Wednesday,Evening,2025-26 Jazz
+STU_0595,0,CENR_2936,Thursday,Evening,2025-26 Twinkle Stars
+STU_1120,0,CENR_2937,Thursday,Evening,2025-26 Twinkle Stars
+STU_1121,0,CENR_2938,Saturday,Morning,2025-26 Twinkle Stars
+STU_0009,1,CENR_2939,Saturday,Morning,2025-26 Audition
+STU_0044,1,CENR_2940,Saturday,Morning,2025-26 Audition
+STU_0057,1,CENR_2941,Saturday,Morning,2025-26 Audition
+STU_0058,1,CENR_2942,Saturday,Morning,2025-26 Audition
+STU_0045,0,CENR_2943,Saturday,Morning,2025-26 Audition
+STU_0024,0,CENR_2944,Saturday,Morning,2025-26 Audition
+STU_0046,0,CENR_2945,Saturday,Morning,2025-26 Audition
+STU_0047,1,CENR_2946,Saturday,Morning,2025-26 Audition
+STU_0048,1,CENR_2947,Saturday,Morning,2025-26 Audition
+STU_0899,0,CENR_2948,Saturday,Morning,2025-26 Audition
+STU_0050,1,CENR_2949,Saturday,Morning,2025-26 Audition
+STU_0051,1,CENR_2950,Saturday,Morning,2025-26 Audition
+STU_0052,1,CENR_2951,Saturday,Morning,2025-26 Audition
+STU_0053,0,CENR_2952,Saturday,Morning,2025-26 Audition
+STU_0054,1,CENR_2953,Saturday,Morning,2025-26 Audition
+STU_0055,1,CENR_2954,Saturday,Morning,2025-26 Audition
+STU_0056,1,CENR_2955,Saturday,Morning,2025-26 Audition
+STU_0890,0,CENR_2956,Saturday,Morning,2025-26 Audition
+STU_0029,1,CENR_2957,Saturday,Morning,2025-26 Audition
+STU_0067,1,CENR_2958,Saturday,Afternoon,2025-26 Audition
+STU_0068,1,CENR_2959,Saturday,Afternoon,2025-26 Audition
+STU_0075,1,CENR_2960,Saturday,Afternoon,2025-26 Audition
+STU_0850,1,CENR_2961,Saturday,Afternoon,2025-26 Audition
+STU_0072,1,CENR_2962,Saturday,Afternoon,2025-26 Audition
+STU_0023,0,CENR_2963,Saturday,Morning,2025-26 Audition
+STU_0010,1,CENR_2964,Saturday,Morning,2025-26 Audition
+STU_1122,0,CENR_2965,Saturday,Morning,2025-26 Audition
+STU_1123,0,CENR_2966,Saturday,Morning,2025-26 Audition
+STU_1124,0,CENR_2967,Saturday,Morning,2025-26 Audition
+STU_0011,1,CENR_2968,Saturday,Morning,2025-26 Audition
+STU_1091,0,CENR_2969,Saturday,Morning,2025-26 Audition
+STU_0898,0,CENR_2970,Saturday,Morning,2025-26 Audition
+STU_1125,0,CENR_2971,Saturday,Morning,2025-26 Audition
+STU_1092,0,CENR_2972,Saturday,Morning,2025-26 Audition
+STU_0012,0,CENR_2973,Saturday,Morning,2025-26 Audition
+STU_0014,1,CENR_2974,Saturday,Morning,2025-26 Audition
+STU_0115,1,CENR_2975,Saturday,Morning,2025-26 Audition
+STU_0015,1,CENR_2976,Saturday,Morning,2025-26 Audition
+STU_1093,0,CENR_2977,Saturday,Morning,2025-26 Audition
+STU_0016,1,CENR_2978,Saturday,Morning,2025-26 Audition
+STU_0017,1,CENR_2979,Saturday,Morning,2025-26 Audition
+STU_0246,1,CENR_2980,Saturday,Morning,2025-26 Audition
+STU_0018,1,CENR_2981,Saturday,Morning,2025-26 Audition
+STU_1094,0,CENR_2982,Saturday,Morning,2025-26 Audition
+STU_0116,0,CENR_2983,Saturday,Morning,2025-26 Audition
+STU_1086,0,CENR_2984,Saturday,Morning,2025-26 Audition
+STU_0249,0,CENR_2985,Saturday,Morning,2025-26 Audition
+STU_1126,0,CENR_2986,Saturday,Morning,2025-26 Audition
+STU_0871,0,CENR_2987,Saturday,Morning,2025-26 Audition
+STU_0139,0,CENR_2988,Saturday,Morning,2025-26 Audition
+STU_0250,1,CENR_2989,Saturday,Morning,2025-26 Audition
+STU_0020,1,CENR_2990,Saturday,Morning,2025-26 Audition
+STU_1127,0,CENR_2991,Saturday,Morning,2025-26 Audition
+STU_0021,1,CENR_2992,Saturday,Morning,2025-26 Audition
+STU_0028,1,CENR_2993,Saturday,Morning,2025-26 Audition
+STU_0022,1,CENR_2994,Saturday,Morning,2025-26 Audition
+STU_0231,1,CENR_2995,Wednesday,Evening,2025-26 Ballet
+STU_0677,0,CENR_2996,Monday,Evening,2025-26 Twinkle Stars
+STU_0126,1,CENR_2997,Saturday,Afternoon,Other
+STU_0380,0,CENR_2998,Saturday,Afternoon,Other
+STU_1128,0,CENR_2999,Sunday,Afternoon,2025-26 Hip Hop
+STU_0638,0,CENR_3000,Monday,Evening,2025-26 Twinkle Stars
+STU_0967,0,CENR_3001,Saturday,Morning,2025-26 Twinkle Stars
+STU_0638,0,CENR_3002,Saturday,Morning,2025-26 Twinkle Stars
+STU_1129,0,CENR_3003,Wednesday,Evening,2025-26 Combo
+STU_1130,0,CENR_3004,Wednesday,Evening,2025-26 Combo
+STU_0207,0,CENR_3005,Wednesday,Evening,2025-26 Hip Hop
+STU_0060,1,CENR_3006,Tuesday,Evening,2025-26 Ballet
+STU_1131,0,CENR_3007,Monday,Evening,2025-26 Twinkle Stars
+STU_0010,1,CENR_3008,Tuesday,Morning,2025-26 Lyrical Solo
+STU_0558,0,CENR_3009,Sunday,Afternoon,2025-26 Twinkle Stars
+STU_0077,1,CENR_3010,Monday,Evening,2025-26 Ballet
+STU_0758,0,CENR_3011,Sunday,Afternoon,2025-26 Combo
+STU_0060,1,CENR_3012,Thursday,Evening,2025-26 Performing Company Technique
+STU_0048,1,CENR_3013,Sunday,Afternoon,2025-26 Lyrical Solo
+STU_0060,1,CENR_3014,Saturday,Morning,2025-26 Performing Company Rehearsal
+STU_0010,1,CENR_3015,Monday,Afternoon,2025-26 Lyrical Solo
+STU_1056,1,CENR_3016,Saturday,Morning,2025-26 Tap Solo
+STU_1132,0,CENR_3017,Friday,Evening,2025-26 Combo
+STU_0022,1,CENR_3018,Friday,Evening,2025-26 Tap Solo
+STU_0060,1,CENR_3019,Wednesday,Evening,2025-26 Performing Company Rehearsal
+STU_0638,0,CENR_3020,Wednesday,Evening,2025-26 Twinkle Stars
+STU_0001,1,CENR_3021,Tuesday,Evening,2025-26 Ballet
+STU_0965,0,CENR_3022,Wednesday,Evening,2025-26 Jazz
+STU_0120,0,CENR_3023,Sunday,Morning,2025-26 Combo

@@ -1,0 +1,48 @@
+# === Core R and RStudio files ===
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.Rapp.history
+
+# === Data ===
+data/*.csv
+data/*.xlsx
+data/*.sav
+data/*.RData
+data/*.rds
+data/raw/
+data/private/
+data/derived/
+data/deidentified/
+
+# === Output ===
+outputs/
+figures/
+*.png
+*.jpg
+*.pdf
+
+# === Temporary or working files ===
+*.tmp
+*.log
+*.bak
+*.DS_Store
+
+# === Quarto/R Markdown intermediate files ===
+*.utf8.md
+*.knit.md
+*_cache/
+_cache/
+*.html
+
+# === Python or Replit artifacts (if used) ===
+__pycache__/
+*.ipynb_checkpoints/
+.replit
+venv/
+CROSSWALK_KEY_DO_NOT_SHARE.json
+gitignore/
+data/*.csv
+.Rhistory
+renv/
