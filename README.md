@@ -1,6 +1,6 @@
 # Dance Mood Replication Pipeline
 ### Manuscript: Frontiers in Psychology MS1719704
-*Mood Changes of Children and Adolescents in Dance Classes: A Longitudinal Study*
+*Mood changes of children and adolescents in dance classes: a prospective repeated-measures study*
 
 ## Overview
 This repository contains the fully reproducible R analysis pipeline for the above manuscript, built on deidentified participant data.
